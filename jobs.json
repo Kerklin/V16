@@ -10,7 +10,7 @@
     "muted": ""
    },
    "ReliefWeb · shelter": {
-    "last_ok": "2026-11-26",
+    "last_ok": "2026-11-29",
     "muted": ""
    },
    "ReliefWeb · architect": {
@@ -26,7 +26,7 @@
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
-    "last_ok": "2026-11-26",
+    "last_ok": "2026-11-29",
     "muted": ""
    },
    "unvacancies · engineering": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
-    "last_ok": "2026-11-26",
+    "last_ok": "2026-11-29",
     "muted": ""
    },
    "UNjobs · construction": {
@@ -59,7 +59,7 @@
    },
    "UNICEF · construction": {
     "last_ok": "2026-11-17",
-    "muted": "2026-11-26T0"
+    "muted": "2026-11-29T3"
    }
   },
   "since": "2026-10-06",
@@ -68,6 +68,39 @@
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "Protection from Violence (PFV) Project Manager North-East Syria",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4240125/protection-violence-pfv-project-manager-north-east-syria",
+   "deadline": "2026-12-05",
+   "fit": "High",
+   "note": "",
+   "found": "2026-11-29",
+   "status": "open",
+   "checked": "2026-11-29"
+  },
+  {
+   "title": "Protection from Violence (PFV) Project Manager North-West Syria",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4240124/protection-violence-pfv-project-manager-north-west-syria",
+   "deadline": "2026-12-05",
+   "fit": "High",
+   "note": "",
+   "found": "2026-11-29",
+   "status": "open",
+   "checked": "2026-11-29"
+  },
+  {
+   "title": "Protection from Violence Project Manager South-Central Syria",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4240123/protection-violence-project-manager-south-central-syria",
+   "deadline": "2026-12-10",
+   "fit": "High",
+   "note": "",
+   "found": "2026-11-29",
+   "status": "open",
+   "checked": "2026-11-29"
+  },
   {
    "title": "WASH ADVISOR, ADEN, YEMEN",
    "info": "via UNjobs · construction",

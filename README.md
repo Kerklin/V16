@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**88 open jobs** (🟢 39 · 🟡 42 · ⚪ 7) · updated 2026-11-29 · checks every 5 minutes · sources working today: 3 of 15 · AI today: 0 of 130 requests
+**91 open jobs** (🟢 42 · 🟡 42 · ⚪ 7) · updated 2026-11-29 · checks every 5 minutes · sources working today: 6 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -19,9 +19,12 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [WASH Program Manager- Re-advertised - Syria Aleppo & Idleb](https://reliefweb.int/job/4239012/wash-program-manager-re-advertised-syria-aleppo-idleb) | via ReliefWeb · construction | 2026-12-03 | 🔴 4 days | 🟢 High |  |
 | [Lead Civil Engineer](https://unjobs.org/vacancies/1795075281189) | via UNjobs · construction | 2026-12-03 | 🔴 4 days | 🟢 High |  |
 | [Energy Engineer, Kiribati](https://unjobs.org/vacancies/1795754360754) 🆕 | via UNjobs · construction | 2026-12-04 | 🔴 5 days | 🟢 High |  |
+| [Protection from Violence (PFV) Project Manager North-East Syria](https://reliefweb.int/job/4240125/protection-violence-pfv-project-manager-north-east-syria) 🆕 | via ReliefWeb · shelter | 2026-12-05 | 🔴 6 days | 🟢 High |  |
+| [Protection from Violence (PFV) Project Manager North-West Syria](https://reliefweb.int/job/4240124/protection-violence-pfv-project-manager-north-west-syria) 🆕 | via ReliefWeb · shelter | 2026-12-05 | 🔴 6 days | 🟢 High |  |
 | [AI Platform Engineer](https://reliefweb.int/job/4233231/ai-platform-engineer) | via ReliefWeb · engineer | 2026-12-08 | 9 days | 🟢 High |  |
 | [Rwanda Construction Quality Assurance and Quality Check Engineer (Fixed-Term)](https://reliefweb.int/job/4228835/rwanda-construction-quality-assurance-and-quality-check-engineer-fixed-term) | via ReliefWeb · engineer | 2026-12-08 | 9 days | 🟢 High |  |
 | [Specialiste Wash - RCA](https://reliefweb.int/job/4240008/specialiste-wash-rca) | via ReliefWeb · construction | 2026-12-09 | 10 days | 🟢 High |  |
+| [Protection from Violence Project Manager South-Central Syria](https://reliefweb.int/job/4240123/protection-violence-project-manager-south-central-syria) 🆕 | via ReliefWeb · shelter | 2026-12-10 | 11 days | 🟢 High |  |
 | [WatHab Energy Project Manager](https://unjobs.org/vacancies/1795842091663) 🆕 | via UNjobs · construction | 2026-12-10 | 11 days | 🟢 High |  |
 | [ICLA Project Manager Tripoli Libya](https://reliefweb.int/job/4240166/icla-project-manager-tripoli-libya) | via ReliefWeb · housing | 2026-12-10 | 11 days | 🟢 High |  |
 | [Project Manager ATLAS - Sudan](https://reliefweb.int/job/4239070/project-manager-atlas-sudan) | via ReliefWeb · housing | 2026-12-10 | 11 days | 🟢 High |  |
@@ -319,15 +322,15 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 |---|---|
 | ReliefWeb · construction | 2026-11-28 |
 | ReliefWeb · infrastructure | 2026-11-28 |
-| ReliefWeb · shelter | 2026-11-26 |
+| ReliefWeb · shelter | 2026-11-29 |
 | ReliefWeb · architect | 2026-11-29 |
 | ReliefWeb · housing | 2026-11-28 |
 | ReliefWeb · engineer | 2026-11-28 |
-| ReliefWeb · Bosnia and Herzegovina | 2026-11-26 |
+| ReliefWeb · Bosnia and Herzegovina | 2026-11-29 |
 | unvacancies · engineering | 2026-11-29 |
 | unvacancies · UNOPS | 2026-11-28 |
 | unvacancies · UN-Habitat | 2026-11-28 |
-| UNjobs · Bosnia and Herzegovina | 2026-11-26 |
+| UNjobs · Bosnia and Herzegovina | 2026-11-29 |
 | UNjobs · construction | 2026-11-29 |
 | UNjobs · infrastructure projects | 2026-11-28 |
 | UNOPS careers | 2026-11-28 |
