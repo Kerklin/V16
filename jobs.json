@@ -69,6 +69,17 @@
  },
  "jobs": [
   {
+   "title": "WASH ADVISOR, ADEN, YEMEN",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1795928512176",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-11-29",
+   "status": "open",
+   "checked": "2026-11-29"
+  },
+  {
    "title": "WatHab Energy Project Manager",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1795842091663",
@@ -3279,6 +3290,28 @@
    "found": "2026-10-05",
    "status": "open",
    "checked": "2026-11-25"
+  },
+  {
+   "title": "Contract Management Specialist",
+   "info": "UNOPS · Home-based",
+   "link": "https://careers.unops.org/",
+   "deadline": "2026-10-14",
+   "fit": "Medium",
+   "note": "Check it isn't local-hire only",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "ETC Construction Coordinator (5 positions)",
+   "info": "CTG · DR Congo",
+   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
+   "deadline": "2026-10-10",
+   "fit": "High",
+   "note": "Check French + nationality rules",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
   }
  ]
 }
