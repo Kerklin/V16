@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-11-28",
+    "last_ok": "2026-11-30",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -22,7 +22,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-11-28",
+    "last_ok": "2026-11-30",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-11-28",
+    "last_ok": "2026-11-30",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -54,7 +54,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-11-28",
+    "last_ok": "2026-11-30",
     "muted": ""
    },
    "UNICEF · construction": {
@@ -63,7 +63,7 @@
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-11-29",
+  "maint": "2026-11-30",
   "vcheck": "2026-11-24",
   "outdated": []
  },
@@ -1254,7 +1254,7 @@
    "note": "",
    "found": "2026-11-10",
    "status": "open",
-   "checked": "2026-11-22"
+   "checked": "2026-11-30"
   },
   {
    "title": "Design Engineer, Yangon",
@@ -1262,10 +1262,10 @@
    "link": "https://unjobs.org/vacancies/1794283274464",
    "deadline": "2026-11-24",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-11-30)",
    "found": "2026-11-10",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-11-30"
   },
   {
    "title": "ENGINEER, Port-au-Prince",
@@ -1273,10 +1273,10 @@
    "link": "https://unjobs.org/vacancies/1794247249726",
    "deadline": "",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-11-30)",
    "found": "2026-11-10",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-11-30"
   },
   {
    "title": "Mechanical Engineer",
@@ -1284,10 +1284,10 @@
    "link": "https://unjobs.org/vacancies/1794232891034",
    "deadline": "2026-11-16",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-11-30)",
    "found": "2026-11-10",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-11-30"
   },
   {
    "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies, Luxembourg",
@@ -1306,10 +1306,10 @@
    "link": "https://unjobs.org/vacancies/1794225678460",
    "deadline": "2026-11-16",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-11-30)",
    "found": "2026-11-10",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-11-30"
   },
   {
    "title": "Construction Management Lead Engineer, Tashkent",
@@ -1317,10 +1317,10 @@
    "link": "https://unjobs.org/vacancies/1794225678882",
    "deadline": "2026-11-16",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-11-30)",
    "found": "2026-11-10",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-11-30"
   },
   {
    "title": "Construction Management Senior Associate Engineer, Tashkent",
@@ -1328,10 +1328,10 @@
    "link": "https://unjobs.org/vacancies/1794225679083",
    "deadline": "2026-11-16",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-11-30)",
    "found": "2026-11-10",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-11-30"
   },
   {
    "title": "Quality Control Engineer, Tashkent",
@@ -1339,10 +1339,10 @@
    "link": "https://unjobs.org/vacancies/1794225680751",
    "deadline": "2026-11-16",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-11-30)",
    "found": "2026-11-10",
-   "status": "open",
-   "checked": "2026-11-22"
+   "status": "removed",
+   "checked": "2026-11-30"
   },
   {
    "title": "National Individual Consultancy- to support IPA 2020 project rehabilitation activities, Sarajevo, Bosnia and Herzegovina",
@@ -1892,7 +1892,7 @@
    "note": "",
    "found": "2026-10-28",
    "status": "open",
-   "checked": "2026-11-22"
+   "checked": "2026-11-30"
   },
   {
    "title": "Project Manager [Open to Tier 1 and 2 applicants], Sarajevo",
@@ -2450,10 +2450,10 @@
    "link": "https://unjobs.org/vacancies/1792558903984",
    "deadline": "",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-11-30)",
    "found": "2026-10-21",
-   "status": "open",
-   "checked": "2026-11-21"
+   "status": "removed",
+   "checked": "2026-11-30"
   },
   {
    "title": "Technical Expert for District Heating (WASH), Kyiv",
@@ -2907,17 +2907,6 @@
    "checked": "2026-10-29"
   },
   {
-   "title": "Manager, Facilities Transportation, Alamo",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791644019637",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-15)",
-   "found": "2026-10-13",
-   "status": "removed",
-   "checked": "2026-10-15"
-  },
-  {
    "title": "Education Infrastructure Engineer, Damascus",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1791813713952",
@@ -3080,7 +3069,7 @@
    "note": "",
    "found": "2026-10-08",
    "status": "open",
-   "checked": "2026-11-21"
+   "checked": "2026-11-30"
   },
   {
    "title": "Shelter and Settlement Team Leader, Cox's Bazar, Bangladesh",
@@ -3102,7 +3091,7 @@
    "note": "",
    "found": "2026-10-07",
    "status": "open",
-   "checked": "2026-11-21"
+   "checked": "2026-11-30"
   },
   {
    "title": "Director, Sustainable Infrastructure Portfolio and Implementation",
@@ -3171,17 +3160,6 @@
    "checked": "2026-11-28"
   },
   {
-   "title": "Project Coordinator",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791230820933",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-15)",
-   "found": "2026-10-06",
-   "status": "removed",
-   "checked": "2026-10-15"
-  },
-  {
    "title": "Civil Engineer (Water Resources Infrastructure Development and Management), Khartoum",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1791262902457",
@@ -3191,17 +3169,6 @@
    "found": "2026-10-06",
    "status": "open",
    "checked": "2026-11-28"
-  },
-  {
-   "title": "Shelter and WaSH Technical Assistant Yemen Hodeidah (National)",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791109153877",
-   "deadline": "",
-   "fit": "Low",
-   "note": "Posting removed (checked 2026-10-15)",
-   "found": "2026-10-06",
-   "status": "removed",
-   "checked": "2026-10-15"
   },
   {
    "title": "Shelter and WaSH Officer Yemen Hodeidah (National)",
@@ -3267,7 +3234,7 @@
    "note": "Check deadline + work permit",
    "found": "2026-10-05",
    "status": "open",
-   "checked": "2026-11-21"
+   "checked": "2026-11-30"
   },
   {
    "title": "Head of Building & IT Infrastructure Department",
@@ -3278,7 +3245,7 @@
    "note": "French is an asset",
    "found": "2026-10-05",
    "status": "open",
-   "checked": "2026-11-21"
+   "checked": "2026-11-30"
   },
   {
    "title": "Program Director for Europe",
@@ -3323,28 +3290,6 @@
    "found": "2026-10-05",
    "status": "open",
    "checked": "2026-11-25"
-  },
-  {
-   "title": "Contract Management Specialist",
-   "info": "UNOPS · Home-based",
-   "link": "https://careers.unops.org/",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Check it isn't local-hire only",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "ETC Construction Coordinator (5 positions)",
-   "info": "CTG · DR Congo",
-   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
-   "deadline": "2026-10-10",
-   "fit": "High",
-   "note": "Check French + nationality rules",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
   }
  ]
 }
