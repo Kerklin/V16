@@ -7,7 +7,7 @@
    },
    "ReliefWeb · infrastructure": {
     "last_ok": "2026-11-30",
-    "muted": ""
+    "muted": "2026-12-01T3"
    },
    "ReliefWeb · shelter": {
     "last_ok": "2026-11-30",
@@ -23,7 +23,7 @@
    },
    "ReliefWeb · engineer": {
     "last_ok": "2026-11-30",
-    "muted": ""
+    "muted": "2026-12-01T3"
    },
    "ReliefWeb · Bosnia and Herzegovina": {
     "last_ok": "2026-11-30",
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-01",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -54,7 +54,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-01",
     "muted": ""
    },
    "UNICEF · construction": {
@@ -3257,6 +3257,39 @@
    "found": "2026-10-05",
    "status": "open",
    "checked": "2026-11-25"
+  },
+  {
+   "title": "Contract Management Specialist",
+   "info": "UNOPS · Home-based",
+   "link": "https://careers.unops.org/",
+   "deadline": "2026-10-14",
+   "fit": "Medium",
+   "note": "Check it isn't local-hire only",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "ETC Construction Coordinator (5 positions)",
+   "info": "CTG · DR Congo",
+   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
+   "deadline": "2026-10-10",
+   "fit": "High",
+   "note": "Check French + nationality rules",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Construction Project Manager – 12-month fixed term",
+   "info": "Lidl Ireland · Dublin",
+   "link": "https://jobs.lidl.ie/jobs/construction-project-manager-12-month-fixed-term-dublin-24-755402",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "EU work permit needed",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
   }
  ]
 }
