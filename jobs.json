@@ -6,8 +6,8 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-11-30",
-    "muted": "2026-12-01T3"
+    "last_ok": "2026-12-02",
+    "muted": ""
    },
    "ReliefWeb · shelter": {
     "last_ok": "2026-11-30",
@@ -22,8 +22,8 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-11-30",
-    "muted": "2026-12-01T3"
+    "last_ok": "2026-12-02",
+    "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
     "last_ok": "2026-11-30",
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-01",
+    "last_ok": "2026-12-02",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -54,7 +54,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-01",
+    "last_ok": "2026-12-02",
     "muted": ""
    },
    "UNICEF · construction": {
@@ -63,11 +63,44 @@
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-12-01",
+  "maint": "2026-12-02",
   "vcheck": "2026-12-01",
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "WASH Officer",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4240931/wash-officer",
+   "deadline": "2026-12-07",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-02",
+   "status": "open",
+   "checked": "2026-12-02"
+  },
+  {
+   "title": "WASH and Shelter Programme Development Manager Nigeria Maiduguri",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri",
+   "deadline": "2027-05-31",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-02",
+   "status": "open",
+   "checked": "2026-12-02"
+  },
+  {
+   "title": "Mechanical Site Engineer (Rehabilitation of Wastewater Pump Stations, Networks and Stormwater Basins)",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4240424/mechanical-site-engineer-rehabilitation-wastewater-pump-stations-networks-and-stormwater-basins",
+   "deadline": "2026-12-08",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-02",
+   "status": "open",
+   "checked": "2026-12-02"
+  },
   {
    "title": "Civil Site Engineer (Rehabilitation of Wastewater Pump Stations, Networks and Stormwater Basins)",
    "info": "via ReliefWeb · construction",
@@ -448,10 +481,10 @@
    "link": "https://reliefweb.int/job/4239687/independent-infrastructure-and-service-delivery-specialist-consultancy-services",
    "deadline": "2026-11-26",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-02)",
    "found": "2026-11-24",
-   "status": "open",
-   "checked": "2026-11-24"
+   "status": "removed",
+   "checked": "2026-12-02"
   },
   {
    "title": "Shelter and WASH Specialist Lebanon",
@@ -462,7 +495,7 @@
    "note": "",
    "found": "2026-11-24",
    "status": "open",
-   "checked": "2026-11-24"
+   "checked": "2026-12-02"
   },
   {
    "title": "Shelter Project Engineer (5 positions), Afghanistan",
@@ -473,7 +506,7 @@
    "note": "",
    "found": "2026-11-24",
    "status": "open",
-   "checked": "2026-11-24"
+   "checked": "2026-12-02"
   },
   {
    "title": "Water & Shelter, Infrastructure (WASI) Officer (Engineer), West Area office (Herat Province ), Afghanistan",
@@ -484,7 +517,7 @@
    "note": "",
    "found": "2026-11-24",
    "status": "open",
-   "checked": "2026-11-24"
+   "checked": "2026-12-02"
   },
   {
    "title": "Construction Management Lead Engineer, East Jerusalem, occupied Palestinian territory",
@@ -492,10 +525,10 @@
    "link": "https://unjobs.org/vacancies/1795420885300",
    "deadline": "2026-11-30",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-02)",
    "found": "2026-11-24",
-   "status": "open",
-   "checked": "2026-11-24"
+   "status": "removed",
+   "checked": "2026-12-02"
   },
   {
    "title": "Construction Management Associate Engineer, Gaza, occupied Palestinian territory",
@@ -503,10 +536,10 @@
    "link": "https://unjobs.org/vacancies/1795161687376",
    "deadline": "2026-11-25",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-02)",
    "found": "2026-11-24",
-   "status": "open",
-   "checked": "2026-11-24"
+   "status": "removed",
+   "checked": "2026-12-02"
   },
   {
    "title": "Construction Management Engineer, Tshikapa, Democratic Republic Of Congo",
@@ -514,10 +547,10 @@
    "link": "https://unjobs.org/vacancies/1795161687773",
    "deadline": "2026-11-25",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-02)",
    "found": "2026-11-24",
-   "status": "open",
-   "checked": "2026-11-24"
+   "status": "removed",
+   "checked": "2026-12-02"
   },
   {
    "title": "Construction Management Engineer, Bukavu, Democratic Republic of Congo",
@@ -1595,7 +1628,7 @@
    "note": "",
    "found": "2026-11-04",
    "status": "open",
-   "checked": "2026-11-23"
+   "checked": "2026-12-02"
   },
   {
    "title": "(Senior) Investment Officer, Infrastructure Europe",
@@ -1606,7 +1639,7 @@
    "note": "",
    "found": "2026-11-04",
    "status": "open",
-   "checked": "2026-11-23"
+   "checked": "2026-12-02"
   },
   {
    "title": "INTERNATIONAL only - Construction Engineer Consultant- Teraina and Tabuaeran , UNICEF Pacific Multi-Country Office - WASH, 7 months, Office based with trip",
@@ -1848,7 +1881,7 @@
    "note": "",
    "found": "2026-10-29",
    "status": "open",
-   "checked": "2026-11-23"
+   "checked": "2026-12-02"
   },
   {
    "title": "Infrastructure Field Engineer (Consultant), Mykolaiv",
@@ -2288,7 +2321,7 @@
    "note": "",
    "found": "2026-10-23",
    "status": "open",
-   "checked": "2026-11-23"
+   "checked": "2026-12-02"
   },
   {
    "title": "SENIOR FACILITIES MANAGEMENT ASSISTANT, G7",
@@ -2409,7 +2442,7 @@
    "note": "",
    "found": "2026-10-22",
    "status": "open",
-   "checked": "2026-11-23"
+   "checked": "2026-12-02"
   },
   {
    "title": "Technical Expert for District Heating (WASH), Kyiv",
@@ -2574,7 +2607,7 @@
    "note": "",
    "found": "2026-10-19",
    "status": "open",
-   "checked": "2026-11-23"
+   "checked": "2026-12-02"
   },
   {
    "title": "Structural Engineer",
@@ -2984,17 +3017,6 @@
    "checked": "2026-10-31"
   },
   {
-   "title": "Shelter and Settlement Team Leader, Cox's Bazar, Bangladesh",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1791602789331",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-17)",
-   "found": "2026-10-10",
-   "status": "removed",
-   "checked": "2026-10-17"
-  },
-  {
    "title": "Shelter and Settlement Coordinator (Shelter, WASH and Infrastructure Coordinator), Beirut",
    "info": "via UNjobs · infrastructure projects",
    "link": "https://unjobs.org/vacancies/1791602788994",
@@ -3149,28 +3171,6 @@
    "checked": "2026-11-28"
   },
   {
-   "title": "Shelter and WaSH Officer Yemen Hodeidah (National)",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791109153601",
-   "deadline": "",
-   "fit": "Low",
-   "note": "Posting removed (checked 2026-10-17)",
-   "found": "2026-10-06",
-   "status": "removed",
-   "checked": "2026-10-17"
-  },
-  {
-   "title": "Wash & Shelter Coordinator CAR Bouar",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791109150945",
-   "deadline": "",
-   "fit": "Low",
-   "note": "Posting removed (checked 2026-10-17)",
-   "found": "2026-10-06",
-   "status": "removed",
-   "checked": "2026-10-17"
-  },
-  {
    "title": "Shelter and Settlement Coordinator (Shelter, WASH and Infrastructure Coordinator), Beirut, Lebanon",
    "info": "via UNjobs · infrastructure projects",
    "link": "https://unjobs.org/vacancies/1790951875279",
@@ -3259,37 +3259,15 @@
    "checked": "2026-11-25"
   },
   {
-   "title": "Contract Management Specialist",
-   "info": "UNOPS · Home-based",
-   "link": "https://careers.unops.org/",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Check it isn't local-hire only",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "ETC Construction Coordinator (5 positions)",
-   "info": "CTG · DR Congo",
-   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
-   "deadline": "2026-10-10",
-   "fit": "High",
-   "note": "Check French + nationality rules",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
    "title": "Construction Project Manager – 12-month fixed term",
    "info": "Lidl Ireland · Dublin",
    "link": "https://jobs.lidl.ie/jobs/construction-project-manager-12-month-fixed-term-dublin-24-755402",
    "deadline": "",
    "fit": "Medium",
-   "note": "EU work permit needed",
+   "note": "Posting removed (checked 2026-12-02)",
    "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
+   "status": "removed",
+   "checked": "2026-12-02"
   }
  ]
 }
