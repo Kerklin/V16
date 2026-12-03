@@ -10,7 +10,7 @@
     "muted": ""
    },
    "ReliefWeb · shelter": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-03",
     "muted": ""
    },
    "ReliefWeb · architect": {
@@ -26,7 +26,7 @@
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-03",
     "muted": ""
    },
    "unvacancies · engineering": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-03",
     "muted": ""
    },
    "UNjobs · construction": {
@@ -59,15 +59,37 @@
    },
    "UNICEF · construction": {
     "last_ok": "2026-11-17",
-    "muted": "2026-11-30T2"
+    "muted": "2026-12-03T2"
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-12-02",
+  "maint": "2026-12-03",
   "vcheck": "2026-12-01",
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "External Endline Evaluation - WaSH, food security, winterization, and shelter for conflict-affected IDPs and host communities",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4240324/external-endline-evaluation-wash-food-security-winterization-and-shelter-conflict-affected-idps-and-host-communities",
+   "deadline": "2026-12-10",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-03",
+   "status": "open",
+   "checked": "2026-12-03"
+  },
+  {
+   "title": "VA26P202V01 Project Manager (IP3), Sarajevo, Bosnia and Herzegovina",
+   "info": "via UNjobs · Bosnia and Herzegovina",
+   "link": "https://unjobs.org/vacancies/1796081351342",
+   "deadline": "",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-03",
+   "status": "open",
+   "checked": "2026-12-03"
+  },
   {
    "title": "WASH Officer",
    "info": "via ReliefWeb · infrastructure",
@@ -558,10 +580,10 @@
    "link": "https://unjobs.org/vacancies/1795176082720",
    "deadline": "2026-11-24",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-24",
-   "status": "open",
-   "checked": "2026-11-24"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "Civil Engineer, Manakara, Madagascar",
@@ -569,10 +591,10 @@
    "link": "https://unjobs.org/vacancies/1795190488255",
    "deadline": "",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-24",
-   "status": "open",
-   "checked": "2026-11-24"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "Civil Engineer, Harare",
@@ -583,7 +605,7 @@
    "note": "",
    "found": "2026-11-24",
    "status": "open",
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "title": "Field Engineer, Malakal, Rumbek, Rubkona & Twic, Juba",
@@ -591,10 +613,10 @@
    "link": "https://unjobs.org/vacancies/1795323684768",
    "deadline": "",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-24",
-   "status": "open",
-   "checked": "2026-11-24"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "Program Manager - International Hire",
@@ -1130,10 +1152,10 @@
    "link": "https://unjobs.org/vacancies/1794916847840",
    "deadline": "",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-18",
-   "status": "open",
-   "checked": "2026-11-24"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "WASH Engineer, Mindanao, Philippines",
@@ -1144,7 +1166,7 @@
    "note": "",
    "found": "2026-11-18",
    "status": "open",
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "title": "Market Infrastructure Specialist in the Project Management Office for the digital euro, Frankfurt am Main, Germany",
@@ -1152,10 +1174,10 @@
    "link": "https://unjobs.org/vacancies/1794459646064",
    "deadline": "2028-03-31",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-18",
-   "status": "open",
-   "checked": "2026-11-24"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "Civil Engineer QA/QC (3 positions), Haiti",
@@ -1163,10 +1185,10 @@
    "link": "https://unjobs.org/vacancies/1794944927916",
    "deadline": "2026-11-24",
    "fit": "Low",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-18",
-   "status": "open",
-   "checked": "2026-11-24"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "Civil Engineer, Home Based",
@@ -1174,10 +1196,10 @@
    "link": "https://unjobs.org/vacancies/1794909684411",
    "deadline": "2026-12-01",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-18",
-   "status": "open",
-   "checked": "2026-11-24"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "Local Individual Contractor (Civil Work Engineer), Dushanbe",
@@ -1185,10 +1207,10 @@
    "link": "https://unjobs.org/vacancies/1794916848324",
    "deadline": "",
    "fit": "Low",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-18",
-   "status": "open",
-   "checked": "2026-11-24"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "Senior Facilities Management, Infrastructure & Sustainability Consultant",
@@ -1309,7 +1331,7 @@
    "note": "",
    "found": "2026-11-12",
    "status": "open",
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg",
@@ -1562,7 +1584,7 @@
    "note": "",
    "found": "2026-11-06",
    "status": "open",
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "title": "CRFM-Hydro-Engineering Expert for Climate-Resilient Flood Management",
@@ -1573,7 +1595,7 @@
    "note": "",
    "found": "2026-11-06",
    "status": "open",
-   "checked": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "title": "Civil Engineer (Project Management and Construction Supervision), Kabul",
@@ -1603,10 +1625,10 @@
    "link": "https://unjobs.org/vacancies/1793854878525",
    "deadline": "",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-03)",
    "found": "2026-11-05",
-   "status": "open",
-   "checked": "2026-11-24"
+   "status": "removed",
+   "checked": "2026-12-03"
   },
   {
    "title": "Senior Project Manager (Infrastructure)",
@@ -3048,17 +3070,6 @@
    "found": "2026-10-09",
    "status": "removed",
    "checked": "2026-10-25"
-  },
-  {
-   "title": "Batch recruitment of 2 position: Construction Officer, NO-2, Temporary Appointment position, Ukraine (Kharkiv, Odesa)",
-   "info": "via UNICEF · construction",
-   "link": "https://jobs.unicef.org/en-us/job/596177/batch-recruitment-of-2-position-construction-officer-no2-temporary-appointment-position-ukraine-kharkiv-odesa",
-   "deadline": "2026-10-18",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-14)",
-   "found": "2026-10-08",
-   "status": "removed",
-   "checked": "2026-11-14"
   },
   {
    "title": "Senior Expert for Water Utilities and District Heating (WASH), Kyiv",
