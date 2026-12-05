@@ -6,8 +6,8 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-02",
-    "muted": "2026-12-04T3"
+    "last_ok": "2026-12-05",
+    "muted": ""
    },
    "ReliefWeb · shelter": {
     "last_ok": "2026-12-05",
@@ -22,8 +22,8 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-02",
-    "muted": "2026-12-04T3"
+    "last_ok": "2026-12-05",
+    "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
     "last_ok": "2026-12-05",
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-04",
+    "last_ok": "2026-12-05",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -54,7 +54,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-04",
+    "last_ok": "2026-12-05",
     "muted": ""
    },
    "UNICEF · construction": {
@@ -68,6 +68,17 @@
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "Applied AI Engineer, Programs",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4241253/applied-ai-engineer-programs",
+   "deadline": "2027-02-28",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-05",
+   "status": "open",
+   "checked": "2026-12-05"
+  },
   {
    "title": "Program Assistant (WASH and Infrastructure)",
    "info": "via ReliefWeb · shelter",

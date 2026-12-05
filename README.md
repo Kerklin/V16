@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**78 open jobs** (🟢 41 · 🟡 34 · ⚪ 3) · updated 2026-12-05 · checks every 5 minutes · sources working today: 6 of 15 · AI today: 0 of 130 requests
+**79 open jobs** (🟢 42 · 🟡 34 · ⚪ 3) · updated 2026-12-05 · checks every 5 minutes · sources working today: 10 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -36,6 +36,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Manager, Health Infrastructure (Surkhet, Nepal)](https://reliefweb.int/job/4237408/project-manager-health-infrastructure-surkhet-nepal) | via ReliefWeb · construction | 2026-12-31 | 26 days | 🟢 High |  |
 | [Field Monitoring Engineer](https://reliefweb.int/job/4219684/field-monitoring-engineer) | via ReliefWeb · engineer | 2026-12-31 | 26 days | 🟢 High |  |
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · infrastructure | 2027-01-10 | 36 days | 🟢 High |  |
+| [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) 🆕 | via ReliefWeb · infrastructure | 2027-02-28 | 85 days | 🟢 High |  |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 177 days | 🟢 High |  |
 | [VA26P202V01 Project Manager (IP3), Sarajevo, Bosnia and Herzegovina](https://unjobs.org/vacancies/1796081351342) 🆕 | via UNjobs · Bosnia and Herzegovina | – | check | 🟢 High |  |
 | [Site Engineer- Limited Duration Contract (LDC)- Area Office Hebron-for roster purposes -For Internal & External Candidates- Project Funded- Grade, E](https://unjobs.org/vacancies/1796040052904) | via UNjobs · infrastructure projects | – | check | 🟢 High |  |
@@ -323,19 +324,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | Source | Last worked |
 |---|---|
 | ReliefWeb · construction | 2026-12-01 |
-| ReliefWeb · infrastructure | 2026-12-02 |
+| ReliefWeb · infrastructure | 2026-12-05 |
 | ReliefWeb · shelter | 2026-12-05 |
 | ReliefWeb · architect | 2026-12-05 |
 | ReliefWeb · housing | 2026-12-01 |
-| ReliefWeb · engineer | 2026-12-02 |
+| ReliefWeb · engineer | 2026-12-05 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-05 |
 | unvacancies · engineering | 2026-12-05 |
 | unvacancies · UNOPS | 2026-12-01 |
-| unvacancies · UN-Habitat | 2026-12-04 |
+| unvacancies · UN-Habitat | 2026-12-05 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-05 |
 | UNjobs · construction | 2026-12-05 |
 | UNjobs · infrastructure projects | 2026-12-01 |
-| UNOPS careers | 2026-12-04 |
+| UNOPS careers | 2026-12-05 |
 | UNICEF · construction | 2026-11-17 |
 
 </details>
