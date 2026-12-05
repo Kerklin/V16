@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**76 open jobs** (🟢 39 · 🟡 34 · ⚪ 3) · updated 2026-12-05 · checks every 5 minutes · sources working today: 3 of 15 · AI today: 0 of 130 requests
+**78 open jobs** (🟢 41 · 🟡 34 · ⚪ 3) · updated 2026-12-05 · checks every 5 minutes · sources working today: 6 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -20,6 +20,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Rwanda Construction Quality Assurance and Quality Check Engineer (Fixed-Term)](https://reliefweb.int/job/4228835/rwanda-construction-quality-assurance-and-quality-check-engineer-fixed-term) | via ReliefWeb · engineer | 2026-12-08 | 🔴 3 days | 🟢 High |  |
 | [Project Manager (Infrastructure), Kyiv](https://unjobs.org/vacancies/1796385669482) 🆕 | via UNjobs · construction | 2026-12-09 | 🔴 4 days | 🟢 High |  |
 | [Specialiste Wash - RCA](https://reliefweb.int/job/4240008/specialiste-wash-rca) | via ReliefWeb · construction | 2026-12-09 | 🔴 4 days | 🟢 High |  |
+| [Program Assistant (WASH and Infrastructure)](https://reliefweb.int/job/4241462/program-assistant-wash-and-infrastructure) 🆕 | via ReliefWeb · shelter | 2026-12-10 | 🔴 5 days | 🟢 High |  |
 | [External Endline Evaluation - WaSH, food security, winterization, and shelter for conflict-affected IDPs and host communities](https://reliefweb.int/job/4240324/external-endline-evaluation-wash-food-security-winterization-and-shelter-conflict-affected-idps-and-host-communities) 🆕 | via ReliefWeb · shelter | 2026-12-10 | 🔴 5 days | 🟢 High |  |
 | [Protection from Violence Project Manager South-Central Syria](https://reliefweb.int/job/4240123/protection-violence-project-manager-south-central-syria) | via ReliefWeb · shelter | 2026-12-10 | 🔴 5 days | 🟢 High |  |
 | [WatHab Energy Project Manager](https://unjobs.org/vacancies/1795842091663) | via UNjobs · construction | 2026-12-10 | 🔴 5 days | 🟢 High |  |
@@ -28,6 +29,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [WASH Engineer - Mindanao (Filipino Nationals Only)](https://reliefweb.int/job/4237881/wash-engineer-mindanao-filipino-nationals-only) | via ReliefWeb · engineer | 2026-12-10 | 🔴 5 days | 🟢 High |  |
 | [Shelter and WASH Specialist Lebanon](https://reliefweb.int/job/4239449/shelter-and-wash-specialist-lebanon) | via ReliefWeb · infrastructure | 2026-12-14 | 9 days | 🟢 High |  |
 | [Infrastructure Construction & Design Manager](https://www.drjobpro.com/bosnia-and-herzegovina/jobs/infrastructure-construction-design-manager-sarajevo-huawei-serbiahungary-rep-office-MU4J2B2F82PHSNG) | Huawei · Sarajevo | 2026-12-14 | 9 days | 🟢 High | Requires state professional exam + civil engineering degree |
+| [Infrastructure Lead](https://reliefweb.int/job/4241430/infrastructure-lead) 🆕 | via ReliefWeb · shelter | 2026-12-15 | 10 days | 🟢 High |  |
 | [Consultance – Gestionnaire Technique de Projets d’Abri – Shelter Research Unit (SRU) – Afrique de l’Est (AE)](https://reliefweb.int/job/4240135/consultance-gestionnaire-technique-de-projets-dabri-shelter-research-unit-sru-afrique-de-lest-ae) | via ReliefWeb · construction | 2026-12-15 | 10 days | 🟢 High |  |
 | [WATER AND SANITATION MANAGER - CONSTRUCTION (M/F/D)](https://reliefweb.int/job/4238906/water-and-sanitation-manager-construction-mfd) | via ReliefWeb · construction | 2026-12-17 | 12 days | 🟢 High |  |
 | [Program Manager - International Hire](https://reliefweb.int/job/4239325/program-manager-international-hire) | via ReliefWeb · infrastructure | 2026-12-31 | 26 days | 🟢 High |  |
@@ -322,15 +324,15 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 |---|---|
 | ReliefWeb · construction | 2026-12-01 |
 | ReliefWeb · infrastructure | 2026-12-02 |
-| ReliefWeb · shelter | 2026-12-03 |
+| ReliefWeb · shelter | 2026-12-05 |
 | ReliefWeb · architect | 2026-12-05 |
 | ReliefWeb · housing | 2026-12-01 |
 | ReliefWeb · engineer | 2026-12-02 |
-| ReliefWeb · Bosnia and Herzegovina | 2026-12-03 |
+| ReliefWeb · Bosnia and Herzegovina | 2026-12-05 |
 | unvacancies · engineering | 2026-12-05 |
 | unvacancies · UNOPS | 2026-12-01 |
 | unvacancies · UN-Habitat | 2026-12-04 |
-| UNjobs · Bosnia and Herzegovina | 2026-12-03 |
+| UNjobs · Bosnia and Herzegovina | 2026-12-05 |
 | UNjobs · construction | 2026-12-05 |
 | UNjobs · infrastructure projects | 2026-12-01 |
 | UNOPS careers | 2026-12-04 |

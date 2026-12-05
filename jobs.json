@@ -10,7 +10,7 @@
     "muted": "2026-12-04T3"
    },
    "ReliefWeb · shelter": {
-    "last_ok": "2026-12-03",
+    "last_ok": "2026-12-05",
     "muted": ""
    },
    "ReliefWeb · architect": {
@@ -26,7 +26,7 @@
     "muted": "2026-12-04T3"
    },
    "ReliefWeb · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-03",
+    "last_ok": "2026-12-05",
     "muted": ""
    },
    "unvacancies · engineering": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-03",
+    "last_ok": "2026-12-05",
     "muted": ""
    },
    "UNjobs · construction": {
@@ -59,7 +59,7 @@
    },
    "UNICEF · construction": {
     "last_ok": "2026-11-17",
-    "muted": "2026-12-03T2"
+    "muted": "2026-12-05T2"
    }
   },
   "since": "2026-10-06",
@@ -68,6 +68,28 @@
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "Program Assistant (WASH and Infrastructure)",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4241462/program-assistant-wash-and-infrastructure",
+   "deadline": "2026-12-10",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-05",
+   "status": "open",
+   "checked": "2026-12-05"
+  },
+  {
+   "title": "Infrastructure Lead",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4241430/infrastructure-lead",
+   "deadline": "2026-12-15",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-05",
+   "status": "open",
+   "checked": "2026-12-05"
+  },
   {
    "title": "Director, Building Engineering",
    "info": "via UNjobs · construction",
