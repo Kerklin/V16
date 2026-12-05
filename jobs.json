@@ -69,6 +69,28 @@
  },
  "jobs": [
   {
+   "title": "Director, Building Engineering",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796446864518",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-05",
+   "status": "open",
+   "checked": "2026-12-05"
+  },
+  {
+   "title": "Senior Director, Strategic Contract Management, Burnaby, Canada",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796446860970",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-05",
+   "status": "open",
+   "checked": "2026-12-05"
+  },
+  {
    "title": "Construction Engineer (NO-2), TA (7 months), #139597, Bujumbura, Burundi-ESAR (Open to Burundi Nationals Only)",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1796403653387",
@@ -3301,6 +3323,28 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
+  },
+  {
+   "title": "Contract Management Specialist",
+   "info": "UNOPS · Home-based",
+   "link": "https://careers.unops.org/",
+   "deadline": "2026-10-14",
+   "fit": "Medium",
+   "note": "Check it isn't local-hire only",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "ETC Construction Coordinator (5 positions)",
+   "info": "CTG · DR Congo",
+   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
+   "deadline": "2026-10-10",
+   "fit": "High",
+   "note": "Check French + nationality rules",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
   }
  ]
 }
