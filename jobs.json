@@ -14,7 +14,7 @@
     "muted": ""
    },
    "ReliefWeb · architect": {
-    "last_ok": "2026-12-05",
+    "last_ok": "2026-12-06",
     "muted": ""
    },
    "ReliefWeb · housing": {
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-05",
+    "last_ok": "2026-12-06",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-05",
+    "last_ok": "2026-12-06",
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
@@ -68,6 +68,39 @@
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "Supervision Environmental Engineer, Gaza",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796551294154",
+   "deadline": "",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-06",
+   "status": "open",
+   "checked": "2026-12-06"
+  },
+  {
+   "title": "Consultant Type A: WASH Field Engineer, Chuuk",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796558439717",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-06",
+   "status": "open",
+   "checked": "2026-12-06"
+  },
+  {
+   "title": "Civil Engineer Expert, Palangkaraya, Indonesia",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796468022874",
+   "deadline": "",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-06",
+   "status": "open",
+   "checked": "2026-12-06"
+  },
   {
    "title": "Applied AI Engineer, Programs",
    "info": "via ReliefWeb · infrastructure",
@@ -3334,6 +3367,28 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
+  },
+  {
+   "title": "Contract Management Specialist",
+   "info": "UNOPS · Home-based",
+   "link": "https://careers.unops.org/",
+   "deadline": "2026-10-14",
+   "fit": "Medium",
+   "note": "Check it isn't local-hire only",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "ETC Construction Coordinator (5 positions)",
+   "info": "CTG · DR Congo",
+   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
+   "deadline": "2026-10-10",
+   "fit": "High",
+   "note": "Check French + nationality rules",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
   }
  ]
 }

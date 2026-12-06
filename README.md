@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**75 open jobs** (🟢 39 · 🟡 33 · ⚪ 3) · updated 2026-12-06 · checks every 5 minutes · sources working today: 4 of 15 · AI today: 0 of 130 requests
+**78 open jobs** (🟢 41 · 🟡 34 · ⚪ 3) · updated 2026-12-06 · checks every 5 minutes · sources working today: 7 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -35,6 +35,8 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · infrastructure | 2027-01-10 | 35 days | 🟢 High |  |
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) 🆕 | via ReliefWeb · infrastructure | 2027-02-28 | 84 days | 🟢 High |  |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 176 days | 🟢 High |  |
+| [Supervision Environmental Engineer, Gaza](https://unjobs.org/vacancies/1796551294154) 🆕 | via UNjobs · construction | – | check | 🟢 High |  |
+| [Civil Engineer Expert, Palangkaraya, Indonesia](https://unjobs.org/vacancies/1796468022874) 🆕 | via UNjobs · construction | – | check | 🟢 High |  |
 | [VA26P202V01 Project Manager (IP3), Sarajevo, Bosnia and Herzegovina](https://unjobs.org/vacancies/1796081351342) | via UNjobs · Bosnia and Herzegovina | – | check | 🟢 High |  |
 | [Site Engineer- Limited Duration Contract (LDC)- Area Office Hebron-for roster purposes -For Internal & External Candidates- Project Funded- Grade, E](https://unjobs.org/vacancies/1796040052904) | via UNjobs · infrastructure projects | – | check | 🟢 High |  |
 | [Site Engineer- Limited Duration Contract (LDC)- Area Office Jerusalem- For Internal & External Candidates- Project Funded- Grade, E](https://unjobs.org/vacancies/1796040045786) | via UNjobs · infrastructure projects | – | check | 🟢 High |  |
@@ -56,6 +58,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Manager Burundi](https://reliefweb.int/job/4240150/project-manager-burundi) | via ReliefWeb · housing | 2026-12-14 | 8 days | 🟡 Medium |  |
 | [Project Manager - Ukraine](https://reliefweb.int/job/4240143/project-manager-ukraine) | via ReliefWeb · infrastructure | 2026-12-16 | 10 days | 🟡 Medium |  |
 | [Irrigation And Rural Infrastructure Engineer](https://unvacancies.org/jobs/irrigation-and-rural-infrastructure-engineer--2602357) | via unvacancies · engineering | 2026-12-17 | 11 days | 🟡 Medium |  |
+| [Consultant Type A: WASH Field Engineer, Chuuk](https://unjobs.org/vacancies/1796558439717) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Director, Building Engineering](https://unjobs.org/vacancies/1796446864518) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Senior Director, Strategic Contract Management, Burnaby, Canada](https://unjobs.org/vacancies/1796446860970) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Construction Engineer (NO-2), TA (7 months), #139597, Bujumbura, Burundi-ESAR (Open to Burundi Nationals Only)](https://unjobs.org/vacancies/1796403653387) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
@@ -86,7 +89,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Coordinator](https://reliefweb.int/job/4240013/project-coordinator) | via ReliefWeb · shelter | 2026-12-16 | 10 days | ⚪ Low |  |
 | [Civil Engineer, Harare](https://unjobs.org/vacancies/1795323709396) | via UNjobs · construction | – | check | ⚪ Low |  |
 
-<details><summary>Closed or removed (222)</summary>
+<details><summary>Closed or removed (224)</summary>
 
 | Job | Employer · place | Deadline | Left | Fit | Note |
 |---|---|---|---|---|---|
@@ -312,6 +315,8 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Senior Programme Manager – National Housing Support Programme](https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692) | UNOPS for UN-Habitat · Damascus · IICA-3 | 2026-10-30 | removed | 🟢 High | Posting removed (checked 2026-11-01) |
 | [Senior Programme Officer, Human Settlements (P-5)](https://careers.un.org/jobSearchDescription/284607) | UN-Habitat · Nairobi | 2026-11-07 | -29 days | 🟡 Medium | Urban planning/finance focus |
 | [Construction Project Manager – 12-month fixed term](https://jobs.lidl.ie/jobs/construction-project-manager-12-month-fixed-term-dublin-24-755402) | Lidl Ireland · Dublin | – | removed | 🟡 Medium | Posting removed (checked 2026-12-02) |
+| [Contract Management Specialist](https://careers.unops.org/) | UNOPS · Home-based | 2026-10-14 | -53 days | 🟡 Medium | Check it isn't local-hire only |
+| [ETC Construction Coordinator (5 positions)](https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167) | CTG · DR Congo | 2026-10-10 | -57 days | 🟢 High | Check French + nationality rules |
 
 </details>
 
@@ -322,15 +327,15 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | ReliefWeb · construction | 2026-12-01 |
 | ReliefWeb · infrastructure | 2026-12-06 |
 | ReliefWeb · shelter | 2026-12-05 |
-| ReliefWeb · architect | 2026-12-05 |
+| ReliefWeb · architect | 2026-12-06 |
 | ReliefWeb · housing | 2026-12-01 |
 | ReliefWeb · engineer | 2026-12-06 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-05 |
-| unvacancies · engineering | 2026-12-05 |
+| unvacancies · engineering | 2026-12-06 |
 | unvacancies · UNOPS | 2026-12-01 |
 | unvacancies · UN-Habitat | 2026-12-06 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-05 |
-| UNjobs · construction | 2026-12-05 |
+| UNjobs · construction | 2026-12-06 |
 | UNjobs · infrastructure projects | 2026-12-01 |
 | UNOPS careers | 2026-12-06 |
 | UNICEF · construction | 2026-11-17 |
