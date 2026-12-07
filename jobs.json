@@ -10,7 +10,7 @@
     "muted": ""
    },
    "ReliefWeb · shelter": {
-    "last_ok": "2026-12-05",
+    "last_ok": "2026-12-07",
     "muted": ""
    },
    "ReliefWeb · architect": {
@@ -26,7 +26,7 @@
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-05",
+    "last_ok": "2026-12-07",
     "muted": ""
    },
    "unvacancies · engineering": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-05",
+    "last_ok": "2026-12-07",
     "muted": ""
    },
    "UNjobs · construction": {
@@ -59,11 +59,11 @@
    },
    "UNICEF · construction": {
     "last_ok": "2026-11-17",
-    "muted": "2026-12-05T2"
+    "muted": "2026-12-07T0"
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-12-06",
+  "maint": "2026-12-07",
   "vcheck": "2026-12-01",
   "outdated": []
  },
@@ -407,7 +407,7 @@
    "note": "",
    "found": "2026-11-27",
    "status": "open",
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   {
    "title": "Project Manager - Ukraine",
@@ -418,7 +418,7 @@
    "note": "",
    "found": "2026-11-27",
    "status": "open",
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   {
    "title": "WASH Associate, Cox's Bazaar, Bangladesh",
@@ -426,10 +426,10 @@
    "link": "https://unjobs.org/vacancies/1795755792998",
    "deadline": "",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-07)",
    "found": "2026-11-27",
-   "status": "open",
-   "checked": "2026-11-27"
+   "status": "removed",
+   "checked": "2026-12-07"
   },
   {
    "title": "WASH Associate, Cox's Bazaar, Bangladesh",
@@ -437,10 +437,10 @@
    "link": "https://unjobs.org/vacancies/1795755792143",
    "deadline": "",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-07)",
    "found": "2026-11-27",
-   "status": "open",
-   "checked": "2026-11-27"
+   "status": "removed",
+   "checked": "2026-12-07"
   },
   {
    "title": "WASH Officer-Turkana, Nairobi",
@@ -448,10 +448,10 @@
    "link": "https://unjobs.org/vacancies/1795755718928",
    "deadline": "",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-07)",
    "found": "2026-11-27",
-   "status": "open",
-   "checked": "2026-11-27"
+   "status": "removed",
+   "checked": "2026-12-07"
   },
   {
    "title": "WaSH Field Officer (Infrastructure background) - Tyre (Re-advertised)",
@@ -462,7 +462,7 @@
    "note": "",
    "found": "2026-11-27",
    "status": "open",
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   {
    "title": "Energy Engineer, Kiribati",
@@ -470,10 +470,10 @@
    "link": "https://unjobs.org/vacancies/1795754360754",
    "deadline": "2026-12-04",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-07)",
    "found": "2026-11-27",
-   "status": "open",
-   "checked": "2026-11-27"
+   "status": "removed",
+   "checked": "2026-12-07"
   },
   {
    "title": "WaSH Field Officer (Infrastructure background) - Tyre (Re-advertised), Tyre, Lebanon",
@@ -998,10 +998,10 @@
    "link": "https://reliefweb.int/job/4239026/civil-engineer-lica-9-tarawa-kiribati",
    "deadline": "2026-12-02",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-07)",
    "found": "2026-11-20",
-   "status": "open",
-   "checked": "2026-11-27"
+   "status": "removed",
+   "checked": "2026-12-07"
   },
   {
    "title": "WASH Program Manager- Re-advertised - Syria Aleppo & Idleb",
@@ -1009,10 +1009,10 @@
    "link": "https://reliefweb.int/job/4239012/wash-program-manager-re-advertised-syria-aleppo-idleb",
    "deadline": "2026-12-03",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-07)",
    "found": "2026-11-20",
-   "status": "open",
-   "checked": "2026-11-27"
+   "status": "removed",
+   "checked": "2026-12-07"
   },
   {
    "title": "Project Manager ATLAS - Sudan",
@@ -1023,7 +1023,7 @@
    "note": "",
    "found": "2026-11-20",
    "status": "open",
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   {
    "title": "Senior Project Associate –Infrastructure Support, Kigoma",
@@ -1031,10 +1031,10 @@
    "link": "https://unjobs.org/vacancies/1795183240776",
    "deadline": "",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-07)",
    "found": "2026-11-20",
-   "status": "open",
-   "checked": "2026-11-27"
+   "status": "removed",
+   "checked": "2026-12-07"
   },
   {
    "title": "WaSH Field Officer (Infrastructure background) - Tyre",
@@ -1056,7 +1056,7 @@
    "note": "",
    "found": "2026-11-20",
    "status": "open",
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   {
    "title": "Irrigation And Rural Infrastructure Engineer",
@@ -1691,10 +1691,10 @@
    "link": "https://unjobs.org/vacancies/1793887285422",
    "deadline": "2026-11-25",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-07)",
    "found": "2026-11-07",
-   "status": "open",
-   "checked": "2026-11-26"
+   "status": "removed",
+   "checked": "2026-12-07"
   },
   {
    "title": "Project Manager (Infrastructure), Colombo, Sri Lanka",
@@ -1702,10 +1702,10 @@
    "link": "https://unjobs.org/vacancies/1793858479927",
    "deadline": "2026-11-19",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-07)",
    "found": "2026-11-07",
-   "status": "open",
-   "checked": "2026-11-26"
+   "status": "removed",
+   "checked": "2026-12-07"
   },
   {
    "title": "Project Engineer",
@@ -2973,50 +2973,6 @@
    "checked": "2026-10-25"
   },
   {
-   "title": "Emergency WASH Officer, Kyiv",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792101952882",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-22)",
-   "found": "2026-10-15",
-   "status": "removed",
-   "checked": "2026-10-22"
-  },
-  {
-   "title": "Senior Expert for Water Utilities and District Heating (WASH), Kyiv",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792101948135",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-22)",
-   "found": "2026-10-15",
-   "status": "removed",
-   "checked": "2026-10-22"
-  },
-  {
-   "title": "WASH Officer CAR Kaga Bandoro, Kaga-Bandoro",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792083873447",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-22)",
-   "found": "2026-10-15",
-   "status": "removed",
-   "checked": "2026-10-22"
-  },
-  {
-   "title": "WASH Technical Assistant CAR Kaga Bandoro, Kaga-Bandoro",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792083872868",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-22)",
-   "found": "2026-10-15",
-   "status": "removed",
-   "checked": "2026-10-22"
-  },
-  {
    "title": "Senior Project Engineer – Solar & BESS, Brisbane, CA",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1792029648292",
@@ -3103,17 +3059,6 @@
    "found": "2026-10-15",
    "status": "removed",
    "checked": "2026-11-05"
-  },
-  {
-   "title": "Technical support for WASH in Schools and Systems Strengthening, Madhesh Province (National, Office based with travel), 6 months, Janakpur, Nepal",
-   "info": "via UNICEF · construction",
-   "link": "https://jobs.unicef.org/en-us/job/596270/technical-support-for-wash-in-schools-and-systems-strengthening-madhesh-province-national-office-based-with-travel-6-months-janakpur-nepal",
-   "deadline": "2026-10-22",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-12)",
-   "found": "2026-10-13",
-   "status": "removed",
-   "checked": "2026-11-12"
   },
   {
    "title": "Project Manager - Infrastructure (Integrated Solid Waste Management), Colombo",
@@ -3367,28 +3312,6 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
-  },
-  {
-   "title": "Contract Management Specialist",
-   "info": "UNOPS · Home-based",
-   "link": "https://careers.unops.org/",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Check it isn't local-hire only",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "ETC Construction Coordinator (5 positions)",
-   "info": "CTG · DR Congo",
-   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
-   "deadline": "2026-10-10",
-   "fit": "High",
-   "note": "Check French + nationality rules",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
   }
  ]
 }
