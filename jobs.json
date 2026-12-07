@@ -59,7 +59,7 @@
    },
    "UNICEF · construction": {
     "last_ok": "2026-11-17",
-    "muted": "2026-12-07T0"
+    "muted": "2026-12-07T2"
    }
   },
   "since": "2026-10-06",
@@ -68,6 +68,28 @@
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "WASH Sector Sub-National Co-Coordinator Syria Aleppo",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4241559/wash-sector-sub-national-co-coordinator-syria-aleppo",
+   "deadline": "2026-12-14",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-07",
+   "status": "open",
+   "checked": "2026-12-07"
+  },
+  {
+   "title": "Sub-National Shelter (NFI Sector ) Co-Coordinator Syria Homs",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4241555/sub-national-shelter-nfi-sector-co-coordinator-syria-homs",
+   "deadline": "2026-12-14",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-07",
+   "status": "open",
+   "checked": "2026-12-07"
+  },
   {
    "title": "Supervision Environmental Engineer, Gaza",
    "info": "via UNjobs · construction",
@@ -3312,6 +3334,28 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
+  },
+  {
+   "title": "Contract Management Specialist",
+   "info": "UNOPS · Home-based",
+   "link": "https://careers.unops.org/",
+   "deadline": "2026-10-14",
+   "fit": "Medium",
+   "note": "Check it isn't local-hire only",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "ETC Construction Coordinator (5 positions)",
+   "info": "CTG · DR Congo",
+   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
+   "deadline": "2026-10-10",
+   "fit": "High",
+   "note": "Check French + nationality rules",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
   }
  ]
 }
