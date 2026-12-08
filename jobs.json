@@ -69,6 +69,50 @@
  },
  "jobs": [
   {
+   "title": "WASH Technical Lead for Ukraine",
+   "info": "via ReliefWeb · housing",
+   "link": "https://reliefweb.int/job/4241749/wash-technical-lead-ukraine",
+   "deadline": "2026-12-31",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-08",
+   "status": "open",
+   "checked": "2026-12-08"
+  },
+  {
+   "title": "Project Manager Senegal",
+   "info": "via ReliefWeb · housing",
+   "link": "https://reliefweb.int/job/4241724/project-manager-senegal",
+   "deadline": "2026-12-24",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-08",
+   "status": "open",
+   "checked": "2026-12-08"
+  },
+  {
+   "title": "Senior Shelter Assistant, Kharkiv, Ukraine",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1796706534439",
+   "deadline": "",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-08",
+   "status": "open",
+   "checked": "2026-12-08"
+  },
+  {
+   "title": "Site Engineer (Civil), Blantyre",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1796702459999",
+   "deadline": "2026-12-31",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-08",
+   "status": "open",
+   "checked": "2026-12-08"
+  },
+  {
    "title": "Civil Engineer",
    "info": "via unvacancies · UNOPS",
    "link": "https://unvacancies.org/jobs/civil-engineer-OPS-5449",
@@ -3356,6 +3400,28 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
+  },
+  {
+   "title": "Contract Management Specialist",
+   "info": "UNOPS · Home-based",
+   "link": "https://careers.unops.org/",
+   "deadline": "2026-10-14",
+   "fit": "Medium",
+   "note": "Check it isn't local-hire only",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "ETC Construction Coordinator (5 positions)",
+   "info": "CTG · DR Congo",
+   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
+   "deadline": "2026-10-10",
+   "fit": "High",
+   "note": "Check French + nationality rules",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
   }
  ]
 }
