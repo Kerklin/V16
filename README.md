@@ -4,39 +4,38 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**75 open jobs** (🟢 42 · 🟡 30 · ⚪ 3) · updated 2026-12-07 · checks every 5 minutes · sources working today: 3 of 15 · AI today: 0 of 130 requests
+**76 open jobs** (🟢 39 · 🟡 32 · ⚪ 5) · updated 2026-12-08 · checks every 5 minutes · sources working today: 4 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
 | Job | Employer · place | Deadline | Left | Fit | Note |
 |---|---|---|---|---|---|
-| [WASH Officer](https://reliefweb.int/job/4240931/wash-officer) | via ReliefWeb · infrastructure | 2026-12-07 | 🔴 0 days | 🟢 High |  |
-| [Mechanical Site Engineer (Rehabilitation of Wastewater Pump Stations, Networks and Stormwater Basins)](https://reliefweb.int/job/4240424/mechanical-site-engineer-rehabilitation-wastewater-pump-stations-networks-and-stormwater-basins) | via ReliefWeb · infrastructure | 2026-12-08 | 🔴 1 days | 🟢 High |  |
-| [Civil Site Engineer (Rehabilitation of Wastewater Pump Stations, Networks and Stormwater Basins)](https://reliefweb.int/job/4240423/civil-site-engineer-rehabilitation-wastewater-pump-stations-networks-and-stormwater-basins) | via ReliefWeb · construction | 2026-12-08 | 🔴 1 days | 🟢 High |  |
-| [AI Platform Engineer](https://reliefweb.int/job/4233231/ai-platform-engineer) | via ReliefWeb · engineer | 2026-12-08 | 🔴 1 days | 🟢 High |  |
-| [Rwanda Construction Quality Assurance and Quality Check Engineer (Fixed-Term)](https://reliefweb.int/job/4228835/rwanda-construction-quality-assurance-and-quality-check-engineer-fixed-term) | via ReliefWeb · engineer | 2026-12-08 | 🔴 1 days | 🟢 High |  |
-| [Project Manager (Infrastructure), Kyiv](https://unjobs.org/vacancies/1796385669482) 🆕 | via UNjobs · construction | 2026-12-09 | 🔴 2 days | 🟢 High |  |
-| [Specialiste Wash - RCA](https://reliefweb.int/job/4240008/specialiste-wash-rca) | via ReliefWeb · construction | 2026-12-09 | 🔴 2 days | 🟢 High |  |
-| [Program Assistant (WASH and Infrastructure)](https://reliefweb.int/job/4241462/program-assistant-wash-and-infrastructure) 🆕 | via ReliefWeb · shelter | 2026-12-10 | 🔴 3 days | 🟢 High |  |
-| [External Endline Evaluation - WaSH, food security, winterization, and shelter for conflict-affected IDPs and host communities](https://reliefweb.int/job/4240324/external-endline-evaluation-wash-food-security-winterization-and-shelter-conflict-affected-idps-and-host-communities) | via ReliefWeb · shelter | 2026-12-10 | 🔴 3 days | 🟢 High |  |
-| [Protection from Violence Project Manager South-Central Syria](https://reliefweb.int/job/4240123/protection-violence-project-manager-south-central-syria) | via ReliefWeb · shelter | 2026-12-10 | 🔴 3 days | 🟢 High |  |
-| [WatHab Energy Project Manager](https://unjobs.org/vacancies/1795842091663) | via UNjobs · construction | 2026-12-10 | 🔴 3 days | 🟢 High |  |
-| [ICLA Project Manager Tripoli Libya](https://reliefweb.int/job/4240166/icla-project-manager-tripoli-libya) | via ReliefWeb · housing | 2026-12-10 | 🔴 3 days | 🟢 High |  |
-| [Project Manager ATLAS - Sudan](https://reliefweb.int/job/4239070/project-manager-atlas-sudan) | via ReliefWeb · housing | 2026-12-10 | 🔴 3 days | 🟢 High |  |
-| [WASH Engineer - Mindanao (Filipino Nationals Only)](https://reliefweb.int/job/4237881/wash-engineer-mindanao-filipino-nationals-only) | via ReliefWeb · engineer | 2026-12-10 | 🔴 3 days | 🟢 High |  |
-| [WASH Sector Sub-National Co-Coordinator Syria Aleppo](https://reliefweb.int/job/4241559/wash-sector-sub-national-co-coordinator-syria-aleppo) 🆕 | via ReliefWeb · shelter | 2026-12-14 | 🔴 7 days | 🟢 High |  |
-| [Sub-National Shelter (NFI Sector ) Co-Coordinator Syria Homs](https://reliefweb.int/job/4241555/sub-national-shelter-nfi-sector-co-coordinator-syria-homs) 🆕 | via ReliefWeb · shelter | 2026-12-14 | 🔴 7 days | 🟢 High |  |
-| [Shelter and WASH Specialist Lebanon](https://reliefweb.int/job/4239449/shelter-and-wash-specialist-lebanon) | via ReliefWeb · infrastructure | 2026-12-14 | 🔴 7 days | 🟢 High |  |
-| [Infrastructure Construction & Design Manager](https://www.drjobpro.com/bosnia-and-herzegovina/jobs/infrastructure-construction-design-manager-sarajevo-huawei-serbiahungary-rep-office-MU4J2B2F82PHSNG) | Huawei · Sarajevo | 2026-12-14 | 🔴 7 days | 🟢 High | Requires state professional exam + civil engineering degree |
-| [Infrastructure Lead](https://reliefweb.int/job/4241430/infrastructure-lead) 🆕 | via ReliefWeb · shelter | 2026-12-15 | 8 days | 🟢 High |  |
-| [Consultance – Gestionnaire Technique de Projets d’Abri – Shelter Research Unit (SRU) – Afrique de l’Est (AE)](https://reliefweb.int/job/4240135/consultance-gestionnaire-technique-de-projets-dabri-shelter-research-unit-sru-afrique-de-lest-ae) | via ReliefWeb · construction | 2026-12-15 | 8 days | 🟢 High |  |
-| [WATER AND SANITATION MANAGER - CONSTRUCTION (M/F/D)](https://reliefweb.int/job/4238906/water-and-sanitation-manager-construction-mfd) | via ReliefWeb · construction | 2026-12-17 | 10 days | 🟢 High |  |
-| [Program Manager - International Hire](https://reliefweb.int/job/4239325/program-manager-international-hire) | via ReliefWeb · infrastructure | 2026-12-31 | 24 days | 🟢 High |  |
-| [Project Manager, Health Infrastructure (Surkhet, Nepal)](https://reliefweb.int/job/4237408/project-manager-health-infrastructure-surkhet-nepal) | via ReliefWeb · construction | 2026-12-31 | 24 days | 🟢 High |  |
-| [Field Monitoring Engineer](https://reliefweb.int/job/4219684/field-monitoring-engineer) | via ReliefWeb · engineer | 2026-12-31 | 24 days | 🟢 High |  |
-| [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · infrastructure | 2027-01-10 | 34 days | 🟢 High |  |
-| [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) 🆕 | via ReliefWeb · infrastructure | 2027-02-28 | 83 days | 🟢 High |  |
-| [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 175 days | 🟢 High |  |
+| [Mechanical Site Engineer (Rehabilitation of Wastewater Pump Stations, Networks and Stormwater Basins)](https://reliefweb.int/job/4240424/mechanical-site-engineer-rehabilitation-wastewater-pump-stations-networks-and-stormwater-basins) | via ReliefWeb · infrastructure | 2026-12-08 | 🔴 0 days | 🟢 High |  |
+| [Civil Site Engineer (Rehabilitation of Wastewater Pump Stations, Networks and Stormwater Basins)](https://reliefweb.int/job/4240423/civil-site-engineer-rehabilitation-wastewater-pump-stations-networks-and-stormwater-basins) | via ReliefWeb · construction | 2026-12-08 | 🔴 0 days | 🟢 High |  |
+| [AI Platform Engineer](https://reliefweb.int/job/4233231/ai-platform-engineer) | via ReliefWeb · engineer | 2026-12-08 | 🔴 0 days | 🟢 High |  |
+| [Rwanda Construction Quality Assurance and Quality Check Engineer (Fixed-Term)](https://reliefweb.int/job/4228835/rwanda-construction-quality-assurance-and-quality-check-engineer-fixed-term) | via ReliefWeb · engineer | 2026-12-08 | 🔴 0 days | 🟢 High |  |
+| [Project Manager (Infrastructure), Kyiv](https://unjobs.org/vacancies/1796385669482) | via UNjobs · construction | 2026-12-09 | 🔴 1 days | 🟢 High |  |
+| [Specialiste Wash - RCA](https://reliefweb.int/job/4240008/specialiste-wash-rca) | via ReliefWeb · construction | 2026-12-09 | 🔴 1 days | 🟢 High |  |
+| [Program Assistant (WASH and Infrastructure)](https://reliefweb.int/job/4241462/program-assistant-wash-and-infrastructure) | via ReliefWeb · shelter | 2026-12-10 | 🔴 2 days | 🟢 High |  |
+| [External Endline Evaluation - WaSH, food security, winterization, and shelter for conflict-affected IDPs and host communities](https://reliefweb.int/job/4240324/external-endline-evaluation-wash-food-security-winterization-and-shelter-conflict-affected-idps-and-host-communities) | via ReliefWeb · shelter | 2026-12-10 | 🔴 2 days | 🟢 High |  |
+| [Protection from Violence Project Manager South-Central Syria](https://reliefweb.int/job/4240123/protection-violence-project-manager-south-central-syria) | via ReliefWeb · shelter | 2026-12-10 | 🔴 2 days | 🟢 High |  |
+| [WatHab Energy Project Manager](https://unjobs.org/vacancies/1795842091663) | via UNjobs · construction | 2026-12-10 | 🔴 2 days | 🟢 High |  |
+| [ICLA Project Manager Tripoli Libya](https://reliefweb.int/job/4240166/icla-project-manager-tripoli-libya) | via ReliefWeb · housing | 2026-12-10 | 🔴 2 days | 🟢 High |  |
+| [Project Manager ATLAS - Sudan](https://reliefweb.int/job/4239070/project-manager-atlas-sudan) | via ReliefWeb · housing | 2026-12-10 | 🔴 2 days | 🟢 High |  |
+| [WASH Engineer - Mindanao (Filipino Nationals Only)](https://reliefweb.int/job/4237881/wash-engineer-mindanao-filipino-nationals-only) | via ReliefWeb · engineer | 2026-12-10 | 🔴 2 days | 🟢 High |  |
+| [WASH Sector Sub-National Co-Coordinator Syria Aleppo](https://reliefweb.int/job/4241559/wash-sector-sub-national-co-coordinator-syria-aleppo) 🆕 | via ReliefWeb · shelter | 2026-12-14 | 🔴 6 days | 🟢 High |  |
+| [Sub-National Shelter (NFI Sector ) Co-Coordinator Syria Homs](https://reliefweb.int/job/4241555/sub-national-shelter-nfi-sector-co-coordinator-syria-homs) 🆕 | via ReliefWeb · shelter | 2026-12-14 | 🔴 6 days | 🟢 High |  |
+| [Shelter and WASH Specialist Lebanon](https://reliefweb.int/job/4239449/shelter-and-wash-specialist-lebanon) | via ReliefWeb · infrastructure | 2026-12-14 | 🔴 6 days | 🟢 High |  |
+| [Infrastructure Construction & Design Manager](https://www.drjobpro.com/bosnia-and-herzegovina/jobs/infrastructure-construction-design-manager-sarajevo-huawei-serbiahungary-rep-office-MU4J2B2F82PHSNG) | Huawei · Sarajevo | 2026-12-14 | 🔴 6 days | 🟢 High | Requires state professional exam + civil engineering degree |
+| [Infrastructure Lead](https://reliefweb.int/job/4241430/infrastructure-lead) | via ReliefWeb · shelter | 2026-12-15 | 🔴 7 days | 🟢 High |  |
+| [Consultance – Gestionnaire Technique de Projets d’Abri – Shelter Research Unit (SRU) – Afrique de l’Est (AE)](https://reliefweb.int/job/4240135/consultance-gestionnaire-technique-de-projets-dabri-shelter-research-unit-sru-afrique-de-lest-ae) | via ReliefWeb · construction | 2026-12-15 | 🔴 7 days | 🟢 High |  |
+| [WATER AND SANITATION MANAGER - CONSTRUCTION (M/F/D)](https://reliefweb.int/job/4238906/water-and-sanitation-manager-construction-mfd) | via ReliefWeb · construction | 2026-12-17 | 9 days | 🟢 High |  |
+| [Program Manager - International Hire](https://reliefweb.int/job/4239325/program-manager-international-hire) | via ReliefWeb · infrastructure | 2026-12-31 | 23 days | 🟢 High |  |
+| [Project Manager, Health Infrastructure (Surkhet, Nepal)](https://reliefweb.int/job/4237408/project-manager-health-infrastructure-surkhet-nepal) | via ReliefWeb · construction | 2026-12-31 | 23 days | 🟢 High |  |
+| [Field Monitoring Engineer](https://reliefweb.int/job/4219684/field-monitoring-engineer) | via ReliefWeb · engineer | 2026-12-31 | 23 days | 🟢 High |  |
+| [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · infrastructure | 2027-01-10 | 33 days | 🟢 High |  |
+| [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · infrastructure | 2027-02-28 | 82 days | 🟢 High |  |
+| [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 174 days | 🟢 High |  |
 | [Supervision Environmental Engineer, Gaza](https://unjobs.org/vacancies/1796551294154) 🆕 | via UNjobs · construction | – | check | 🟢 High |  |
 | [Civil Engineer Expert, Palangkaraya, Indonesia](https://unjobs.org/vacancies/1796468022874) 🆕 | via UNjobs · construction | – | check | 🟢 High |  |
 | [VA26P202V01 Project Manager (IP3), Sarajevo, Bosnia and Herzegovina](https://unjobs.org/vacancies/1796081351342) | via UNjobs · Bosnia and Herzegovina | – | check | 🟢 High |  |
@@ -46,27 +45,27 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [WaSH Field Officer (Infrastructure background) - Tyre (Re-advertised), Tyre, Lebanon](https://unjobs.org/vacancies/1795730546809) | via UNjobs · construction | – | check | 🟢 High |  |
 | [Assistant Technical Officer – WASH (Konduga), Nigeria (Any)](https://unjobs.org/vacancies/1795582918355) | via UNjobs · construction | – | check | 🟢 High |  |
 | [Water & Shelter, Infrastructure (WASI) Officer (Engineer), West Area office (Herat Province ), Afghanistan](https://unjobs.org/vacancies/1795410065168) | via UNjobs · construction | – | check | 🟢 High |  |
-| [Emergency Program Manager II -JWBG, Gaza](https://unjobs.org/vacancies/1794632743265) | via UNjobs · infrastructure projects | – | check | 🟢 High |  |
 | [PALESTINE - WASH PROGRAM MANAGER (M/F) - GAZA, Palestine](https://unjobs.org/vacancies/1793048987493) | via UNjobs · construction | – | check | 🟢 High |  |
 | [Construction and Engineer, Program Design Specialist, United States, United States](https://unjobs.org/vacancies/1793049615470) | via UNjobs · construction | – | check | 🟢 High |  |
 | [Commercial Project Manager (m/f/d), Sarajevo, Bosnia and Herzegovina](https://unjobs.org/vacancies/1778607480538) | via UNjobs · Bosnia and Herzegovina | – | check | 🟢 High |  |
-| [Civil Engineer (Water Resources Infrastructure Development and Management), Khartoum](https://unjobs.org/vacancies/1791262902457) | via UNjobs · construction | – | check | 🟢 High |  |
 | [Architect / Civil Engineer – Building in Existing Buildings (Req 3412)](https://jobboerse.strabag.at/job-detail.php?ReqId=3412&language=AT_EN) | STRABAG · Austria | – | check | 🟢 High | Check deadline + work permit |
-| [Senior Project Manager (Infrastructure), N'Djamena, Chad](https://unjobs.org/vacancies/1795514494559) | via UNjobs · infrastructure projects | 2026-12-09 | 🔴 2 days | 🟡 Medium |  |
-| [Senior Project Manager (Infrastructure)](https://unvacancies.org/jobs/senior-project-manager-infrastructure-OPS-5248) | via unvacancies · engineering | 2026-12-09 | 🔴 2 days | 🟡 Medium |  |
-| [Market Infrastructure Specialist - Financials team](https://unjobs.org/vacancies/1795323642042) | via UNjobs · infrastructure projects | 2026-12-11 | 🔴 4 days | 🟡 Medium |  |
-| [Project Manager Burundi](https://reliefweb.int/job/4240150/project-manager-burundi) | via ReliefWeb · housing | 2026-12-14 | 🔴 7 days | 🟡 Medium |  |
-| [Project Manager - Ukraine](https://reliefweb.int/job/4240143/project-manager-ukraine) | via ReliefWeb · infrastructure | 2026-12-16 | 9 days | 🟡 Medium |  |
-| [Irrigation And Rural Infrastructure Engineer](https://unvacancies.org/jobs/irrigation-and-rural-infrastructure-engineer--2602357) | via unvacancies · engineering | 2026-12-17 | 10 days | 🟡 Medium |  |
+| [Senior Project Manager (Infrastructure), N'Djamena, Chad](https://unjobs.org/vacancies/1795514494559) | via UNjobs · infrastructure projects | 2026-12-09 | 🔴 1 days | 🟡 Medium |  |
+| [Senior Project Manager (Infrastructure)](https://unvacancies.org/jobs/senior-project-manager-infrastructure-OPS-5248) | via unvacancies · engineering | 2026-12-09 | 🔴 1 days | 🟡 Medium |  |
+| [Civil Engineer, N'Djamena](https://unjobs.org/vacancies/1796637660296) 🆕 | via UNjobs · infrastructure projects | 2026-12-11 | 🔴 3 days | 🟡 Medium |  |
+| [Market Infrastructure Specialist - Financials team](https://unjobs.org/vacancies/1795323642042) | via UNjobs · infrastructure projects | 2026-12-11 | 🔴 3 days | 🟡 Medium |  |
+| [Project Manager Burundi](https://reliefweb.int/job/4240150/project-manager-burundi) | via ReliefWeb · housing | 2026-12-14 | 🔴 6 days | 🟡 Medium |  |
+| [Project Manager - Ukraine](https://reliefweb.int/job/4240143/project-manager-ukraine) | via ReliefWeb · infrastructure | 2026-12-16 | 8 days | 🟡 Medium |  |
+| [Irrigation And Rural Infrastructure Engineer](https://unvacancies.org/jobs/irrigation-and-rural-infrastructure-engineer--2602357) | via unvacancies · engineering | 2026-12-17 | 9 days | 🟡 Medium |  |
+| [Infrastructure Project Manager](https://unjobs.org/vacancies/1796360486823) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium |  |
+| [Civil/Structural Engineer](https://unjobs.org/vacancies/1796101290546) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium |  |
 | [Consultant Type A: WASH Field Engineer, Chuuk](https://unjobs.org/vacancies/1796558439717) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
-| [Director, Building Engineering](https://unjobs.org/vacancies/1796446864518) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
-| [Senior Director, Strategic Contract Management, Burnaby, Canada](https://unjobs.org/vacancies/1796446860970) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
-| [Construction Engineer (NO-2), TA (7 months), #139597, Bujumbura, Burundi-ESAR (Open to Burundi Nationals Only)](https://unjobs.org/vacancies/1796403653387) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
-| [Shelter and Settlement Technical Assistant DR Congo Bunia](https://unjobs.org/vacancies/1796403637857) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
+| [Director, Building Engineering](https://unjobs.org/vacancies/1796446864518) | via UNjobs · construction | – | check | 🟡 Medium |  |
+| [Senior Director, Strategic Contract Management, Burnaby, Canada](https://unjobs.org/vacancies/1796446860970) | via UNjobs · construction | – | check | 🟡 Medium |  |
+| [Construction Engineer (NO-2), TA (7 months), #139597, Bujumbura, Burundi-ESAR (Open to Burundi Nationals Only)](https://unjobs.org/vacancies/1796403653387) | via UNjobs · construction | – | check | 🟡 Medium |  |
+| [Shelter and Settlement Technical Assistant DR Congo Bunia](https://unjobs.org/vacancies/1796403637857) | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [COORDINATOR, PROGRAMME MANAGEMENT, P3](https://unjobs.org/vacancies/1796320854195) | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Civil Engineer](https://unjobs.org/vacancies/1796320846658) | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Shelter & WASH Technical Officer Ukraine Dnipro](https://unjobs.org/vacancies/1796317236701) | via UNjobs · construction | – | check | 🟡 Medium |  |
-| [WASH ADVISOR, ADEN, YEMEN](https://unjobs.org/vacancies/1795928512176) | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Engineering Technician](https://unjobs.org/vacancies/1795629746624) | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Water Infrastructure Specialist, Nairobi](https://unjobs.org/vacancies/1795582892400) | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Irrigation And Rural Infrastructure Engineer, Rome](https://unjobs.org/vacancies/1795150888034) | via UNjobs · construction | – | check | 🟡 Medium |  |
@@ -82,18 +81,22 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Senior Project Engineer – Oxy-Combustion, Brisbane, CA, United States](https://unjobs.org/vacancies/1792029650601) | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Head of Building & IT Infrastructure Department](https://talents.coe.int/en_GB/careersmarketplace/JobDetail/Head-of-Building-and-IT-Infrastructure-Department/1565) | Council of Europe · Strasbourg | – | check | 🟡 Medium | French is an asset |
 | [Program Director for Europe](https://habitat.wd12.myworkdayjobs.com/External/job/Bratislava-Slovakia/Program-Director-for-Europe_JR103615-1) | Habitat for Humanity · Bratislava | – | check | 🟡 Medium | Senior role |
-| [Civil Engineer](https://unvacancies.org/jobs/civil-engineer-N-289629) | via unvacancies · engineering | 2026-12-09 | 🔴 2 days | ⚪ Low |  |
-| [Project Coordinator](https://reliefweb.int/job/4240013/project-coordinator) | via ReliefWeb · shelter | 2026-12-16 | 9 days | ⚪ Low |  |
+| [Civil Engineer](https://unvacancies.org/jobs/civil-engineer-N-289629) | via unvacancies · engineering | 2026-12-09 | 🔴 1 days | ⚪ Low |  |
+| [Civil Engineer](https://unvacancies.org/jobs/civil-engineer-OPS-5449) 🆕 | via unvacancies · UNOPS | 2026-12-11 | 🔴 3 days | ⚪ Low |  |
+| [Project Coordinator](https://reliefweb.int/job/4240013/project-coordinator) | via ReliefWeb · shelter | 2026-12-16 | 8 days | ⚪ Low |  |
+| [Shelter and WASH Officer, Dadaab, Kenya](https://unjobs.org/vacancies/1796144442704) 🆕 | via UNjobs · infrastructure projects | – | check | ⚪ Low |  |
 | [Civil Engineer, Harare](https://unjobs.org/vacancies/1795323709396) | via UNjobs · construction | – | check | ⚪ Low |  |
 
-<details><summary>Closed or removed (224)</summary>
+<details><summary>Closed or removed (223)</summary>
 
 | Job | Employer · place | Deadline | Left | Fit | Note |
 |---|---|---|---|---|---|
-| [Project Manager (Infrastructure), Luanda](https://unjobs.org/vacancies/1796306470457) | via UNjobs · construction | 2026-12-05 | -2 days | 🟡 Medium |  |
-| [Project Manager (Transactional), Brasília](https://unjobs.org/vacancies/1796083269538) | via UNjobs · infrastructure projects | 2026-12-05 | -2 days | 🟢 High |  |
-| [Protection from Violence (PFV) Project Manager North-East Syria](https://reliefweb.int/job/4240125/protection-violence-pfv-project-manager-north-east-syria) | via ReliefWeb · shelter | 2026-12-05 | -2 days | 🟢 High |  |
-| [Protection from Violence (PFV) Project Manager North-West Syria](https://reliefweb.int/job/4240124/protection-violence-pfv-project-manager-north-west-syria) | via ReliefWeb · shelter | 2026-12-05 | -2 days | 🟢 High |  |
+| [Project Manager (Infrastructure), Luanda](https://unjobs.org/vacancies/1796306470457) | via UNjobs · construction | 2026-12-05 | -3 days | 🟡 Medium |  |
+| [WASH Officer](https://reliefweb.int/job/4240931/wash-officer) | via ReliefWeb · infrastructure | 2026-12-07 | -1 days | 🟢 High |  |
+| [Project Manager (Transactional), Brasília](https://unjobs.org/vacancies/1796083269538) | via UNjobs · infrastructure projects | 2026-12-05 | -3 days | 🟢 High |  |
+| [Protection from Violence (PFV) Project Manager North-East Syria](https://reliefweb.int/job/4240125/protection-violence-pfv-project-manager-north-east-syria) | via ReliefWeb · shelter | 2026-12-05 | removed | 🟢 High | Posting removed (checked 2026-12-08) |
+| [Protection from Violence (PFV) Project Manager North-West Syria](https://reliefweb.int/job/4240124/protection-violence-pfv-project-manager-north-west-syria) | via ReliefWeb · shelter | 2026-12-05 | removed | 🟢 High | Posting removed (checked 2026-12-08) |
+| [WASH ADVISOR, ADEN, YEMEN](https://unjobs.org/vacancies/1795928512176) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-12-08) |
 | [WASH Associate, Cox's Bazaar, Bangladesh](https://unjobs.org/vacancies/1795755792998) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-12-07) |
 | [WASH Associate, Cox's Bazaar, Bangladesh](https://unjobs.org/vacancies/1795755792143) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-12-07) |
 | [WASH Officer-Turkana, Nairobi](https://unjobs.org/vacancies/1795755718928) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-12-07) |
@@ -105,18 +108,18 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Manager](https://unjobs.org/vacancies/1795629754441) | via UNjobs · construction | 2026-11-30 | removed | 🟢 High | Posting removed (checked 2026-12-04) |
 | [Project Manager, Interconnection Projects & Grid Infrastructure Delivery (Sr. or Staff)](https://unjobs.org/vacancies/1795582870177) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-12-04) |
 | [Independent Infrastructure and Service Delivery Specialist Consultancy Services](https://reliefweb.int/job/4239687/independent-infrastructure-and-service-delivery-specialist-consultancy-services) | via ReliefWeb · infrastructure | 2026-11-26 | removed | 🟢 High | Posting removed (checked 2026-12-02) |
-| [Shelter Project Engineer (5 positions), Afghanistan](https://unjobs.org/vacancies/1795469508594) | via UNjobs · construction | 2026-12-01 | -6 days | 🟡 Medium |  |
+| [Shelter Project Engineer (5 positions), Afghanistan](https://unjobs.org/vacancies/1795469508594) | via UNjobs · construction | 2026-12-01 | -7 days | 🟡 Medium |  |
 | [Construction Management Lead Engineer, East Jerusalem, occupied Palestinian territory](https://unjobs.org/vacancies/1795420885300) | via UNjobs · construction | 2026-11-30 | removed | 🟡 Medium | Posting removed (checked 2026-12-02) |
 | [Construction Management Associate Engineer, Gaza, occupied Palestinian territory](https://unjobs.org/vacancies/1795161687376) | via UNjobs · construction | 2026-11-25 | removed | 🟡 Medium | Posting removed (checked 2026-12-02) |
 | [Construction Management Engineer, Tshikapa, Democratic Republic Of Congo](https://unjobs.org/vacancies/1795161687773) | via UNjobs · construction | 2026-11-25 | removed | 🟡 Medium | Posting removed (checked 2026-12-02) |
 | [Construction Management Engineer, Bukavu, Democratic Republic of Congo](https://unjobs.org/vacancies/1795176082720) | via UNjobs · construction | 2026-11-24 | removed | 🟡 Medium | Posting removed (checked 2026-12-03) |
 | [Civil Engineer, Manakara, Madagascar](https://unjobs.org/vacancies/1795190488255) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-12-03) |
 | [Field Engineer, Malakal, Rumbek, Rubkona & Twic, Juba](https://unjobs.org/vacancies/1795323684768) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-12-03) |
-| [Program Manager CRCSU](https://reliefweb.int/job/4239189/program-manager-crcsu) | via ReliefWeb · infrastructure | 2026-12-06 | -1 days | 🟡 Medium |  |
+| [Program Manager CRCSU](https://reliefweb.int/job/4239189/program-manager-crcsu) | via ReliefWeb · infrastructure | 2026-12-06 | -2 days | 🟡 Medium |  |
 | [ERL Project Manager - Deir ez-Zor](https://reliefweb.int/job/4239145/erl-project-manager-deir-ez-zor) | via ReliefWeb · infrastructure | 2026-11-27 | removed | 🟢 High | Posting removed (checked 2026-12-01) |
 | [Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg](https://unjobs.org/vacancies/1795253577638) | via UNjobs · infrastructure projects | – | removed | 🟡 Medium | Posting removed (checked 2026-11-28) |
 | [WASH Specialist](https://unjobs.org/vacancies/1795264050944) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-11-28) |
-| [Oficial WASH Shelter & Infrastructure - Maracaibo](https://reliefweb.int/job/4239329/oficial-wash-shelter-infrastructure-maracaibo) | via ReliefWeb · shelter | 2026-11-29 | -8 days | 🟡 Medium |  |
+| [Oficial WASH Shelter & Infrastructure - Maracaibo](https://reliefweb.int/job/4239329/oficial-wash-shelter-infrastructure-maracaibo) | via ReliefWeb · shelter | 2026-11-29 | removed | 🟡 Medium | Posting removed (checked 2026-12-08) |
 | [ERL Site Engineer - AL Mayadin](https://reliefweb.int/job/4239165/erl-site-engineer-al-mayadin) | via ReliefWeb · shelter | 2026-11-27 | removed | 🟢 High | Posting removed (checked 2026-11-28) |
 | [WASH & Shelter Data entry - Deir ez-Zor](https://reliefweb.int/job/4239143/wash-shelter-data-entry-deir-ez-zor) | via ReliefWeb · shelter | 2026-11-27 | removed | 🟡 Medium | Posting removed (checked 2026-11-28) |
 | [WASH & Shelter Field monitor - AL Mayadin - AL-Bukamal - Tabni](https://reliefweb.int/job/4239139/wash-shelter-field-monitor-al-mayadin-al-bukamal-tabni) | via ReliefWeb · shelter | 2026-11-27 | removed | 🟢 High | Posting removed (checked 2026-11-28) |
@@ -125,14 +128,14 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [WASH & Shelter Project Officer - AL Mayadin - AL-Bukamal](https://reliefweb.int/job/4239122/wash-shelter-project-officer-al-mayadin-al-bukamal) | via ReliefWeb · shelter | 2026-11-27 | removed | 🟡 Medium | Posting removed (checked 2026-11-29) |
 | [WASH & Shelter Project Manager - Deir ez-Zor](https://reliefweb.int/job/4239114/wash-shelter-project-manager-deir-ez-zor) | via ReliefWeb · shelter | 2026-11-27 | removed | 🟢 High | Posting removed (checked 2026-11-29) |
 | [Re-Advertisement: Communication Associate – EU-funded Social Protection (EU4PEOPLE) and Roma Inclusion Programmes, Communication section, 36 months, Sarajevo, Bosnia and Herzegovina (Nationals only) Office Based](https://unjobs.org/vacancies/1795107655532) | via UNjobs · Bosnia and Herzegovina | – | removed | 🟢 High | Posting removed (checked 2026-11-29) |
-| [Civil Engineer](https://unvacancies.org/jobs/civil-engineer--2602361) | via unvacancies · engineering | 2026-12-04 | -3 days | ⚪ Low |  |
+| [Civil Engineer](https://unvacancies.org/jobs/civil-engineer--2602361) | via unvacancies · engineering | 2026-12-04 | -4 days | ⚪ Low |  |
 | [Batch of 2 positions, Construction Engineer/Officer (NO-1), TA (11 months), #00139082, #00139081, (Malakal, Wau), South Sudan](https://unjobs.org/vacancies/1795194048635) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-11-29) |
 | [Regional Housing Ecosystem & Partnership Associate Director](https://reliefweb.int/job/4239148/regional-housing-ecosystem-partnership-associate-director) | via ReliefWeb · construction | 2026-11-26 | removed | 🟢 High | Posting removed (checked 2026-11-27) |
 | [Civil Engineer, LICA-9, Tarawa - Kiribati](https://reliefweb.int/job/4239026/civil-engineer-lica-9-tarawa-kiribati) | via ReliefWeb · construction | 2026-12-02 | removed | 🟢 High | Posting removed (checked 2026-12-07) |
 | [WASH Program Manager- Re-advertised - Syria Aleppo & Idleb](https://reliefweb.int/job/4239012/wash-program-manager-re-advertised-syria-aleppo-idleb) | via ReliefWeb · construction | 2026-12-03 | removed | 🟢 High | Posting removed (checked 2026-12-07) |
 | [Senior Project Associate –Infrastructure Support, Kigoma](https://unjobs.org/vacancies/1795183240776) | via UNjobs · infrastructure projects | – | removed | 🟢 High | Posting removed (checked 2026-12-07) |
 | [WaSH Field Officer (Infrastructure background) - Tyre](https://unjobs.org/vacancies/1795150864310) | via UNjobs · infrastructure projects | – | removed | 🟢 High | Posting removed (checked 2026-11-27) |
-| [Senior Project Manager (Infrastructure)](https://unvacancies.org/jobs/senior-project-manager-infrastructure-OPS-4959) | via unvacancies · UNOPS | 2026-11-29 | -8 days | 🟡 Medium |  |
+| [Senior Project Manager (Infrastructure)](https://unvacancies.org/jobs/senior-project-manager-infrastructure-OPS-4959) | via unvacancies · UNOPS | 2026-11-29 | -9 days | 🟡 Medium |  |
 | [WASH Specialist](https://unjobs.org/vacancies/1795089717459) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-12-04) |
 | [Shelter Specialist, Kasulu, Tanzania](https://unjobs.org/vacancies/1795082503084) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-12-04) |
 | [Civil Engineer](https://unjobs.org/vacancies/1794996082781) | via UNjobs · construction | 2026-12-02 | removed | 🟢 High | Posting removed (checked 2026-12-05) |
@@ -155,16 +158,17 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Civil Engineer QA/QC (3 positions), Haiti](https://unjobs.org/vacancies/1794944927916) | via UNjobs · construction | 2026-11-24 | removed | ⚪ Low | Posting removed (checked 2026-12-03) |
 | [Civil Engineer, Home Based](https://unjobs.org/vacancies/1794909684411) | via UNjobs · construction | 2026-12-01 | removed | 🟢 High | Posting removed (checked 2026-12-03) |
 | [Local Individual Contractor (Civil Work Engineer), Dushanbe](https://unjobs.org/vacancies/1794916848324) | via UNjobs · construction | – | removed | ⚪ Low | Posting removed (checked 2026-12-03) |
-| [Senior Facilities Management, Infrastructure & Sustainability Consultant](https://unvacancies.org/jobs/senior-facilities-management-infrastructure-sustainability-consultant-A-288000) | via unvacancies · engineering | 2026-11-20 | -17 days | 🟡 Medium |  |
-| [Call for Construction of Two Solar Safe Drinking Water Stations in Oddar Meanchey Province, Phnom Penh, Cambodia](https://unjobs.org/vacancies/1794839191439) | via UNjobs · construction | 2026-11-30 | -7 days | ⚪ Low |  |
+| [Senior Facilities Management, Infrastructure & Sustainability Consultant](https://unvacancies.org/jobs/senior-facilities-management-infrastructure-sustainability-consultant-A-288000) | via unvacancies · engineering | 2026-11-20 | -18 days | 🟡 Medium |  |
+| [Call for Construction of Two Solar Safe Drinking Water Stations in Oddar Meanchey Province, Phnom Penh, Cambodia](https://unjobs.org/vacancies/1794839191439) | via UNjobs · construction | 2026-11-30 | -8 days | ⚪ Low |  |
 | [Construction Administration Officer (Lao national), Luang Namtha, Lao PDR](https://unjobs.org/vacancies/1794839756889) | via UNjobs · construction | – | removed | ⚪ Low | Posting removed (checked 2026-12-01) |
 | [Information Management Officer (WASH)](https://unjobs.org/vacancies/1794859326088) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-12-01) |
 | [WaSH and Shelter Technician](https://unjobs.org/vacancies/1794459680118) | via UNjobs · construction | – | removed | ⚪ Low | Posting removed (checked 2026-12-01) |
 | [Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies, Luxembourg](https://unjobs.org/vacancies/1794735462576) | via UNjobs · infrastructure projects | – | removed | 🟡 Medium | Posting removed (checked 2026-11-22) |
+| [Emergency Program Manager II -JWBG, Gaza](https://unjobs.org/vacancies/1794632743265) | via UNjobs · infrastructure projects | – | removed | 🟢 High | Posting removed (checked 2026-12-08) |
 | [Construction Supervision Consultant, Nationals Only, 11 months, Pemba, Cabo Delgado, Mozambique, Office-based + travel, 596958](https://unjobs.org/vacancies/1794502850841) | via UNjobs · infrastructure projects | – | removed | 🟡 Medium | Posting removed (checked 2026-11-27) |
 | [Civil Engineer (Quantity Surveying & Cost Estimation)](https://unjobs.org/vacancies/1794427295862) | via UNjobs · infrastructure projects | 2026-11-18 | removed | 🟢 High | Posting removed (checked 2026-11-28) |
 | [Project Manager (Infrastructure)](https://unjobs.org/vacancies/1794477686642) | via UNjobs · infrastructure projects | 2026-11-17 | removed | 🟡 Medium | Posting removed (checked 2026-11-20) |
-| [Project Manager (Infrastructure)](https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5162) | via unvacancies · UNOPS | 2026-11-17 | -20 days | 🟡 Medium |  |
+| [Project Manager (Infrastructure)](https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5162) | via unvacancies · UNOPS | 2026-11-17 | -21 days | 🟡 Medium |  |
 | [Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg](https://unjobs.org/vacancies/1794399432009) | via UNjobs · infrastructure projects | – | removed | 🟡 Medium | Posting removed (checked 2026-11-18) |
 | [Design Engineer, Yangon](https://unjobs.org/vacancies/1794283274464) | via UNjobs · infrastructure projects | 2026-11-24 | removed | 🟡 Medium | Posting removed (checked 2026-11-30) |
 | [ENGINEER, Port-au-Prince](https://unjobs.org/vacancies/1794247249726) | via UNjobs · infrastructure projects | – | removed | 🟡 Medium | Posting removed (checked 2026-11-30) |
@@ -176,7 +180,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Quality Control Engineer, Tashkent](https://unjobs.org/vacancies/1794225680751) | via UNjobs · infrastructure projects | 2026-11-16 | removed | 🟡 Medium | Posting removed (checked 2026-11-30) |
 | [National Individual Consultancy- to support IPA 2020 project rehabilitation activities, Sarajevo, Bosnia and Herzegovina](https://unjobs.org/vacancies/1794157239920) | via UNjobs · Bosnia and Herzegovina | – | removed | 🟢 High | Posting removed (checked 2026-11-22) |
 | [National Individual Consultancy- to support IPA 2020 project rehabilitation activities, Sarajevo, Bosnia and Herzegovina, 8 months, Remote and Office based with local travels](https://jobs.unicef.org/en-us/job/596872/national-individual-consultancy-to-support-ipa-2020-project-rehabilitation-activities-sarajevo-bosnia-and-herzegovina-8-months-remote-and-office-based-with-local-travels) | via UNICEF · construction | 2026-11-15 | removed | 🟢 High | Posting removed (checked 2026-11-17) |
-| [Construction Management Lead Engineer](https://unvacancies.org/jobs/construction-management-lead-engineer-OPS-4948) | via unvacancies · UNOPS | 2026-11-16 | -21 days | 🟡 Medium |  |
+| [Construction Management Lead Engineer](https://unvacancies.org/jobs/construction-management-lead-engineer-OPS-4948) | via unvacancies · UNOPS | 2026-11-16 | -22 days | 🟡 Medium |  |
 | [Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg](https://unjobs.org/vacancies/1794051611532) | via UNjobs · infrastructure projects | – | removed | 🟡 Medium | Posting removed (checked 2026-11-13) |
 | [Project Manager (PMP Certification- Must), Kuala Lumpur, Malaysia](https://unjobs.org/vacancies/1793845782259) | via UNjobs · infrastructure projects | – | removed | 🟡 Medium | Posting removed (checked 2026-11-13) |
 | [Civil Engineer, Bishkek](https://unjobs.org/vacancies/1793887285422) | via UNjobs · infrastructure projects | 2026-11-25 | removed | 🟢 High | Posting removed (checked 2026-12-07) |
@@ -185,14 +189,14 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Capacity Building Specialist (Media and Communication), Home-based, Remote](https://unjobs.org/vacancies/1793721671195) | via UNjobs · infrastructure projects | 2026-11-24 | removed | 🟡 Medium | Posting removed (checked 2026-11-27) |
 | [Capacity Building Specialist (Media development, journalism and strategic communication), Home-based, Remote](https://unjobs.org/vacancies/1793721671577) | via UNjobs · infrastructure projects | 2026-11-24 | removed | 🟡 Medium | Posting removed (checked 2026-11-28) |
 | [(Senior) Investment Officer, Infrastructure Europe, Paris](https://unjobs.org/vacancies/1793768476651) | via UNjobs · infrastructure projects | – | removed | ⚪ Low | Posting removed (checked 2026-11-20) |
-| [CRFM-Flood Protection and Water Resources Engineering Expert](https://unvacancies.org/jobs/crfm-flood-protection-and-water-resources-engineering-expert-IC-51514) | via unvacancies · engineering | 2026-11-19 | -18 days | 🟡 Medium |  |
-| [CRFM-Hydro-Engineering Expert for Climate-Resilient Flood Management](https://unvacancies.org/jobs/crfm-hydro-engineering-expert-for-climate-resilient-flood-management-IC-51490) | via unvacancies · engineering | 2026-11-19 | -18 days | 🟡 Medium |  |
+| [CRFM-Flood Protection and Water Resources Engineering Expert](https://unvacancies.org/jobs/crfm-flood-protection-and-water-resources-engineering-expert-IC-51514) | via unvacancies · engineering | 2026-11-19 | -19 days | 🟡 Medium |  |
+| [CRFM-Hydro-Engineering Expert for Climate-Resilient Flood Management](https://unvacancies.org/jobs/crfm-hydro-engineering-expert-for-climate-resilient-flood-management-IC-51490) | via unvacancies · engineering | 2026-11-19 | -19 days | 🟡 Medium |  |
 | [Civil Engineer (Project Management and Construction Supervision), Kabul](https://unjobs.org/vacancies/1793916122915) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-11-18) |
-| [Salesforce Marketing Cloud Architect](https://unvacancies.org/jobs/salesforce-marketing-cloud-architect-OPS-5107) | via unvacancies · UNOPS | 2026-11-12 | -25 days | ⚪ Low |  |
+| [Salesforce Marketing Cloud Architect](https://unvacancies.org/jobs/salesforce-marketing-cloud-architect-OPS-5107) | via unvacancies · UNOPS | 2026-11-12 | -26 days | ⚪ Low |  |
 | [Communication Associate – EU-funded Social Protection (EU4PEOPLE) and Roma Inclusion Programmes, Communication Section, Sarajevo](https://unjobs.org/vacancies/1793854878525) | via UNjobs · Bosnia and Herzegovina | – | removed | 🟡 Medium | Posting removed (checked 2026-12-03) |
-| [Senior Project Manager (Infrastructure)](https://unvacancies.org/jobs/senior-project-manager-infrastructure-OPS-5027) | via unvacancies · UNOPS | 2026-11-25 | -12 days | 🟡 Medium |  |
-| [INTERNATIONAL only – Construction Engineer Consultant- Teraina and Tabuaeran, UNICEF Pacific Multi-Country Office – WASH, 7 months, Office based with trip](https://unvacancies.org/jobs/international-only-construction-engineer-consultant-teraina-and-tabuaeran-unicef-pacific-multi-count-F-596790) | via unvacancies · engineering | 2026-11-17 | -20 days | 🟡 Medium |  |
-| [(Senior) Investment Officer, Infrastructure Europe](https://unvacancies.org/jobs/senior-investment-officer-infrastructure-europe-WB-39273) | via unvacancies · engineering | 2026-11-17 | -20 days | ⚪ Low |  |
+| [Senior Project Manager (Infrastructure)](https://unvacancies.org/jobs/senior-project-manager-infrastructure-OPS-5027) | via unvacancies · UNOPS | 2026-11-25 | -13 days | 🟡 Medium |  |
+| [INTERNATIONAL only – Construction Engineer Consultant- Teraina and Tabuaeran, UNICEF Pacific Multi-Country Office – WASH, 7 months, Office based with trip](https://unvacancies.org/jobs/international-only-construction-engineer-consultant-teraina-and-tabuaeran-unicef-pacific-multi-count-F-596790) | via unvacancies · engineering | 2026-11-17 | -21 days | 🟡 Medium |  |
+| [(Senior) Investment Officer, Infrastructure Europe](https://unvacancies.org/jobs/senior-investment-officer-infrastructure-europe-WB-39273) | via unvacancies · engineering | 2026-11-17 | -21 days | ⚪ Low |  |
 | [INTERNATIONAL only - Construction Engineer Consultant- Teraina and Tabuaeran , UNICEF Pacific Multi-Country Office - WASH, 7 months, Office based with trip](https://jobs.unicef.org/en-us/job/596790/international-only-construction-engineer-consultant-teraina-and-tabuaeran-unicef-pacific-multicountry-office-wash-7-months-office-based-with-trip) | via UNICEF · construction | 2026-11-17 | removed | 🟢 High | Posting removed (checked 2026-11-21) |
 | [Field Engineer Consultant, Hyderabad, Pakistan, Education, 14 Months, Office based (With Travel) , Nationals Only#596783](https://jobs.unicef.org/en-us/job/596783/field-engineer-consultant-hyderabad-pakistan-education-14-months-office-based-with-travel-nationals-only596783) | via UNICEF · construction | 2026-11-10 | removed | 🟢 High | Posting removed (checked 2026-11-15) |
 | [WASH Officer, NO-2, Temporary Appointment, 6 months, Kharkiv, Ukraine, post#00138956](https://jobs.unicef.org/en-us/job/596738/wash-officer-no2-temporary-appointment-6-months-kharkiv-ukraine-post00138956) | via UNICEF · construction | 2026-11-09 | removed | 🟡 Medium | Posting removed (checked 2026-11-15) |
@@ -201,7 +205,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Senior Project Manager (Infrastructure), Tshikapa, Democratic Republic Of Congo](https://unjobs.org/vacancies/1793714480909) | via UNjobs · construction | 2026-11-25 | removed | 🟢 High | Posting removed (checked 2026-11-29) |
 | [Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg](https://unjobs.org/vacancies/1793621020902) | via UNjobs · infrastructure projects | – | removed | 🟡 Medium | Posting removed (checked 2026-11-09) |
 | [Senior Project Manager (Infrastructure)](https://unjobs.org/vacancies/1793534475645) | via UNjobs · infrastructure projects | 2026-11-14 | removed | 🟡 Medium | Posting removed (checked 2026-11-20) |
-| [Senior Project Manager (Infrastructure)](https://unvacancies.org/jobs/senior-project-manager-infrastructure-OPS-4924) | via unvacancies · UNOPS | 2026-11-14 | -23 days | 🟡 Medium |  |
+| [Senior Project Manager (Infrastructure)](https://unvacancies.org/jobs/senior-project-manager-infrastructure-OPS-4924) | via unvacancies · UNOPS | 2026-11-14 | -24 days | 🟡 Medium |  |
 | [WASH Assistant - Electro-Mechanical Engineer, Gaza, State of Palestine](https://unjobs.org/vacancies/1793422858335) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-11-19) |
 | [Shelter Technical Assistant, Misrata, Libya](https://unjobs.org/vacancies/1793422874630) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-11-19) |
 | [Civil Engineer](https://unjobs.org/vacancies/1793419279266) | via UNjobs · construction | 2026-11-12 | removed | 🟢 High | Posting removed (checked 2026-11-19) |
@@ -212,13 +216,13 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Officer Senior - WASH, Port-au-Prince](https://unjobs.org/vacancies/1793336484540) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-11-13) |
 | [WASH & Infrastructure Coordinator, Khartoum](https://unjobs.org/vacancies/1793336476812) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-11-28) |
 | [Civil Engineer (1 position), Libya](https://unjobs.org/vacancies/1793365860777) | via UNjobs · infrastructure projects | 2026-11-03 | removed | ⚪ Low | Posting removed (checked 2026-11-05) |
-| [Informal Settlements Urban Planning Senior Consultant](https://unvacancies.org/jobs/informal-settlements-urban-planning-senior-consultant-t-287263) | via unvacancies · UN-Habitat | 2026-11-08 | -29 days | 🟡 Medium |  |
+| [Informal Settlements Urban Planning Senior Consultant](https://unvacancies.org/jobs/informal-settlements-urban-planning-senior-consultant-t-287263) | via unvacancies · UN-Habitat | 2026-11-08 | -30 days | 🟡 Medium |  |
 | [WASH & Solar Construction Consultant, Majuro, Marshall Islands, 12 Months, OfficeBased with travel (Open for International Candidates Only) Req#596705](https://jobs.unicef.org/en-us/job/596705/wash-solar-construction-consultant-majuro-marshall-islands-12-months-officebased-with-travel-open-for-international-candidates-only-req596705) | via UNICEF · construction | 2026-11-12 | removed | 🟢 High | Posting removed (checked 2026-11-18) |
-| [Infrastructure Field Engineer (Consultant)](https://unvacancies.org/jobs/infrastructure-field-engineer-consultant-OM-23797) | via unvacancies · engineering | 2026-11-12 | -25 days | 🟡 Medium |  |
+| [Infrastructure Field Engineer (Consultant)](https://unvacancies.org/jobs/infrastructure-field-engineer-consultant-OM-23797) | via unvacancies · engineering | 2026-11-12 | -26 days | 🟡 Medium |  |
 | [Infrastructure Field Engineer (Consultant), Mykolaiv](https://unjobs.org/vacancies/1793282444060) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-11-17) |
 | [Solar Installation Quality Assurance Engineer, Kampala](https://unjobs.org/vacancies/1793268102302) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-11-04) |
 | [Climate-Resilient Health Care Facilities, Cairo](https://unjobs.org/vacancies/1793268102618) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-11-04) |
-| [Civil Engineer (Project Management and Construction Supervision)](https://unvacancies.org/jobs/civil-engineer-project-management-and-construction-supervision-21273568) | via unvacancies · engineering | 2026-11-11 | -26 days | 🟢 High |  |
+| [Civil Engineer (Project Management and Construction Supervision)](https://unvacancies.org/jobs/civil-engineer-project-management-and-construction-supervision-21273568) | via unvacancies · engineering | 2026-11-11 | -27 days | 🟢 High |  |
 | [Civil Engineer (Project Management and Construction Supervision), Kabul](https://unjobs.org/vacancies/1793181721552) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-11-11) |
 | [Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg](https://unjobs.org/vacancies/1793211542423) | via UNjobs · infrastructure projects | – | removed | 🟡 Medium | Posting removed (checked 2026-11-03) |
 | [Senior Infrastructure Specialist, Manila, Philippines](https://unjobs.org/vacancies/1793214945496) | via UNjobs · infrastructure projects | 2026-10-28 | removed | 🟡 Medium | Posting removed (checked 2026-11-03) |
@@ -230,8 +234,8 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Civil Engineer](https://unjobs.org/vacancies/1793037691345) | via UNjobs · construction | 2026-11-09 | removed | 🟢 High | Posting removed (checked 2026-11-15) |
 | [Engineering and Shelter Team Leader, Bidibidi, Uganda](https://unjobs.org/vacancies/1793077258711) | via UNjobs · construction | – | removed | ⚪ Low | Posting removed (checked 2026-11-15) |
 | [Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg](https://unjobs.org/vacancies/1793006873516) | via UNjobs · infrastructure projects | – | removed | 🟡 Medium | Posting removed (checked 2026-11-02) |
-| [CfA 23-10/26 Field Engineer, Solidarity Fund](https://unvacancies.org/jobs/cfa-23-10-26-field-engineer-solidarity-fund-OM-23794) | via unvacancies · engineering | 2026-11-08 | -29 days | 🟢 High |  |
-| [CfA 22-10/26 Senior Engineer, Solidarity Fund](https://unvacancies.org/jobs/cfa-22-10-26-senior-engineer-solidarity-fund-OM-23791) | via unvacancies · engineering | 2026-11-08 | -29 days | 🟢 High |  |
+| [CfA 23-10/26 Field Engineer, Solidarity Fund](https://unvacancies.org/jobs/cfa-23-10-26-field-engineer-solidarity-fund-OM-23794) | via unvacancies · engineering | 2026-11-08 | -30 days | 🟢 High |  |
+| [CfA 22-10/26 Senior Engineer, Solidarity Fund](https://unvacancies.org/jobs/cfa-22-10-26-senior-engineer-solidarity-fund-OM-23791) | via unvacancies · engineering | 2026-11-08 | -30 days | 🟢 High |  |
 | [Resident Engineer (1 position), Somalia](https://unjobs.org/vacancies/1793049721853) | via UNjobs · construction | 2026-10-28 | removed | 🟢 High | Posting removed (checked 2026-11-02) |
 | [CfA 23-10/26 Field Engineer, Solidarity Fund, Sarajevo](https://unjobs.org/vacancies/1793030445542) | via UNjobs · infrastructure projects | – | removed | 🟢 High | Posting removed (checked 2026-11-14) |
 | [CfA 22-10/26 Senior Engineer, Solidarity Fund, Sarajevo](https://unjobs.org/vacancies/1793030444841) | via UNjobs · infrastructure projects | – | removed | 🟢 High | Posting removed (checked 2026-11-14) |
@@ -249,10 +253,10 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Engineer](https://unjobs.org/vacancies/1792771338232) | via UNjobs · infrastructure projects | – | removed | 🟡 Medium | Posting removed (checked 2026-10-28) |
 | [Structural Engineer](https://unjobs.org/vacancies/1792771336977) | via UNjobs · infrastructure projects | – | removed | 🟢 High | Posting removed (checked 2026-10-28) |
 | [Individual Long-Term Agreement (LTA) for Water Supply Engineering Consultant with UNICEF Pacific (300 working days over 36 months)](https://jobs.unicef.org/en-us/job/596528/individual-longterm-agreement-lta-for-water-supply-engineering-consultant-with-unicef-pacific-300-working-days-over-36-months) | via UNICEF · construction | 2026-11-05 | removed | 🟡 Medium | Posting removed (checked 2026-11-23) |
-| [National Project Officer – Construction Engineer](https://unvacancies.org/jobs/national-project-officer-construction-engineer-OM-23633) | via unvacancies · engineering | 2026-11-02 | -35 days | 🟡 Medium |  |
+| [National Project Officer – Construction Engineer](https://unvacancies.org/jobs/national-project-officer-construction-engineer-OM-23633) | via unvacancies · engineering | 2026-11-02 | -36 days | 🟡 Medium |  |
 | [SENIOR FACILITIES MANAGEMENT ASSISTANT, G7](https://unjobs.org/vacancies/1792732082714) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-10-28) |
 | [Individual Long-Term Agreement (LTA) for Water Supply Engineering Consultant with UNICEF Pacific, Suva](https://unjobs.org/vacancies/1792731679962) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-11-10) |
-| [Assistant Architect Design](https://unvacancies.org/jobs/assistant-architect-design-A-286594) | via unvacancies · engineering | 2026-11-02 | -35 days | 🟡 Medium |  |
+| [Assistant Architect Design](https://unvacancies.org/jobs/assistant-architect-design-A-286594) | via unvacancies · engineering | 2026-11-02 | -36 days | 🟡 Medium |  |
 | [Project Engineering Analyst (Open to Tier 1 & Tier 2 Applicants), Islamabad](https://unjobs.org/vacancies/1792677657283) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-11-01) |
 | [WASH Specialist](https://unjobs.org/vacancies/1792670561009) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-11-01) |
 | [Project Manager - Infrastructure (Integrated Solid Waste Management), Colombo](https://unjobs.org/vacancies/1792670558695) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-11-01) |
@@ -260,7 +264,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Officier WASH, Muyinga, Burundi](https://unjobs.org/vacancies/1792645386124) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-11-01) |
 | [Development and Delivery of Capacity Building Programme on Public–Private Partnerships in Early Childhood Education and Care, Education Section, Sarajevo](https://unjobs.org/vacancies/1792602088105) | via UNjobs · Bosnia and Herzegovina | – | removed | 🟡 Medium | Posting removed (checked 2026-11-09) |
 | [Joint Project Coordinator \[Open to internal and external applicants\], Sarajevo](https://unjobs.org/vacancies/1792483244365) | via UNjobs · Bosnia and Herzegovina | – | removed | 🟢 High | Posting removed (checked 2026-11-09) |
-| [Project Manager, Global Housing Hub](https://unvacancies.org/jobs/project-manager-global-housing-hub-t-286598) | via unvacancies · UN-Habitat | 2026-10-30 | -38 days | 🟡 Medium |  |
+| [Project Manager, Global Housing Hub](https://unvacancies.org/jobs/project-manager-global-housing-hub-t-286598) | via unvacancies · UN-Habitat | 2026-10-30 | -39 days | 🟡 Medium |  |
 | [Technical Expert for District Heating (WASH), Kyiv](https://unjobs.org/vacancies/1792620375334) | via UNjobs · infrastructure projects | – | removed | 🟢 High | Posting removed (checked 2026-10-27) |
 | [Senior Expert for Water Utilities and District Heating (WASH), Kyiv](https://unjobs.org/vacancies/1792620310528) | via UNjobs · infrastructure projects | – | removed | 🟢 High | Posting removed (checked 2026-10-27) |
 | [Vodokanal Cell Lead (WASH), Kyiv](https://unjobs.org/vacancies/1792620308394) | via UNjobs · infrastructure projects | – | removed | 🟢 High | Posting removed (checked 2026-10-27) |
@@ -278,12 +282,11 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Engineer](https://unjobs.org/vacancies/1792411231706) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-10-28) |
 | [Engineering Assistant, Bidibidi, Rhino Camp, Uganda](https://unjobs.org/vacancies/1792213286219) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-11-03) |
 | [National Project Officer – Construction Engineer, Beirut](https://unjobs.org/vacancies/1792396826266) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-11-10) |
-| [Team Leader IT Infrastructure – ICTP](https://unvacancies.org/jobs/team-leader-it-infrastructure-74940957) | via unvacancies · engineering | 2026-11-16 | -21 days | 🟡 Medium |  |
+| [Team Leader IT Infrastructure – ICTP](https://unvacancies.org/jobs/team-leader-it-infrastructure-74940957) | via unvacancies · engineering | 2026-11-16 | -22 days | 🟡 Medium |  |
 | [Consultant: Field Engineer (READY), Pohnpei](https://unjobs.org/vacancies/1792368028760) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-11-11) |
 | [ICT Project Manager](https://unjobs.org/vacancies/1792166486232) | via UNjobs · infrastructure projects | 2026-11-01 | removed | 🟡 Medium | Posting removed (checked 2026-11-07) |
 | [Senior Project Manager (Infrastructure) – GEDSI, Climate & DRR](https://unjobs.org/vacancies/1792126888214) | via UNjobs · infrastructure projects | – | removed | 🟡 Medium | Posting removed (checked 2026-11-14) |
-| [Civil Engineer/Architect – BiH](https://unvacancies.org/jobs/civil-engineer-architect-open-to-internal-and-external-applicants-DP-37528) | via unvacancies · engineering | 2026-10-23 | -45 days | 🟢 High |  |
-| [Technical Engineer Consultant](https://unvacancies.org/jobs/technical-engineer-consultant-chisinau-moldova-8-months-remote-F-596343) | via unvacancies · engineering | 2026-10-28 | -40 days | ⚪ Low |  |
+| [Technical Engineer Consultant](https://unvacancies.org/jobs/technical-engineer-consultant-chisinau-moldova-8-months-remote-F-596343) | via unvacancies · engineering | 2026-10-28 | -41 days | ⚪ Low |  |
 | [Measurement, Cost And Contracts Engineer (for internal candidates only), 14](https://unjobs.org/vacancies/1792087264868) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-10-30) |
 | [Field Office Engineer-For Internal Candidates- Fixed term- ICIP- FO West Bank-Grade, 15](https://unjobs.org/vacancies/1792087267794) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-10-30) |
 | [Civil Engineer/Architect \[Open to internal and external applicants\], Sarajevo](https://unjobs.org/vacancies/1792144906524) | via UNjobs · Bosnia and Herzegovina | – | removed | 🟢 High | Posting removed (checked 2026-11-06) |
@@ -298,22 +301,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Manager - Infrastructure (Integrated Solid Waste Management), Colombo](https://unjobs.org/vacancies/1791900091937) | via UNjobs · infrastructure projects | – | removed | 🟡 Medium | Posting removed (checked 2026-10-29) |
 | [Technical support for WASH in Schools and Systems Strengthening, Madhesh Province (National, Office based with travel), 6 months, Janakpur, Nepal](https://unjobs.org/vacancies/1791824450489) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-10-29) |
 | [Education Infrastructure Engineer, Damascus](https://unjobs.org/vacancies/1791813713952) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-10-24) |
-| [Construction Management Engineer, Kalemie, Democratic Republic of Congo](https://unjobs.org/vacancies/1791805949717) | via UNjobs · construction | 2026-10-23 | removed | 🟢 High | Posting removed (checked 2026-10-30) |
-| [Construction Management Associate Engineer, Bukavu, Democratic Republic of Congo](https://unjobs.org/vacancies/1791806017218) | via UNjobs · construction | 2026-10-23 | removed | 🟢 High | Posting removed (checked 2026-10-31) |
 | [National Building Code Adviser - STA](https://unjobs.org/vacancies/1791781328274) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-10-31) |
 | [WASH Supervisor, Tyre, Lebanon](https://unjobs.org/vacancies/1791556268009) | via UNjobs · infrastructure projects | – | removed | 🟡 Medium | Posting removed (checked 2026-10-31) |
 | [Facility Engineer (Civil), Aden, Yemen](https://unjobs.org/vacancies/1791522065800) | via UNjobs · infrastructure projects | – | removed | 🟢 High | Posting removed (checked 2026-10-25) |
-| [Senior Programme Manager](https://unvacancies.org/jobs/senior-programme-manager-OPS-4692) | via unvacancies · UNOPS | 2026-10-30 | -38 days | 🟢 High |  |
+| [Senior Programme Manager](https://unvacancies.org/jobs/senior-programme-manager-OPS-4692) | via unvacancies · UNOPS | 2026-10-30 | -39 days | 🟢 High |  |
 | [Site Engineer- Limited Duration Contract (LDC)- Area Office Nablus- For Internal & External Candidates-Grade, E](https://unjobs.org/vacancies/1791352893661) | via UNjobs · construction | – | removed | ⚪ Low | Posting removed (checked 2026-10-26) |
 | [Superviseurs Multisectoriels SAME /WASH - Bassikounou, Bassikounou, Mauritania](https://unjobs.org/vacancies/1791297050460) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-11-08) |
 | [SUDAN - WASH Program manager (M/F) - West and Central Darfur, Soudan](https://unjobs.org/vacancies/1791125088299) | via UNjobs · construction | – | removed | ⚪ Low | Posting removed (checked 2026-11-08) |
 | [Skills Adviser Building, Construction & Workforce Development](https://unjobs.org/vacancies/1791176514795) | via UNjobs · construction | – | removed | 🟡 Medium | Posting removed (checked 2026-10-29) |
+| [Civil Engineer (Water Resources Infrastructure Development and Management), Khartoum](https://unjobs.org/vacancies/1791262902457) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-12-08) |
 | [Infrastructure Project Manager, Port Moresby, Papua New Guinea](https://unjobs.org/vacancies/1790750189205) | via UNjobs · infrastructure projects | – | removed | 🟡 Medium | Posting removed (checked 2026-11-08) |
 | [Senior Programme Manager – National Housing Support Programme](https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692) | UNOPS for UN-Habitat · Damascus · IICA-3 | 2026-10-30 | removed | 🟢 High | Posting removed (checked 2026-11-01) |
-| [Senior Programme Officer, Human Settlements (P-5)](https://careers.un.org/jobSearchDescription/284607) | UN-Habitat · Nairobi | 2026-11-07 | -30 days | 🟡 Medium | Urban planning/finance focus |
+| [Senior Programme Officer, Human Settlements (P-5)](https://careers.un.org/jobSearchDescription/284607) | UN-Habitat · Nairobi | 2026-11-07 | -31 days | 🟡 Medium | Urban planning/finance focus |
 | [Construction Project Manager – 12-month fixed term](https://jobs.lidl.ie/jobs/construction-project-manager-12-month-fixed-term-dublin-24-755402) | Lidl Ireland · Dublin | – | removed | 🟡 Medium | Posting removed (checked 2026-12-02) |
-| [Contract Management Specialist](https://careers.unops.org/) | UNOPS · Home-based | 2026-10-14 | -54 days | 🟡 Medium | Check it isn't local-hire only |
-| [ETC Construction Coordinator (5 positions)](https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167) | CTG · DR Congo | 2026-10-10 | -58 days | 🟢 High | Check French + nationality rules |
 
 </details>
 
@@ -321,19 +321,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 
 | Source | Last worked |
 |---|---|
-| ReliefWeb · construction | 2026-12-01 |
+| ReliefWeb · construction | 2026-12-08 |
 | ReliefWeb · infrastructure | 2026-12-06 |
 | ReliefWeb · shelter | 2026-12-07 |
 | ReliefWeb · architect | 2026-12-06 |
-| ReliefWeb · housing | 2026-12-01 |
+| ReliefWeb · housing | 2026-12-08 |
 | ReliefWeb · engineer | 2026-12-06 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-07 |
 | unvacancies · engineering | 2026-12-06 |
-| unvacancies · UNOPS | 2026-12-01 |
+| unvacancies · UNOPS | 2026-12-08 |
 | unvacancies · UN-Habitat | 2026-12-06 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-07 |
 | UNjobs · construction | 2026-12-06 |
-| UNjobs · infrastructure projects | 2026-12-01 |
+| UNjobs · infrastructure projects | 2026-12-08 |
 | UNOPS careers | 2026-12-06 |
 | UNICEF · construction | 2026-11-17 |
 
