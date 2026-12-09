@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-08",
+    "last_ok": "2026-12-09",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · housing": {
-    "last_ok": "2026-12-08",
+    "last_ok": "2026-12-09",
     "muted": ""
    },
    "ReliefWeb · engineer": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-08",
+    "last_ok": "2026-12-09",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,7 +50,7 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-08",
+    "last_ok": "2026-12-09",
     "muted": ""
    },
    "UNOPS careers": {
@@ -63,11 +63,22 @@
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-12-08",
+  "maint": "2026-12-09",
   "vcheck": "2026-12-08",
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies, Luxembourg",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1796734651643",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-09",
+   "status": "open",
+   "checked": "2026-12-09"
+  },
   {
    "title": "WASH Technical Lead for Ukraine",
    "info": "via ReliefWeb · housing",
@@ -426,10 +437,10 @@
    "link": "https://reliefweb.int/job/4240423/civil-site-engineer-rehabilitation-wastewater-pump-stations-networks-and-stormwater-basins",
    "deadline": "2026-12-08",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-09)",
    "found": "2026-12-01",
-   "status": "open",
-   "checked": "2026-12-01"
+   "status": "removed",
+   "checked": "2026-12-09"
   },
   {
    "title": "Project Manager (Transactional), Brasília",
@@ -437,10 +448,10 @@
    "link": "https://unjobs.org/vacancies/1796083269538",
    "deadline": "2026-12-05",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-09)",
    "found": "2026-12-01",
-   "status": "open",
-   "checked": "2026-12-01"
+   "status": "removed",
+   "checked": "2026-12-09"
   },
   {
    "title": "Site Engineer- Limited Duration Contract (LDC)- Area Office Hebron-for roster purposes -For Internal & External Candidates- Project Funded- Grade, E",
@@ -1078,7 +1089,7 @@
    "note": "",
    "found": "2026-11-21",
    "status": "open",
-   "checked": "2026-11-29"
+   "checked": "2026-12-09"
   },
   {
    "title": "Batch of 2 positions, Construction Engineer/Officer (NO-1), TA (11 months), #00139082, #00139081, (Malakal, Wau), South Sudan",
@@ -1100,7 +1111,7 @@
    "note": "",
    "found": "2026-11-21",
    "status": "open",
-   "checked": "2026-11-29"
+   "checked": "2026-12-09"
   },
   {
    "title": "Regional Housing Ecosystem & Partnership Associate Director",
@@ -1650,7 +1661,7 @@
    "note": "",
    "found": "2026-11-10",
    "status": "open",
-   "checked": "2026-11-30"
+   "checked": "2026-12-09"
   },
   {
    "title": "Design Engineer, Yangon",
@@ -1782,7 +1793,7 @@
    "note": "",
    "found": "2026-11-09",
    "status": "open",
-   "checked": "2026-11-29"
+   "checked": "2026-12-09"
   },
   {
    "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg",
@@ -2288,7 +2299,7 @@
    "note": "",
    "found": "2026-10-28",
    "status": "open",
-   "checked": "2026-11-30"
+   "checked": "2026-12-09"
   },
   {
    "title": "Project Manager [Open to Tier 1 and 2 applicants], Sarajevo",
@@ -2376,7 +2387,7 @@
    "note": "",
    "found": "2026-10-27",
    "status": "open",
-   "checked": "2026-11-29"
+   "checked": "2026-12-09"
   },
   {
    "title": "Engineering and Shelter Team Leader, Bidibidi, Uganda",
@@ -2398,7 +2409,7 @@
    "note": "",
    "found": "2026-10-27",
    "status": "open",
-   "checked": "2026-11-29"
+   "checked": "2026-12-09"
   },
   {
    "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg",
@@ -2673,7 +2684,7 @@
    "note": "",
    "found": "2026-10-22",
    "status": "open",
-   "checked": "2026-11-29"
+   "checked": "2026-12-09"
   },
   {
    "title": "Project Engineering Analyst (Open to Tier 1 & Tier 2 Applicants), Islamabad",
@@ -2827,7 +2838,7 @@
    "note": "",
    "found": "2026-10-21",
    "status": "open",
-   "checked": "2026-11-29"
+   "checked": "2026-12-09"
   },
   {
    "title": "WASH and Construction Officer, Kinshasa",
@@ -3061,17 +3072,6 @@
    "checked": "2026-11-06"
   },
   {
-   "title": "Vodokanal Cell Lead (WASH), Kyiv",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1792101947916",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-24)",
-   "found": "2026-10-16",
-   "status": "removed",
-   "checked": "2026-10-24"
-  },
-  {
    "title": "Technical Expert for District Heating (WASH), Kyiv",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1792101963327",
@@ -3193,17 +3193,6 @@
    "checked": "2026-10-29"
   },
   {
-   "title": "Education Infrastructure Engineer, Damascus",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791813713952",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-24)",
-   "found": "2026-10-13",
-   "status": "removed",
-   "checked": "2026-10-24"
-  },
-  {
    "title": "National Building Code Adviser - STA",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1791781328274",
@@ -3245,7 +3234,7 @@
    "note": "",
    "found": "2026-10-08",
    "status": "open",
-   "checked": "2026-11-30"
+   "checked": "2026-12-09"
   },
   {
    "title": "Site Engineer- Limited Duration Contract (LDC)- Area Office Nablus- For Internal & External Candidates-Grade, E",
@@ -3344,7 +3333,7 @@
    "note": "Check deadline + work permit",
    "found": "2026-10-05",
    "status": "open",
-   "checked": "2026-11-30"
+   "checked": "2026-12-09"
   },
   {
    "title": "Head of Building & IT Infrastructure Department",
@@ -3355,7 +3344,7 @@
    "note": "French is an asset",
    "found": "2026-10-05",
    "status": "open",
-   "checked": "2026-11-30"
+   "checked": "2026-12-09"
   },
   {
    "title": "Program Director for Europe",
@@ -3400,28 +3389,6 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
-  },
-  {
-   "title": "Contract Management Specialist",
-   "info": "UNOPS · Home-based",
-   "link": "https://careers.unops.org/",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Check it isn't local-hire only",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "ETC Construction Coordinator (5 positions)",
-   "info": "CTG · DR Congo",
-   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
-   "deadline": "2026-10-10",
-   "fit": "High",
-   "note": "Check French + nationality rules",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
   }
  ]
 }
