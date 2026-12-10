@@ -3,7 +3,7 @@
   "sources": {
    "ReliefWeb · construction": {
     "last_ok": "2026-12-09",
-    "muted": ""
+    "muted": "2026-12-10T2"
    },
    "ReliefWeb · infrastructure": {
     "last_ok": "2026-12-06",
@@ -19,7 +19,7 @@
    },
    "ReliefWeb · housing": {
     "last_ok": "2026-12-09",
-    "muted": ""
+    "muted": "2026-12-10T2"
    },
    "ReliefWeb · engineer": {
     "last_ok": "2026-12-06",
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-10",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -51,7 +51,7 @@
    },
    "UNjobs · infrastructure projects": {
     "last_ok": "2026-12-09",
-    "muted": ""
+    "muted": "2026-12-10T2"
    },
    "UNOPS careers": {
     "last_ok": "2026-12-09",
@@ -68,6 +68,17 @@
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "Lead Architect",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/lead-architect-OPS-5495",
+   "deadline": "2026-12-15",
+   "fit": "Low",
+   "note": "",
+   "found": "2026-12-10",
+   "status": "open",
+   "checked": "2026-12-10"
+  },
   {
    "title": "Shelter and Social Infrastructure Consultant (Field Engineering)",
    "info": "via ReliefWeb · shelter",
@@ -3400,6 +3411,28 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
+  },
+  {
+   "title": "Contract Management Specialist",
+   "info": "UNOPS · Home-based",
+   "link": "https://careers.unops.org/",
+   "deadline": "2026-10-14",
+   "fit": "Medium",
+   "note": "Check it isn't local-hire only",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "ETC Construction Coordinator (5 positions)",
+   "info": "CTG · DR Congo",
+   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
+   "deadline": "2026-10-10",
+   "fit": "High",
+   "note": "Check French + nationality rules",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
   }
  ]
 }

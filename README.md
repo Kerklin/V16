@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**76 open jobs** (🟢 38 · 🟡 34 · ⚪ 4) · updated 2026-12-10 · checks every 5 minutes · sources working today: 3 of 15 · AI today: 0 of 130 requests
+**77 open jobs** (🟢 38 · 🟡 34 · ⚪ 5) · updated 2026-12-10 · checks every 5 minutes · sources working today: 4 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -83,11 +83,12 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Head of Building & IT Infrastructure Department](https://talents.coe.int/en_GB/careersmarketplace/JobDetail/Head-of-Building-and-IT-Infrastructure-Department/1565) | Council of Europe · Strasbourg | – | check | 🟡 Medium | French is an asset |
 | [Program Director for Europe](https://habitat.wd12.myworkdayjobs.com/External/job/Bratislava-Slovakia/Program-Director-for-Europe_JR103615-1) | Habitat for Humanity · Bratislava | – | check | 🟡 Medium | Senior role |
 | [Civil Engineer](https://unvacancies.org/jobs/civil-engineer-OPS-5449) 🆕 | via unvacancies · UNOPS | 2026-12-11 | 🔴 1 days | ⚪ Low |  |
+| [Lead Architect](https://unvacancies.org/jobs/lead-architect-OPS-5495) 🆕 | via unvacancies · UNOPS | 2026-12-15 | 🔴 5 days | ⚪ Low |  |
 | [Project Coordinator](https://reliefweb.int/job/4240013/project-coordinator) | via ReliefWeb · shelter | 2026-12-16 | 🔴 6 days | ⚪ Low |  |
 | [Shelter and WASH Officer, Dadaab, Kenya](https://unjobs.org/vacancies/1796144442704) 🆕 | via UNjobs · infrastructure projects | – | check | ⚪ Low |  |
 | [Civil Engineer, Harare](https://unjobs.org/vacancies/1795323709396) | via UNjobs · construction | – | check | ⚪ Low |  |
 
-<details><summary>Closed or removed (227)</summary>
+<details><summary>Closed or removed (229)</summary>
 
 | Job | Employer · place | Deadline | Left | Fit | Note |
 |---|---|---|---|---|---|
@@ -318,6 +319,8 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Senior Programme Manager – National Housing Support Programme](https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692) | UNOPS for UN-Habitat · Damascus · IICA-3 | 2026-10-30 | removed | 🟢 High | Posting removed (checked 2026-11-01) |
 | [Senior Programme Officer, Human Settlements (P-5)](https://careers.un.org/jobSearchDescription/284607) | UN-Habitat · Nairobi | 2026-11-07 | -33 days | 🟡 Medium | Urban planning/finance focus |
 | [Construction Project Manager – 12-month fixed term](https://jobs.lidl.ie/jobs/construction-project-manager-12-month-fixed-term-dublin-24-755402) | Lidl Ireland · Dublin | – | removed | 🟡 Medium | Posting removed (checked 2026-12-02) |
+| [Contract Management Specialist](https://careers.unops.org/) | UNOPS · Home-based | 2026-10-14 | -57 days | 🟡 Medium | Check it isn't local-hire only |
+| [ETC Construction Coordinator (5 positions)](https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167) | CTG · DR Congo | 2026-10-10 | -61 days | 🟢 High | Check French + nationality rules |
 
 </details>
 
@@ -333,7 +336,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | ReliefWeb · engineer | 2026-12-06 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-10 |
 | unvacancies · engineering | 2026-12-06 |
-| unvacancies · UNOPS | 2026-12-09 |
+| unvacancies · UNOPS | 2026-12-10 |
 | unvacancies · UN-Habitat | 2026-12-09 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-10 |
 | UNjobs · construction | 2026-12-06 |
