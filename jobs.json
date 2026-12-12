@@ -2,8 +2,8 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-09",
-    "muted": "2026-12-10T2"
+    "last_ok": "2026-12-12",
+    "muted": ""
    },
    "ReliefWeb · infrastructure": {
     "last_ok": "2026-12-11",
@@ -18,8 +18,8 @@
     "muted": ""
    },
    "ReliefWeb · housing": {
-    "last_ok": "2026-12-09",
-    "muted": "2026-12-10T2"
+    "last_ok": "2026-12-12",
+    "muted": ""
    },
    "ReliefWeb · engineer": {
     "last_ok": "2026-12-11",
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-12",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,8 +50,8 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-09",
-    "muted": "2026-12-10T2"
+    "last_ok": "2026-12-12",
+    "muted": ""
    },
    "UNOPS careers": {
     "last_ok": "2026-12-11",
@@ -68,6 +68,50 @@
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "Construction Management Associate Engineer, Zanzibar, Tanzania",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1797019267979",
+   "deadline": "2026-12-16",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-12",
+   "status": "open",
+   "checked": "2026-12-12"
+  },
+  {
+   "title": "Project Manager (Transactional), Brasília",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1797004865835",
+   "deadline": "2026-12-16",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-12",
+   "status": "open",
+   "checked": "2026-12-12"
+  },
+  {
+   "title": "Infrastructure Project Manager",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1796878890548",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-12",
+   "status": "open",
+   "checked": "2026-12-12"
+  },
+  {
+   "title": "Lead Architect, Home Based",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1796896864166",
+   "deadline": "2026-12-15",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-12",
+   "status": "open",
+   "checked": "2026-12-12"
+  },
   {
    "title": "Civil Engineer - Earthquake / Seismic Engineering and Infrastructure",
    "info": "via ReliefWeb · shelter",
@@ -3411,6 +3455,28 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
+  },
+  {
+   "title": "Contract Management Specialist",
+   "info": "UNOPS · Home-based",
+   "link": "https://careers.unops.org/",
+   "deadline": "2026-10-14",
+   "fit": "Medium",
+   "note": "Check it isn't local-hire only",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "ETC Construction Coordinator (5 positions)",
+   "info": "CTG · DR Congo",
+   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
+   "deadline": "2026-10-10",
+   "fit": "High",
+   "note": "Check French + nationality rules",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
   }
  ]
 }
