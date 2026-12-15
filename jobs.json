@@ -11,7 +11,7 @@
    },
    "ReliefWeb · shelter": {
     "last_ok": "2026-12-12",
-    "muted": ""
+    "muted": "2026-12-15T1"
    },
    "ReliefWeb · architect": {
     "last_ok": "2026-12-06",
@@ -27,7 +27,7 @@
    },
    "ReliefWeb · Bosnia and Herzegovina": {
     "last_ok": "2026-12-12",
-    "muted": ""
+    "muted": "2026-12-15T1"
    },
    "unvacancies · engineering": {
     "last_ok": "2026-12-14",
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-15",
     "muted": ""
    },
    "UNjobs · construction": {
@@ -59,12 +59,12 @@
    },
    "UNICEF · construction": {
     "last_ok": "2026-11-17",
-    "muted": "2026-12-12T0"
+    "muted": "2026-12-15T1"
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-12-14",
-  "vcheck": "2026-12-08",
+  "maint": "2026-12-15",
+  "vcheck": "2026-12-15",
   "outdated": []
  },
  "jobs": [
@@ -396,7 +396,7 @@
    "note": "",
    "found": "2026-12-08",
    "status": "open",
-   "checked": "2026-12-08"
+   "checked": "2026-12-15"
   },
   {
    "title": "Project Manager Senegal",
@@ -407,7 +407,7 @@
    "note": "",
    "found": "2026-12-08",
    "status": "open",
-   "checked": "2026-12-08"
+   "checked": "2026-12-15"
   },
   {
    "title": "Senior Shelter Assistant, Kharkiv, Ukraine",
@@ -415,10 +415,10 @@
    "link": "https://unjobs.org/vacancies/1796706534439",
    "deadline": "",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-15)",
    "found": "2026-12-08",
-   "status": "open",
-   "checked": "2026-12-08"
+   "status": "removed",
+   "checked": "2026-12-15"
   },
   {
    "title": "Site Engineer (Civil), Blantyre",
@@ -429,7 +429,7 @@
    "note": "",
    "found": "2026-12-08",
    "status": "open",
-   "checked": "2026-12-08"
+   "checked": "2026-12-15"
   },
   {
    "title": "Civil Engineer",
@@ -440,7 +440,7 @@
    "note": "",
    "found": "2026-12-08",
    "status": "open",
-   "checked": "2026-12-08"
+   "checked": "2026-12-15"
   },
   {
    "title": "Civil Engineer, N'Djamena",
@@ -495,7 +495,7 @@
    "note": "",
    "found": "2026-12-07",
    "status": "open",
-   "checked": "2026-12-07"
+   "checked": "2026-12-15"
   },
   {
    "title": "Sub-National Shelter (NFI Sector ) Co-Coordinator Syria Homs",
@@ -506,7 +506,7 @@
    "note": "",
    "found": "2026-12-07",
    "status": "open",
-   "checked": "2026-12-07"
+   "checked": "2026-12-15"
   },
   {
    "title": "Supervision Environmental Engineer, Gaza",
@@ -847,7 +847,7 @@
    "note": "",
    "found": "2026-11-27",
    "status": "open",
-   "checked": "2026-12-07"
+   "checked": "2026-12-15"
   },
   {
    "title": "Project Manager - Ukraine",
@@ -858,7 +858,7 @@
    "note": "",
    "found": "2026-11-27",
    "status": "open",
-   "checked": "2026-12-07"
+   "checked": "2026-12-15"
   },
   {
    "title": "WASH Associate, Cox's Bazaar, Bangladesh",
@@ -899,10 +899,10 @@
    "link": "https://unjobs.org/vacancies/1795755649728",
    "deadline": "",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-15)",
    "found": "2026-11-27",
-   "status": "open",
-   "checked": "2026-12-07"
+   "status": "removed",
+   "checked": "2026-12-15"
   },
   {
    "title": "Energy Engineer, Kiribati",
@@ -1463,7 +1463,7 @@
    "note": "",
    "found": "2026-11-20",
    "status": "open",
-   "checked": "2026-12-07"
+   "checked": "2026-12-15"
   },
   {
    "title": "Senior Project Associate –Infrastructure Support, Kigoma",
@@ -1496,7 +1496,7 @@
    "note": "",
    "found": "2026-11-20",
    "status": "open",
-   "checked": "2026-12-07"
+   "checked": "2026-12-15"
   },
   {
    "title": "Irrigation And Rural Infrastructure Engineer",
@@ -1727,7 +1727,7 @@
    "note": "",
    "found": "2026-11-19",
    "status": "open",
-   "checked": "2026-12-06"
+   "checked": "2026-12-15"
   },
   {
    "title": "Tupande Electrical Maintenance Engineer / Specialist (Fixed-Term)",
@@ -1760,7 +1760,7 @@
    "note": "",
    "found": "2026-11-19",
    "status": "open",
-   "checked": "2026-12-06"
+   "checked": "2026-12-15"
   },
   {
    "title": "Local Individual Contractor (Civil Work Engineer), Bishkek",
@@ -2995,17 +2995,6 @@
    "checked": "2026-11-09"
   },
   {
-   "title": "Project Manager, Global Housing Hub",
-   "info": "via unvacancies · UN-Habitat",
-   "link": "https://unvacancies.org/jobs/project-manager-global-housing-hub-t-286598",
-   "deadline": "2026-10-30",
-   "fit": "Medium",
-   "note": "",
-   "found": "2026-10-22",
-   "status": "open",
-   "checked": "2026-12-11"
-  },
-  {
    "title": "Assistant Architect Design (Architectural Modeling & 3D Visualization), Amman",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1792584094476",
@@ -3050,17 +3039,6 @@
    "checked": "2026-11-30"
   },
   {
-   "title": "Assistant Architect Design, E",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792476080480",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-30)",
-   "found": "2026-10-20",
-   "status": "removed",
-   "checked": "2026-10-30"
-  },
-  {
    "title": "MSDI - Management Services Assistant (Facilities) G5, Rome",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1792472477228",
@@ -3081,17 +3059,6 @@
    "found": "2026-10-20",
    "status": "removed",
    "checked": "2026-11-05"
-  },
-  {
-   "title": "Project Coordinator, Juba",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792432836633",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-30)",
-   "found": "2026-10-20",
-   "status": "removed",
-   "checked": "2026-10-30"
   },
   {
    "title": "Shelter & WASH Technical Officer, Shostka, Kyiv, Ukraine",
@@ -3182,28 +3149,6 @@
    "checked": "2026-11-14"
   },
   {
-   "title": "Measurement, Cost And Contracts Engineer (for internal candidates only), 14",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792087264868",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-10-30)",
-   "found": "2026-10-16",
-   "status": "removed",
-   "checked": "2026-10-30"
-  },
-  {
-   "title": "Field Office Engineer-For Internal Candidates- Fixed term- ICIP- FO West Bank-Grade, 15",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792087267794",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-10-30)",
-   "found": "2026-10-16",
-   "status": "removed",
-   "checked": "2026-10-30"
-  },
-  {
    "title": "Civil Engineer/Architect [Open to internal and external applicants], Sarajevo",
    "info": "via UNjobs · Bosnia and Herzegovina",
    "link": "https://unjobs.org/vacancies/1792144906524",
@@ -3281,17 +3226,6 @@
    "checked": "2026-10-31"
   },
   {
-   "title": "Senior Programme Manager",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/senior-programme-manager-OPS-4692",
-   "deadline": "2026-10-30",
-   "fit": "High",
-   "note": "",
-   "found": "2026-10-08",
-   "status": "open",
-   "checked": "2026-12-09"
-  },
-  {
    "title": "Superviseurs Multisectoriels SAME /WASH - Bassikounou, Bassikounou, Mauritania",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1791297050460",
@@ -3345,17 +3279,6 @@
    "found": "2026-10-06",
    "status": "removed",
    "checked": "2026-11-08"
-  },
-  {
-   "title": "Senior Programme Manager – National Housing Support Programme",
-   "info": "UNOPS for UN-Habitat · Damascus · IICA-3",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692",
-   "deadline": "2026-10-30",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-01)",
-   "found": "2026-10-05",
-   "status": "removed",
-   "checked": "2026-11-01"
   },
   {
    "title": "Architect / Civil Engineer – Building in Existing Buildings (Req 3412)",
