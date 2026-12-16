@@ -15,7 +15,7 @@
    },
    "ReliefWeb · architect": {
     "last_ok": "2026-12-06",
-    "muted": "2026-12-14T1"
+    "muted": "2026-12-16T3"
    },
    "ReliefWeb · housing": {
     "last_ok": "2026-12-13",
@@ -30,7 +30,7 @@
     "muted": "2026-12-15T1"
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-14",
+    "last_ok": "2026-12-16",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -47,7 +47,7 @@
    },
    "UNjobs · construction": {
     "last_ok": "2026-12-14",
-    "muted": ""
+    "muted": "2026-12-16T3"
    },
    "UNjobs · infrastructure projects": {
     "last_ok": "2026-12-16",
