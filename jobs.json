@@ -15,7 +15,7 @@
    },
    "ReliefWeb · architect": {
     "last_ok": "2026-12-06",
-    "muted": "2026-12-16T3"
+    "muted": "2026-12-17T3"
    },
    "ReliefWeb · housing": {
     "last_ok": "2026-12-13",
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-17",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -46,8 +46,8 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-14",
-    "muted": "2026-12-16T3"
+    "last_ok": "2026-12-17",
+    "muted": ""
    },
    "UNjobs · infrastructure projects": {
     "last_ok": "2026-12-16",
@@ -68,6 +68,72 @@
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "Senior Project Manager (Infrastructure), N'Djamena",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797501679549",
+   "deadline": "2026-12-21",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-17",
+   "status": "open",
+   "checked": "2026-12-17"
+  },
+  {
+   "title": "Field Monitoring Engineer, Multiple Duty Stations",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797497824566",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-17",
+   "status": "open",
+   "checked": "2026-12-17"
+  },
+  {
+   "title": "Civil / Construction Management Engineer, Port-au- Prince, Haiti",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797496717301",
+   "deadline": "",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-17",
+   "status": "open",
+   "checked": "2026-12-17"
+  },
+  {
+   "title": "Civil Engineer - Earthquake / Seismic Engineering and Infrastructure, Port Au Prince, Haiti",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797496711408",
+   "deadline": "",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-17",
+   "status": "open",
+   "checked": "2026-12-17"
+  },
+  {
+   "title": "Manager Infrastructure Procurement and Logistics Delivery, Port Moresby",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797483680447",
+   "deadline": "",
+   "fit": "Low",
+   "note": "",
+   "found": "2026-12-17",
+   "status": "open",
+   "checked": "2026-12-17"
+  },
+  {
+   "title": "RF Infrastructure Specialist (French speaker), Barcelona, Spain",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797448286638",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-17",
+   "status": "open",
+   "checked": "2026-12-17"
+  },
   {
    "title": "National and International Call for Tender – Supply of WASH Water Supply Equipment and Materials (8 Lots) – N'Djamena, Chad – Ref. SI/SUD/SHF4172/NICT",
    "info": "via ReliefWeb · shelter",
