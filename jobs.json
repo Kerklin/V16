@@ -59,7 +59,7 @@
    },
    "UNICEF · construction": {
     "last_ok": "2026-11-17",
-    "muted": "2026-12-17T1"
+    "muted": "2026-12-17T2"
    }
   },
   "since": "2026-10-06",
@@ -68,6 +68,28 @@
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "National and International Call for Tender – Supply of WASH Water Supply Equipment and Materials (8 Lots) – N'Djamena, Chad – Ref. SI/SUD/SHF4172/NICT",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4243238/national-and-international-call-tender-supply-wash-water-supply-equipment-and-materials-8-lots-ndjamena-chad-ref-sisudshf4172nict",
+   "deadline": "2027-01-08",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-17",
+   "status": "open",
+   "checked": "2026-12-17"
+  },
+  {
+   "title": "Wash Engineer - (1) Ar-Raqqa, (2) Aldana, (2) Damascus",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4243205/wash-engineer-1-ar-raqqa-2-aldana-2-damascus",
+   "deadline": "2026-12-27",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-17",
+   "status": "open",
+   "checked": "2026-12-17"
+  },
   {
    "title": "Demand planning and Stock Management Program Manager",
    "info": "via ReliefWeb · shelter",
