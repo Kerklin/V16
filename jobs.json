@@ -6,7 +6,7 @@
     "muted": "2026-12-16T2"
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-17",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -22,7 +22,7 @@
     "muted": "2026-12-16T2"
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-17",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-17",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -54,7 +54,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-17",
     "muted": ""
    },
    "UNICEF · construction": {
@@ -68,6 +68,28 @@
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "Conservation Law Enforcement Advisor",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4243269/conservation-law-enforcement-advisor",
+   "deadline": "2027-01-05",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-17",
+   "status": "open",
+   "checked": "2026-12-17"
+  },
+  {
+   "title": "Engineer - Cotabato (Filipino Nationals Only)",
+   "info": "via ReliefWeb · engineer",
+   "link": "https://reliefweb.int/job/4242755/engineer-cotabato-filipino-nationals-only",
+   "deadline": "2027-01-14",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-17",
+   "status": "open",
+   "checked": "2026-12-17"
+  },
   {
    "title": "Senior Project Manager (Infrastructure), N'Djamena",
    "info": "via UNjobs · construction",
