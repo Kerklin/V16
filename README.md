@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**77 open jobs** (🟢 37 · 🟡 39 · ⚪ 1) · updated 2026-12-18 · checks every 5 minutes · sources working today: 7 of 15 · AI today: 0 of 130 requests
+**77 open jobs** (🟢 37 · 🟡 39 · ⚪ 1) · updated 2026-12-18 · checks every 5 minutes · sources working today: 10 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -338,15 +338,15 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 |---|---|
 | ReliefWeb · construction | 2026-12-13 |
 | ReliefWeb · infrastructure | 2026-12-18 |
-| ReliefWeb · shelter | 2026-12-17 |
+| ReliefWeb · shelter | 2026-12-18 |
 | ReliefWeb · architect | 2026-12-18 |
 | ReliefWeb · housing | 2026-12-13 |
 | ReliefWeb · engineer | 2026-12-18 |
-| ReliefWeb · Bosnia and Herzegovina | 2026-12-17 |
+| ReliefWeb · Bosnia and Herzegovina | 2026-12-18 |
 | unvacancies · engineering | 2026-12-18 |
 | unvacancies · UNOPS | 2026-12-16 |
 | unvacancies · UN-Habitat | 2026-12-18 |
-| UNjobs · Bosnia and Herzegovina | 2026-12-17 |
+| UNjobs · Bosnia and Herzegovina | 2026-12-18 |
 | UNjobs · construction | 2026-12-18 |
 | UNjobs · infrastructure projects | 2026-12-16 |
 | UNOPS careers | 2026-12-18 |
