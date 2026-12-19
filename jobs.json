@@ -10,7 +10,7 @@
     "muted": ""
    },
    "ReliefWeb · shelter": {
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-19",
     "muted": ""
    },
    "ReliefWeb · architect": {
@@ -26,7 +26,7 @@
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-19",
     "muted": ""
    },
    "unvacancies · engineering": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-19",
     "muted": ""
    },
    "UNjobs · construction": {
@@ -59,7 +59,7 @@
    },
    "UNICEF · construction": {
     "last_ok": "2026-11-17",
-    "muted": "2026-12-18T3"
+    "muted": "2026-12-19T3"
    }
   },
   "since": "2026-10-06",
@@ -68,6 +68,17 @@
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "National Project Coordinator, Sarajevo",
+   "info": "via UNjobs · Bosnia and Herzegovina",
+   "link": "https://unjobs.org/vacancies/1797656527470",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-19",
+   "status": "open",
+   "checked": "2026-12-19"
+  },
   {
    "title": "Shelter & Settlements and Infrastructure Advisor",
    "info": "via ReliefWeb · infrastructure",

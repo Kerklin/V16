@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**76 open jobs** (🟢 36 · 🟡 39 · ⚪ 1) · updated 2026-12-19 · checks every 5 minutes · sources working today: 3 of 15 · AI today: 0 of 130 requests
+**77 open jobs** (🟢 36 · 🟡 40 · ⚪ 1) · updated 2026-12-19 · checks every 5 minutes · sources working today: 6 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -56,6 +56,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Demand planning and Stock Management Program Manager](https://reliefweb.int/job/4243184/demand-planning-and-stock-management-program-manager) 🆕 | via ReliefWeb · shelter | 2027-01-10 | 22 days | 🟡 Medium |  |
 | [Casework Program Manager](https://reliefweb.int/job/4242367/casework-program-manager) | via ReliefWeb · shelter | 2027-01-11 | 23 days | 🟡 Medium |  |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) 🆕 | via ReliefWeb · architect | 2027-02-28 | 71 days | 🟡 Medium |  |
+| [National Project Coordinator, Sarajevo](https://unjobs.org/vacancies/1797656527470) 🆕 | via UNjobs · Bosnia and Herzegovina | – | check | 🟡 Medium |  |
 | [Field Monitoring Engineer, Multiple Duty Stations](https://unjobs.org/vacancies/1797497824566) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [RF Infrastructure Specialist (French speaker), Barcelona, Spain](https://unjobs.org/vacancies/1797448286638) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg](https://unjobs.org/vacancies/1797358961203) | via UNjobs · infrastructure projects | – | check | 🟡 Medium |  |
@@ -335,15 +336,15 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 |---|---|
 | ReliefWeb · construction | 2026-12-13 |
 | ReliefWeb · infrastructure | 2026-12-18 |
-| ReliefWeb · shelter | 2026-12-18 |
+| ReliefWeb · shelter | 2026-12-19 |
 | ReliefWeb · architect | 2026-12-19 |
 | ReliefWeb · housing | 2026-12-13 |
 | ReliefWeb · engineer | 2026-12-18 |
-| ReliefWeb · Bosnia and Herzegovina | 2026-12-18 |
+| ReliefWeb · Bosnia and Herzegovina | 2026-12-19 |
 | unvacancies · engineering | 2026-12-19 |
 | unvacancies · UNOPS | 2026-12-16 |
 | unvacancies · UN-Habitat | 2026-12-18 |
-| UNjobs · Bosnia and Herzegovina | 2026-12-18 |
+| UNjobs · Bosnia and Herzegovina | 2026-12-19 |
 | UNjobs · construction | 2026-12-19 |
 | UNjobs · infrastructure projects | 2026-12-16 |
 | UNOPS careers | 2026-12-18 |
