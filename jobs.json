@@ -14,7 +14,7 @@
     "muted": ""
    },
    "ReliefWeb · architect": {
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-19",
     "muted": ""
    },
    "ReliefWeb · housing": {
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-19",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-19",
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
@@ -63,7 +63,7 @@
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-12-18",
+  "maint": "2026-12-19",
   "vcheck": "2026-12-15",
   "outdated": []
  },
@@ -437,10 +437,10 @@
    "link": "https://unjobs.org/vacancies/1797019267979",
    "deadline": "2026-12-16",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-19)",
    "found": "2026-12-12",
-   "status": "open",
-   "checked": "2026-12-12"
+   "status": "removed",
+   "checked": "2026-12-19"
   },
   {
    "title": "Project Manager (Transactional), Brasília",
@@ -448,10 +448,10 @@
    "link": "https://unjobs.org/vacancies/1797004865835",
    "deadline": "2026-12-16",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-19)",
    "found": "2026-12-12",
-   "status": "open",
-   "checked": "2026-12-12"
+   "status": "removed",
+   "checked": "2026-12-19"
   },
   {
    "title": "Infrastructure Project Manager",
@@ -462,7 +462,7 @@
    "note": "",
    "found": "2026-12-12",
    "status": "open",
-   "checked": "2026-12-12"
+   "checked": "2026-12-19"
   },
   {
    "title": "Lead Architect, Home Based",
@@ -470,10 +470,10 @@
    "link": "https://unjobs.org/vacancies/1796896864166",
    "deadline": "2026-12-15",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-19)",
    "found": "2026-12-12",
-   "status": "open",
-   "checked": "2026-12-12"
+   "status": "removed",
+   "checked": "2026-12-19"
   },
   {
    "title": "Civil Engineer - Earthquake / Seismic Engineering and Infrastructure",
@@ -484,7 +484,7 @@
    "note": "",
    "found": "2026-12-12",
    "status": "open",
-   "checked": "2026-12-12"
+   "checked": "2026-12-19"
   },
   {
    "title": "Facilities Management Assistant",
@@ -572,7 +572,7 @@
    "note": "",
    "found": "2026-12-11",
    "status": "open",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   {
    "title": "Field Engineer - SNFI",
@@ -580,10 +580,10 @@
    "link": "https://reliefweb.int/job/4241977/field-engineer-snfi",
    "deadline": "2026-12-14",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-19)",
    "found": "2026-12-11",
-   "status": "open",
-   "checked": "2026-12-11"
+   "status": "removed",
+   "checked": "2026-12-19"
   },
   {
    "title": "Lead Architect",
@@ -968,7 +968,7 @@
    "note": "",
    "found": "2026-12-03",
    "status": "open",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   {
    "title": "WASH Officer",
@@ -1394,10 +1394,10 @@
    "link": "https://reliefweb.int/job/4239449/shelter-and-wash-specialist-lebanon",
    "deadline": "2026-12-14",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-19)",
    "found": "2026-11-24",
-   "status": "open",
-   "checked": "2026-12-11"
+   "status": "removed",
+   "checked": "2026-12-19"
   },
   {
    "title": "Shelter Project Engineer (5 positions), Afghanistan",
@@ -2211,7 +2211,7 @@
    "note": "",
    "found": "2026-11-12",
    "status": "open",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   {
    "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg",
@@ -2530,7 +2530,7 @@
    "note": "",
    "found": "2026-11-04",
    "status": "open",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   {
    "title": "(Senior) Investment Officer, Infrastructure Europe",
@@ -2541,7 +2541,7 @@
    "note": "",
    "found": "2026-11-04",
    "status": "open",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   {
    "title": "INTERNATIONAL only - Construction Engineer Consultant- Teraina and Tabuaeran , UNICEF Pacific Multi-Country Office - WASH, 7 months, Office based with trip",
@@ -2742,17 +2742,6 @@
    "checked": "2026-11-28"
   },
   {
-   "title": "Civil Engineer (1 position), Libya",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1793365860777",
-   "deadline": "2026-11-03",
-   "fit": "Low",
-   "note": "Posting removed (checked 2026-11-05)",
-   "found": "2026-10-30",
-   "status": "removed",
-   "checked": "2026-11-05"
-  },
-  {
    "title": "Informal Settlements Urban Planning Senior Consultant",
    "info": "via unvacancies · UN-Habitat",
    "link": "https://unvacancies.org/jobs/informal-settlements-urban-planning-senior-consultant-t-287263",
@@ -2783,7 +2772,7 @@
    "note": "",
    "found": "2026-10-29",
    "status": "open",
-   "checked": "2026-12-11"
+   "checked": "2026-12-19"
   },
   {
    "title": "Infrastructure Field Engineer (Consultant), Mykolaiv",
@@ -2839,17 +2828,6 @@
    "found": "2026-10-29",
    "status": "removed",
    "checked": "2026-11-11"
-  },
-  {
-   "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1793211542423",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-03)",
-   "found": "2026-10-28",
-   "status": "removed",
-   "checked": "2026-11-03"
   },
   {
    "title": "Linear Infrastructure Ecologist, United States",
@@ -3248,17 +3226,6 @@
    "checked": "2026-11-06"
   },
   {
-   "title": "Engineering Assistant, Bidibidi, Rhino Camp, Uganda",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792213286219",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-03)",
-   "found": "2026-10-19",
-   "status": "removed",
-   "checked": "2026-11-03"
-  },
-  {
    "title": "National Project Officer – Construction Engineer, Beirut",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1792396826266",
@@ -3488,39 +3455,6 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
-  },
-  {
-   "title": "Senior Programme Manager – National Housing Support Programme",
-   "info": "UNOPS for UN-Habitat · Damascus · IICA-3",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692",
-   "deadline": "2026-10-30",
-   "fit": "High",
-   "note": "Arabic desirable. Hardship E, non-family",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Contract Management Specialist",
-   "info": "UNOPS · Home-based",
-   "link": "https://careers.unops.org/",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Check it isn't local-hire only",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "ETC Construction Coordinator (5 positions)",
-   "info": "CTG · DR Congo",
-   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
-   "deadline": "2026-10-10",
-   "fit": "High",
-   "note": "Check French + nationality rules",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
   }
  ]
 }
