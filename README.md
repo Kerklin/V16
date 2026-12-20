@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**83 open jobs** (🟢 37 · 🟡 44 · ⚪ 2) · updated 2026-12-20 · checks every 5 minutes · sources working today: 7 of 15 · AI today: 0 of 130 requests
+**84 open jobs** (🟢 37 · 🟡 45 · ⚪ 2) · updated 2026-12-20 · checks every 5 minutes · sources working today: 7 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -58,6 +58,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Casework Program Manager](https://reliefweb.int/job/4242367/casework-program-manager) | via ReliefWeb · shelter | 2027-01-11 | 22 days | 🟡 Medium |  |
 | [Rehabilitation Specialist - Ukraine](https://reliefweb.int/job/4243473/rehabilitation-specialist-ukraine) 🆕 | via ReliefWeb · housing | 2027-01-17 | 28 days | 🟡 Medium |  |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) 🆕 | via ReliefWeb · architect | 2027-02-28 | 70 days | 🟡 Medium |  |
+| [Senior Process Engineer, San José](https://unjobs.org/vacancies/1797742862582) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Shelter Associate, Aleppo, Syria](https://unjobs.org/vacancies/1797570720157) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium |  |
 | [Associate Shelter Cluster Coordinator, Mogadishu](https://unjobs.org/vacancies/1797570718721) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium |  |
 | [Senior Process Engineer, San Jose, California, United States](https://unjobs.org/vacancies/1797704370141) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
