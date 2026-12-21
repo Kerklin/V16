@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-21",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · housing": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-21",
     "muted": ""
    },
    "ReliefWeb · engineer": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-21",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,7 +50,7 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-21",
     "muted": ""
    },
    "UNOPS careers": {
@@ -63,7 +63,7 @@
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-12-20",
+  "maint": "2026-12-21",
   "vcheck": "2026-12-15",
   "outdated": []
  },
@@ -470,10 +470,10 @@
    "link": "https://unjobs.org/vacancies/1797186126812",
    "deadline": "",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-21)",
    "found": "2026-12-13",
-   "status": "open",
-   "checked": "2026-12-13"
+   "status": "removed",
+   "checked": "2026-12-21"
   },
   {
    "title": "Construction Engineer (NO-2), TA (7 months), #139597, Bujumbura, Burundi-ESAR (Open to Burundi Nationals Only)",
@@ -481,10 +481,10 @@
    "link": "https://unjobs.org/vacancies/1797181240728",
    "deadline": "",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-21)",
    "found": "2026-12-13",
-   "status": "open",
-   "checked": "2026-12-13"
+   "status": "removed",
+   "checked": "2026-12-21"
   },
   {
    "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg",
@@ -495,7 +495,7 @@
    "note": "",
    "found": "2026-12-13",
    "status": "open",
-   "checked": "2026-12-13"
+   "checked": "2026-12-21"
   },
   {
    "title": "Project Manager and/or Project Engineer for Power Transmission/Distribution Projects (French), Bad Homburg vor der Höhe, Germany",
@@ -506,7 +506,7 @@
    "note": "",
    "found": "2026-12-13",
    "status": "open",
-   "checked": "2026-12-13"
+   "checked": "2026-12-21"
   },
   {
    "title": "Project Manager and/or Project Engineer for Power Transmission/Distribution Projects, Bad Homburg vor der Höhe, Germany",
@@ -517,7 +517,7 @@
    "note": "",
    "found": "2026-12-13",
    "status": "open",
-   "checked": "2026-12-13"
+   "checked": "2026-12-21"
   },
   {
    "title": "Consultant/Project Manager (m/f/d) with specialisation in water & sanitation sector, Bad Homburg vor der Höhe, Germany",
@@ -528,7 +528,7 @@
    "note": "",
    "found": "2026-12-13",
    "status": "open",
-   "checked": "2026-12-13"
+   "checked": "2026-12-21"
   },
   {
    "title": "Construction Management Associate Engineer, Zanzibar, Tanzania",
@@ -913,7 +913,7 @@
    "note": "",
    "found": "2026-12-05",
    "status": "open",
-   "checked": "2026-12-13"
+   "checked": "2026-12-21"
   },
   {
    "title": "Program Assistant (WASH and Infrastructure)",
@@ -932,10 +932,10 @@
    "link": "https://reliefweb.int/job/4241430/infrastructure-lead",
    "deadline": "2026-12-15",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-21)",
    "found": "2026-12-05",
-   "status": "open",
-   "checked": "2026-12-13"
+   "status": "removed",
+   "checked": "2026-12-21"
   },
   {
    "title": "Director, Building Engineering",
@@ -946,7 +946,7 @@
    "note": "",
    "found": "2026-12-05",
    "status": "open",
-   "checked": "2026-12-13"
+   "checked": "2026-12-21"
   },
   {
    "title": "Senior Director, Strategic Contract Management, Burnaby, Canada",
@@ -957,7 +957,7 @@
    "note": "",
    "found": "2026-12-05",
    "status": "open",
-   "checked": "2026-12-13"
+   "checked": "2026-12-21"
   },
   {
    "title": "Construction Engineer (NO-2), TA (7 months), #139597, Bujumbura, Burundi-ESAR (Open to Burundi Nationals Only)",
@@ -965,10 +965,10 @@
    "link": "https://unjobs.org/vacancies/1796403653387",
    "deadline": "",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-21)",
    "found": "2026-12-05",
-   "status": "open",
-   "checked": "2026-12-13"
+   "status": "removed",
+   "checked": "2026-12-21"
   },
   {
    "title": "Shelter and Settlement Technical Assistant DR Congo Bunia",
@@ -2849,7 +2849,7 @@
    "note": "",
    "found": "2026-10-30",
    "status": "open",
-   "checked": "2026-12-12"
+   "checked": "2026-12-21"
   },
   {
    "title": "WASH & Solar Construction Consultant, Majuro, Marshall Islands, 12 Months, OfficeBased with travel (Open for International Candidates Only) Req#596705",
@@ -2893,7 +2893,7 @@
    "note": "",
    "found": "2026-10-29",
    "status": "open",
-   "checked": "2026-12-12"
+   "checked": "2026-12-21"
   },
   {
    "title": "Civil Engineer (Project Management and Construction Supervision), Kabul",
@@ -3171,28 +3171,6 @@
    "checked": "2026-11-11"
   },
   {
-   "title": "Housing Accessibility Policy and Design Specialist",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792771406690",
-   "deadline": "",
-   "fit": "Low",
-   "note": "Posting removed (checked 2026-11-05)",
-   "found": "2026-10-24",
-   "status": "removed",
-   "checked": "2026-11-05"
-  },
-  {
-   "title": "Individual Long-Term Agreement (LTA) for Water Supply Engineering Consultant with UNICEF Pacific (300 working days over 36 months)",
-   "info": "via UNICEF · construction",
-   "link": "https://jobs.unicef.org/en-us/job/596528/individual-longterm-agreement-lta-for-water-supply-engineering-consultant-with-unicef-pacific-300-working-days-over-36-months",
-   "deadline": "2026-11-05",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-23)",
-   "found": "2026-10-23",
-   "status": "removed",
-   "checked": "2026-11-23"
-  },
-  {
    "title": "Individual Long-Term Agreement (LTA) for Water Supply Engineering Consultant with UNICEF Pacific, Suva",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1792731679962",
@@ -3202,17 +3180,6 @@
    "found": "2026-10-23",
    "status": "removed",
    "checked": "2026-11-10"
-  },
-  {
-   "title": "Project Manager (Infrastructure), Nuwakot, Rasuwa, Nepal",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792641704596",
-   "deadline": "2026-11-05",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-15)",
-   "found": "2026-10-22",
-   "status": "removed",
-   "checked": "2026-11-15"
   },
   {
    "title": "Development and Delivery of Capacity Building Programme on Public–Private Partnerships in Early Childhood Education and Care, Education Section, Sarajevo",
@@ -3268,28 +3235,6 @@
    "found": "2026-10-21",
    "status": "removed",
    "checked": "2026-11-30"
-  },
-  {
-   "title": "MSDI - Management Services Assistant (Facilities) G5, Rome",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792472477228",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-05)",
-   "found": "2026-10-20",
-   "status": "removed",
-   "checked": "2026-11-05"
-  },
-  {
-   "title": "100000001233.Facilities Coordinator, Doha",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792472450068",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-05)",
-   "found": "2026-10-20",
-   "status": "removed",
-   "checked": "2026-11-05"
   },
   {
    "title": "Shelter & WASH Technical Officer, Shostka, Kyiv, Ukraine",
@@ -3389,17 +3334,6 @@
    "found": "2026-10-15",
    "status": "open",
    "checked": "2026-12-13"
-  },
-  {
-   "title": "WASH Officer, Uror, Jonglei State, South Sudan",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1791910843244",
-   "deadline": "",
-   "fit": "Low",
-   "note": "Posting removed (checked 2026-11-05)",
-   "found": "2026-10-15",
-   "status": "removed",
-   "checked": "2026-11-05"
   },
   {
    "title": "Superviseurs Multisectoriels SAME /WASH - Bassikounou, Bassikounou, Mauritania",
@@ -3521,39 +3455,6 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
-  },
-  {
-   "title": "Senior Programme Manager – National Housing Support Programme",
-   "info": "UNOPS for UN-Habitat · Damascus · IICA-3",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692",
-   "deadline": "2026-10-30",
-   "fit": "High",
-   "note": "Arabic desirable. Hardship E, non-family",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Contract Management Specialist",
-   "info": "UNOPS · Home-based",
-   "link": "https://careers.unops.org/",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Check it isn't local-hire only",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "ETC Construction Coordinator (5 positions)",
-   "info": "CTG · DR Congo",
-   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
-   "deadline": "2026-10-10",
-   "fit": "High",
-   "note": "Check French + nationality rules",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
   }
  ]
 }
