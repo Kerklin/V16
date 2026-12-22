@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**85 open jobs** (🟢 38 · 🟡 45 · ⚪ 2) · updated 2026-12-22 · checks every 5 minutes · sources working today: 4 of 15 · AI today: 0 of 130 requests
+**87 open jobs** (🟢 40 · 🟡 45 · ⚪ 2) · updated 2026-12-22 · checks every 5 minutes · sources working today: 8 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -15,6 +15,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Quality Assurance/Quality Control Engineer, Freetown](https://unjobs.org/vacancies/1797904861840) 🆕 | via UNjobs · construction | 2026-12-27 | 🔴 5 days | 🟢 High |  |
 | [Wash Engineer - (1) Ar-Raqqa, (2) Aldana, (2) Damascus](https://reliefweb.int/job/4243205/wash-engineer-1-ar-raqqa-2-aldana-2-damascus) | via ReliefWeb · shelter | 2026-12-27 | 🔴 5 days | 🟢 High |  |
 | [Consultancy services for Assessment of Psychosocial Support Pathways during and after Rehabilitation for Survivors of EO and EWIPA and Their Families](https://reliefweb.int/job/4242381/consultancy-services-assessment-psychosocial-support-pathways-during-and-after-rehabilitation-survivors-eo-and-ewipa-and-their-families) | via ReliefWeb · shelter | 2026-12-28 | 🔴 6 days | 🟢 High |  |
+| [Civil Engineer QA / QC / OSH Compliance Officer](https://reliefweb.int/job/4244022/civil-engineer-qa-qc-osh-compliance-officer) 🆕 | via ReliefWeb · infrastructure | 2026-12-31 | 9 days | 🟢 High |  |
 | [Program Manager – Lebanon](https://reliefweb.int/job/4243011/program-manager-lebanon) | via ReliefWeb · shelter | 2026-12-31 | 9 days | 🟢 High |  |
 | [Civil Engineer - Earthquake / Seismic Engineering and Infrastructure](https://reliefweb.int/job/4242404/civil-engineer-earthquake-seismic-engineering-and-infrastructure) | via ReliefWeb · shelter | 2026-12-31 | 9 days | 🟢 High |  |
 | [Facilities Management Assistant](https://reliefweb.int/job/4242403/facilities-management-assistant) | via ReliefWeb · shelter | 2026-12-31 | 9 days | 🟢 High |  |
@@ -29,6 +30,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [UNHCR Child Protection Project Manager (Cairo)](https://reliefweb.int/job/4243740/unhcr-child-protection-project-manager-cairo) 🆕 | via ReliefWeb · housing | 2027-01-04 | 13 days | 🟢 High |  |
 | [Housing, Land and Property Technical Working Group Coordinator Syria Damascus](https://reliefweb.int/job/4242763/housing-land-and-property-technical-working-group-coordinator-syria-damascus) | via ReliefWeb · shelter | 2027-01-05 | 14 days | 🟢 High |  |
 | [ICLA Project Manager North West Syria](https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria) | via ReliefWeb · shelter | 2027-01-06 | 15 days | 🟢 High |  |
+| [Senior IT Security Engineer (Cloud & Infrastructure)](https://reliefweb.int/job/4243798/senior-it-security-engineer-cloud-infrastructure) 🆕 | via ReliefWeb · infrastructure | 2027-01-10 | 19 days | 🟢 High |  |
 | [Site Engineer Assistant](https://reliefweb.int/job/4242468/site-engineer-assistant) | via ReliefWeb · engineer | 2027-01-10 | 19 days | 🟢 High |  |
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · infrastructure | 2027-01-10 | 19 days | 🟢 High |  |
 | [Project Manager Syria](https://reliefweb.int/job/4242776/project-manager-syria) 🆕 | via ReliefWeb · construction | 2027-01-13 | 22 days | 🟢 High |  |
@@ -340,19 +342,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | Source | Last worked |
 |---|---|
 | ReliefWeb · construction | 2026-12-21 |
-| ReliefWeb · infrastructure | 2026-12-21 |
+| ReliefWeb · infrastructure | 2026-12-22 |
 | ReliefWeb · shelter | 2026-12-19 |
 | ReliefWeb · architect | 2026-12-22 |
 | ReliefWeb · housing | 2026-12-21 |
-| ReliefWeb · engineer | 2026-12-21 |
+| ReliefWeb · engineer | 2026-12-22 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-19 |
 | unvacancies · engineering | 2026-12-22 |
 | unvacancies · UNOPS | 2026-12-22 |
-| unvacancies · UN-Habitat | 2026-12-21 |
+| unvacancies · UN-Habitat | 2026-12-22 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-19 |
 | UNjobs · construction | 2026-12-22 |
 | UNjobs · infrastructure projects | 2026-12-21 |
-| UNOPS careers | 2026-12-21 |
+| UNOPS careers | 2026-12-22 |
 | UNICEF · construction | 2026-11-17 |
 
 </details>
