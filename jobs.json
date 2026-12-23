@@ -14,7 +14,7 @@
     "muted": ""
    },
    "ReliefWeb · architect": {
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "muted": ""
    },
    "ReliefWeb · housing": {
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
@@ -63,11 +63,44 @@
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-12-22",
+  "maint": "2026-12-23",
   "vcheck": "2026-12-22",
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "Project Manager (Infrastructure)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5609",
+   "deadline": "2027-01-10",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-23",
+   "status": "open",
+   "checked": "2026-12-23"
+  },
+  {
+   "title": "Project Manager (Infrastructure), Mogadishu",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797948071880",
+   "deadline": "2027-01-10",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-23",
+   "status": "open",
+   "checked": "2026-12-23"
+  },
+  {
+   "title": "Site Engineering Associate, Cox's Bazar",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797940845418",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-23",
+   "status": "open",
+   "checked": "2026-12-23"
+  },
   {
    "title": "Civil Engineer QA / QC / OSH Compliance Officer",
    "info": "via ReliefWeb · infrastructure",
@@ -880,7 +913,7 @@
    "note": "",
    "found": "2026-12-08",
    "status": "open",
-   "checked": "2026-12-15"
+   "checked": "2026-12-23"
   },
   {
    "title": "Project Manager Senegal",
@@ -891,7 +924,7 @@
    "note": "",
    "found": "2026-12-08",
    "status": "open",
-   "checked": "2026-12-15"
+   "checked": "2026-12-23"
   },
   {
    "title": "Senior Shelter Assistant, Kharkiv, Ukraine",
@@ -913,7 +946,7 @@
    "note": "",
    "found": "2026-12-08",
    "status": "open",
-   "checked": "2026-12-15"
+   "checked": "2026-12-23"
   },
   {
    "title": "Civil Engineer",
@@ -924,7 +957,7 @@
    "note": "",
    "found": "2026-12-08",
    "status": "open",
-   "checked": "2026-12-15"
+   "checked": "2026-12-23"
   },
   {
    "title": "Civil Engineer, N'Djamena",
@@ -976,10 +1009,10 @@
    "link": "https://reliefweb.int/job/4241559/wash-sector-sub-national-co-coordinator-syria-aleppo",
    "deadline": "2026-12-14",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-23)",
    "found": "2026-12-07",
-   "status": "open",
-   "checked": "2026-12-15"
+   "status": "removed",
+   "checked": "2026-12-23"
   },
   {
    "title": "Sub-National Shelter (NFI Sector ) Co-Coordinator Syria Homs",
@@ -987,10 +1020,10 @@
    "link": "https://reliefweb.int/job/4241555/sub-national-shelter-nfi-sector-co-coordinator-syria-homs",
    "deadline": "2026-12-14",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-23)",
    "found": "2026-12-07",
-   "status": "open",
-   "checked": "2026-12-15"
+   "status": "removed",
+   "checked": "2026-12-23"
   },
   {
    "title": "Supervision Environmental Engineer, Gaza",
@@ -1331,7 +1364,7 @@
    "note": "",
    "found": "2026-11-27",
    "status": "open",
-   "checked": "2026-12-15"
+   "checked": "2026-12-23"
   },
   {
    "title": "Project Manager - Ukraine",
@@ -1526,10 +1559,10 @@
    "link": "https://reliefweb.int/job/4240013/project-coordinator",
    "deadline": "2026-12-16",
    "fit": "Low",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-23)",
    "found": "2026-11-26",
-   "status": "open",
-   "checked": "2026-12-14"
+   "status": "removed",
+   "checked": "2026-12-23"
   },
   {
    "title": "Senior Project Manager (Infrastructure)",
@@ -2079,7 +2112,7 @@
    "note": "",
    "found": "2026-11-19",
    "status": "open",
-   "checked": "2026-12-14"
+   "checked": "2026-12-23"
   },
   {
    "title": "Shelter Associate, Sittwe, Myanmar",
@@ -2164,10 +2197,10 @@
    "link": "https://reliefweb.int/job/4237881/wash-engineer-mindanao-filipino-nationals-only",
    "deadline": "2026-12-10",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-23)",
    "found": "2026-11-19",
-   "status": "open",
-   "checked": "2026-12-14"
+   "status": "removed",
+   "checked": "2026-12-23"
   },
   {
    "title": "Roads Engineer",
@@ -2186,10 +2219,10 @@
    "link": "https://reliefweb.int/job/4233231/ai-platform-engineer",
    "deadline": "2026-12-08",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-23)",
    "found": "2026-11-19",
-   "status": "open",
-   "checked": "2026-12-14"
+   "status": "removed",
+   "checked": "2026-12-23"
   },
   {
    "title": "SUDAN - WASH Program manager (M/F) - West and Central Darfur",
@@ -3193,17 +3226,6 @@
    "checked": "2026-11-14"
   },
   {
-   "title": "Project Manager-Port Development, Walvis-Bay, Namibia",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1792816421069",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-07)",
-   "found": "2026-10-26",
-   "status": "removed",
-   "checked": "2026-11-07"
-  },
-  {
    "title": "Consultant State Engineer, Enugu, Nigeria (Office-based & travel), 7 months, National consultants only, #596563",
    "info": "via UNICEF · construction",
    "link": "https://jobs.unicef.org/en-us/job/596563/consultant-state-engineer-enugu-nigeria-officebased-travel-7-months-national-consultants-only-596563",
@@ -3224,17 +3246,6 @@
    "found": "2026-10-25",
    "status": "removed",
    "checked": "2026-11-11"
-  },
-  {
-   "title": "Communication Associate – EU-funded Social Protection (EU4PEOPLE) and Roma Inclusion Programmes, Communication section, 36 months, Sarajevo, Bosnia and Herzegovina (Nationals only) Office Based",
-   "info": "via UNjobs · Bosnia and Herzegovina",
-   "link": "https://unjobs.org/vacancies/1792861242574",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-07)",
-   "found": "2026-10-25",
-   "status": "removed",
-   "checked": "2026-11-07"
   },
   {
    "title": "Technical Program Manager, Facilities, South San Francisco, United States",
@@ -3323,17 +3334,6 @@
    "found": "2026-10-21",
    "status": "open",
    "checked": "2026-12-17"
-  },
-  {
-   "title": "WASH and Construction Officer, Kinshasa",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792558930105",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-07)",
-   "found": "2026-10-21",
-   "status": "removed",
-   "checked": "2026-11-07"
   },
   {
    "title": "Technical Advisor I-Shelter & Settlements RAPID, United States",
@@ -3520,18 +3520,7 @@
    "note": "Requires state professional exam + civil engineering degree",
    "found": "2026-10-05",
    "status": "open",
-   "checked": "2026-12-14"
-  },
-  {
-   "title": "Senior Programme Officer, Human Settlements (P-5)",
-   "info": "UN-Habitat · Nairobi",
-   "link": "https://careers.un.org/jobSearchDescription/284607",
-   "deadline": "2026-11-07",
-   "fit": "Medium",
-   "note": "Urban planning/finance focus",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": "2026-12-14"
+   "checked": "2026-12-23"
   },
   {
    "title": "Construction Project Manager – 12-month fixed term",
@@ -3543,39 +3532,6 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
-  },
-  {
-   "title": "Senior Programme Manager – National Housing Support Programme",
-   "info": "UNOPS for UN-Habitat · Damascus · IICA-3",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692",
-   "deadline": "2026-10-30",
-   "fit": "High",
-   "note": "Arabic desirable. Hardship E, non-family",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Contract Management Specialist",
-   "info": "UNOPS · Home-based",
-   "link": "https://careers.unops.org/",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Check it isn't local-hire only",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "ETC Construction Coordinator (5 positions)",
-   "info": "CTG · DR Congo",
-   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
-   "deadline": "2026-10-10",
-   "fit": "High",
-   "note": "Check French + nationality rules",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
   }
  ]
 }
