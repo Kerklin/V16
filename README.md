@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**96 open jobs** (🟢 43 · 🟡 50 · ⚪ 3) · updated 2026-12-24 · checks every 5 minutes · sources working today: 10 of 15 · AI today: 0 of 130 requests
+**99 open jobs** (🟢 45 · 🟡 50 · ⚪ 4) · updated 2026-12-24 · checks every 5 minutes · sources working today: 10 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -41,6 +41,8 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Cybersecurity and Cloud Infrastructure Specialist](https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist) | via ReliefWeb · infrastructure | 2027-03-11 | 77 days | 🟢 High |  |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 158 days | 🟢 High |  |
 | [Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant) | via ReliefWeb · construction | 2027-12-03 | 344 days | 🟢 High |  |
+| [Water Engineering Design and Contract Management Specialist](https://unjobs.org/vacancies/1798135243406) 🆕 | via UNjobs · construction | – | check | 🟢 High |  |
+| [Shelter & Settlements and Infrastructure Advisor](https://unjobs.org/vacancies/1798111600419) 🆕 | via UNjobs · construction | – | check | 🟢 High |  |
 | [Snr Manager, Construction, Engineering & Technical Delivery, Africa - (2 Yr FTC), Addis Ababa](https://unjobs.org/vacancies/1798088547078) 🆕 | via UNjobs · construction | – | check | 🟢 High |  |
 | [WASH Officer (ESMP/Monitoring), NO-2, FT, #00139409, Kyiv, Ukraine](https://unjobs.org/vacancies/1798045254158) 🆕 | via UNjobs · construction | – | check | 🟢 High |  |
 | [National Project Officer (WASH), Cox's Bazar, Bangladesh](https://unjobs.org/vacancies/1798005658021) 🆕 | via UNjobs · construction | – | check | 🟢 High |  |
@@ -104,6 +106,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Head of Building & IT Infrastructure Department](https://talents.coe.int/en_GB/careersmarketplace/JobDetail/Head-of-Building-and-IT-Infrastructure-Department/1565) | Council of Europe · Strasbourg | – | check | 🟡 Medium | French is an asset |
 | [Program Director for Europe](https://habitat.wd12.myworkdayjobs.com/External/job/Bratislava-Slovakia/Program-Director-for-Europe_JR103615-1) | Habitat for Humanity · Bratislava | – | check | 🟡 Medium | Senior role |
 | [ICT Specialist – Systems Architect](https://unvacancies.org/jobs/ict-specialist-systems-architect-OPS-5316) | via unvacancies · UNOPS | 2027-01-07 | 14 days | ⚪ Low |  |
+| [Water Engineering Design and Contract Management Specialist](https://unvacancies.org/jobs/water-engineering-design-and-contract-management-specialist-t-291031) 🆕 | via unvacancies · engineering | 2027-01-09 | 16 days | ⚪ Low |  |
 | [Civil Engineer QA / QC / OSH Compliance Officer, Port au Prince, Haiti](https://unjobs.org/vacancies/1798002114441) 🆕 | via UNjobs · construction | – | check | ⚪ Low |  |
 | [Manager Infrastructure Procurement and Logistics Delivery, Port Moresby](https://unjobs.org/vacancies/1797483680447) | via UNjobs · construction | – | check | ⚪ Low |  |
 
