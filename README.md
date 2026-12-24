@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**94 open jobs** (🟢 42 · 🟡 49 · ⚪ 3) · updated 2026-12-24 · checks every 5 minutes · sources working today: 3 of 15 · AI today: 0 of 130 requests
+**96 open jobs** (🟢 43 · 🟡 50 · ⚪ 3) · updated 2026-12-24 · checks every 5 minutes · sources working today: 6 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -41,6 +41,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Cybersecurity and Cloud Infrastructure Specialist](https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist) | via ReliefWeb · infrastructure | 2027-03-11 | 77 days | 🟢 High |  |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 158 days | 🟢 High |  |
 | [Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant) | via ReliefWeb · construction | 2027-12-03 | 344 days | 🟢 High |  |
+| [Snr Manager, Construction, Engineering & Technical Delivery, Africa - (2 Yr FTC), Addis Ababa](https://unjobs.org/vacancies/1798088547078) 🆕 | via UNjobs · construction | – | check | 🟢 High |  |
 | [WASH Officer (ESMP/Monitoring), NO-2, FT, #00139409, Kyiv, Ukraine](https://unjobs.org/vacancies/1798045254158) 🆕 | via UNjobs · construction | – | check | 🟢 High |  |
 | [National Project Officer (WASH), Cox's Bazar, Bangladesh](https://unjobs.org/vacancies/1798005658021) 🆕 | via UNjobs · construction | – | check | 🟢 High |  |
 | [National Project Engineer, Damascus](https://unjobs.org/vacancies/1797861643420) | via UNjobs · infrastructure projects | – | check | 🟢 High |  |
@@ -63,6 +64,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Casework Program Manager](https://reliefweb.int/job/4242367/casework-program-manager) | via ReliefWeb · shelter | 2027-01-11 | 18 days | 🟡 Medium |  |
 | [Rehabilitation Specialist - Ukraine](https://reliefweb.int/job/4243473/rehabilitation-specialist-ukraine) | via ReliefWeb · housing | 2027-01-17 | 24 days | 🟡 Medium |  |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) | via ReliefWeb · architect | 2027-02-28 | 66 days | 🟡 Medium |  |
+| [Management Services Associate (Engineering), Nairobi](https://unjobs.org/vacancies/1798088645350) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Project Manager (IP3), Sarajevo](https://unjobs.org/vacancies/1797849486258) 🆕 | via UNjobs · Bosnia and Herzegovina | – | check | 🟡 Medium |  |
 | [Technical Advisor II Coordinator - Sindh Housing Recovery and Reconstruction Platform (SHRRP), Karachi, Pakistan](https://unjobs.org/vacancies/1798002080178) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Project Manager, Infrastructure (CWM Hospital Master Plan and FSIP) - Fiji Social Infrastructure Program, Suva](https://unjobs.org/vacancies/1798002078715) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
@@ -105,7 +107,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Civil Engineer QA / QC / OSH Compliance Officer, Port au Prince, Haiti](https://unjobs.org/vacancies/1798002114441) 🆕 | via UNjobs · construction | – | check | ⚪ Low |  |
 | [Manager Infrastructure Procurement and Logistics Delivery, Port Moresby](https://unjobs.org/vacancies/1797483680447) | via UNjobs · construction | – | check | ⚪ Low |  |
 
-<details><summary>Closed or removed (222)</summary>
+<details><summary>Closed or removed (226)</summary>
 
 | Job | Employer · place | Deadline | Left | Fit | Note |
 |---|---|---|---|---|---|
@@ -331,6 +333,10 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Civil Engineer (Water Resources Infrastructure Development and Management), Khartoum](https://unjobs.org/vacancies/1791262902457) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-12-08) |
 | [Infrastructure Construction & Design Manager](https://www.drjobpro.com/bosnia-and-herzegovina/jobs/infrastructure-construction-design-manager-sarajevo-huawei-serbiahungary-rep-office-MU4J2B2F82PHSNG) | Huawei · Sarajevo | 2026-12-14 | -10 days | 🟢 High | Requires state professional exam + civil engineering degree |
 | [Construction Project Manager – 12-month fixed term](https://jobs.lidl.ie/jobs/construction-project-manager-12-month-fixed-term-dublin-24-755402) | Lidl Ireland · Dublin | – | removed | 🟡 Medium | Posting removed (checked 2026-12-02) |
+| [Senior Programme Manager – National Housing Support Programme](https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692) | UNOPS for UN-Habitat · Damascus · IICA-3 | 2026-10-30 | -55 days | 🟢 High | Arabic desirable. Hardship E, non-family |
+| [Contract Management Specialist](https://careers.unops.org/) | UNOPS · Home-based | 2026-10-14 | -71 days | 🟡 Medium | Check it isn't local-hire only |
+| [ETC Construction Coordinator (5 positions)](https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167) | CTG · DR Congo | 2026-10-10 | -75 days | 🟢 High | Check French + nationality rules |
+| [Senior Programme Officer, Human Settlements (P-5)](https://careers.un.org/jobSearchDescription/284607) | UN-Habitat · Nairobi | 2026-11-07 | -47 days | 🟡 Medium | Urban planning/finance focus |
 
 </details>
 
@@ -341,15 +347,15 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | ReliefWeb · construction | 2026-12-21 |
 | ReliefWeb · infrastructure | 2026-12-23 |
 | ReliefWeb · shelter | 2026-12-24 |
-| ReliefWeb · architect | 2026-12-23 |
+| ReliefWeb · architect | 2026-12-24 |
 | ReliefWeb · housing | 2026-12-21 |
 | ReliefWeb · engineer | 2026-12-23 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-24 |
-| unvacancies · engineering | 2026-12-23 |
+| unvacancies · engineering | 2026-12-24 |
 | unvacancies · UNOPS | 2026-12-22 |
 | unvacancies · UN-Habitat | 2026-12-23 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-24 |
-| UNjobs · construction | 2026-12-23 |
+| UNjobs · construction | 2026-12-24 |
 | UNjobs · infrastructure projects | 2026-12-21 |
 | UNOPS careers | 2026-12-23 |
 | UNICEF · construction | 2026-11-17 |
