@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**98 open jobs** (🟢 44 · 🟡 50 · ⚪ 4) · updated 2026-12-25 · checks every 5 minutes · sources working today: 5 of 15 · AI today: 0 of 130 requests
+**100 open jobs** (🟢 45 · 🟡 51 · ⚪ 4) · updated 2026-12-25 · checks every 5 minutes · sources working today: 9 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -34,6 +34,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · infrastructure | 2027-01-10 | 16 days | 🟢 High |  |
 | [Project Manager Syria](https://reliefweb.int/job/4242776/project-manager-syria) | via ReliefWeb · construction | 2027-01-13 | 19 days | 🟢 High |  |
 | [Engineer - Cotabato (Filipino Nationals Only)](https://reliefweb.int/job/4242755/engineer-cotabato-filipino-nationals-only) | via ReliefWeb · engineer | 2027-01-14 | 20 days | 🟢 High |  |
+| [Rehabilitation Specialist - Afghanistan](https://reliefweb.int/job/4244188/rehabilitation-specialist-afghanistan) 🆕 | via ReliefWeb · housing | 2027-01-15 | 21 days | 🟢 High |  |
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) | via ReliefWeb · infrastructure | 2027-01-15 | 21 days | 🟢 High |  |
 | [WASH Coordinator (Nationals Only)](https://reliefweb.int/job/4243062/wash-coordinator-nationals-only) | via ReliefWeb · shelter | 2027-01-16 | 22 days | 🟢 High |  |
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · infrastructure | 2027-02-28 | 65 days | 🟢 High |  |
@@ -54,6 +55,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [PALESTINE - WASH PROGRAM MANAGER (M/F) - GAZA, Palestine](https://unjobs.org/vacancies/1793048987493) | via UNjobs · construction | – | check | 🟢 High |  |
 | [Construction and Engineer, Program Design Specialist, United States, United States](https://unjobs.org/vacancies/1793049615470) | via UNjobs · construction | – | check | 🟢 High |  |
 | [Architect / Civil Engineer – Building in Existing Buildings (Req 3412)](https://jobboerse.strabag.at/job-detail.php?ReqId=3412&language=AT_EN) | STRABAG · Austria | – | check | 🟢 High | Check deadline + work permit |
+| [Programme Manager - MEAL - Readvertisement](https://reliefweb.int/job/4243610/programme-manager-meal-readvertisement) 🆕 | via ReliefWeb · housing | 2026-12-31 | 🔴 6 days | 🟡 Medium |  |
 | [Project Manager, UNHCR - Livelihood (Alexandria)](https://reliefweb.int/job/4243741/project-manager-unhcr-livelihood-alexandria) 🆕 | via ReliefWeb · shelter | 2027-01-04 | 10 days | 🟡 Medium |  |
 | [Senior Programme Assistant Engineer (Shelter and Infrastructure)](https://unvacancies.org/jobs/senior-programme-assistant-engineer-shelter-and-infrastructure-OM-24647) | via unvacancies · engineering | 2027-01-04 | 10 days | 🟡 Medium |  |
 | [Conservation Law Enforcement Advisor](https://reliefweb.int/job/4243269/conservation-law-enforcement-advisor) | via ReliefWeb · infrastructure | 2027-01-05 | 11 days | 🟡 Medium |  |
@@ -341,19 +343,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 
 | Source | Last worked |
 |---|---|
-| ReliefWeb · construction | 2026-12-21 |
+| ReliefWeb · construction | 2026-12-25 |
 | ReliefWeb · infrastructure | 2026-12-25 |
 | ReliefWeb · shelter | 2026-12-24 |
 | ReliefWeb · architect | 2026-12-24 |
-| ReliefWeb · housing | 2026-12-21 |
+| ReliefWeb · housing | 2026-12-25 |
 | ReliefWeb · engineer | 2026-12-25 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-24 |
 | unvacancies · engineering | 2026-12-24 |
-| unvacancies · UNOPS | 2026-12-22 |
+| unvacancies · UNOPS | 2026-12-25 |
 | unvacancies · UN-Habitat | 2026-12-25 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-25 |
 | UNjobs · construction | 2026-12-24 |
-| UNjobs · infrastructure projects | 2026-12-21 |
+| UNjobs · infrastructure projects | 2026-12-25 |
 | UNOPS careers | 2026-12-25 |
 | UNICEF · construction | 2026-11-17 |
 

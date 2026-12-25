@@ -2,8 +2,8 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-21",
-    "muted": "2026-12-22T0"
+    "last_ok": "2026-12-25",
+    "muted": ""
    },
    "ReliefWeb · infrastructure": {
     "last_ok": "2026-12-25",
@@ -18,8 +18,8 @@
     "muted": ""
    },
    "ReliefWeb · housing": {
-    "last_ok": "2026-12-21",
-    "muted": "2026-12-22T0"
+    "last_ok": "2026-12-25",
+    "muted": ""
    },
    "ReliefWeb · engineer": {
     "last_ok": "2026-12-25",
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-25",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,8 +50,8 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-21",
-    "muted": "2026-12-22T0"
+    "last_ok": "2026-12-25",
+    "muted": ""
    },
    "UNOPS careers": {
     "last_ok": "2026-12-25",
@@ -68,6 +68,28 @@
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "Rehabilitation Specialist - Afghanistan",
+   "info": "via ReliefWeb · housing",
+   "link": "https://reliefweb.int/job/4244188/rehabilitation-specialist-afghanistan",
+   "deadline": "2027-01-15",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-25",
+   "status": "open",
+   "checked": "2026-12-25"
+  },
+  {
+   "title": "Programme Manager - MEAL - Readvertisement",
+   "info": "via ReliefWeb · housing",
+   "link": "https://reliefweb.int/job/4243610/programme-manager-meal-readvertisement",
+   "deadline": "2026-12-31",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-25",
+   "status": "open",
+   "checked": "2026-12-25"
+  },
   {
    "title": "Water Engineering Design and Contract Management Specialist",
    "info": "via unvacancies · engineering",
