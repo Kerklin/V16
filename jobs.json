@@ -69,6 +69,50 @@
  },
  "jobs": [
   {
+   "title": "Sr/Staff Project Manager",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798280561429",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-26",
+   "status": "open",
+   "checked": "2026-12-26"
+  },
+  {
+   "title": "Sr/Staff Project Engineer",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798280561185",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-26",
+   "status": "open",
+   "checked": "2026-12-26"
+  },
+  {
+   "title": "Sr./Staff Compliance Engineer",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798280560681",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-26",
+   "status": "open",
+   "checked": "2026-12-26"
+  },
+  {
+   "title": "Project Manager, Interconnection Projects & Grid Infrastructure Delivery (Sr. or Staff)",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798280556053",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-26",
+   "status": "open",
+   "checked": "2026-12-26"
+  },
+  {
    "title": "Rehabilitation Specialist - Afghanistan",
    "info": "via ReliefWeb · housing",
    "link": "https://reliefweb.int/job/4244188/rehabilitation-specialist-afghanistan",
@@ -3521,6 +3565,50 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
+  },
+  {
+   "title": "Senior Programme Manager – National Housing Support Programme",
+   "info": "UNOPS for UN-Habitat · Damascus · IICA-3",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692",
+   "deadline": "2026-10-30",
+   "fit": "High",
+   "note": "Arabic desirable. Hardship E, non-family",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Contract Management Specialist",
+   "info": "UNOPS · Home-based",
+   "link": "https://careers.unops.org/",
+   "deadline": "2026-10-14",
+   "fit": "Medium",
+   "note": "Check it isn't local-hire only",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "ETC Construction Coordinator (5 positions)",
+   "info": "CTG · DR Congo",
+   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
+   "deadline": "2026-10-10",
+   "fit": "High",
+   "note": "Check French + nationality rules",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
+  },
+  {
+   "title": "Senior Programme Officer, Human Settlements (P-5)",
+   "info": "UN-Habitat · Nairobi",
+   "link": "https://careers.un.org/jobSearchDescription/284607",
+   "deadline": "2026-11-07",
+   "fit": "Medium",
+   "note": "Urban planning/finance focus",
+   "found": "2026-10-05",
+   "status": "open",
+   "checked": ""
   }
  ]
 }
