@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-25",
+    "last_ok": "2026-12-27",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -22,7 +22,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-25",
+    "last_ok": "2026-12-27",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-25",
+    "last_ok": "2026-12-27",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -54,7 +54,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-25",
+    "last_ok": "2026-12-27",
     "muted": ""
    },
    "UNICEF · construction": {
@@ -63,7 +63,7 @@
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-12-26",
+  "maint": "2026-12-27",
   "vcheck": "2026-12-22",
   "outdated": []
  },
@@ -539,7 +539,7 @@
    "note": "",
    "found": "2026-12-18",
    "status": "open",
-   "checked": "2026-12-18"
+   "checked": "2026-12-27"
   },
   {
    "title": "Microsoft 365 Information Architect – SharePoint & Content Governance",
@@ -550,7 +550,7 @@
    "note": "",
    "found": "2026-12-18",
    "status": "open",
-   "checked": "2026-12-18"
+   "checked": "2026-12-27"
   },
   {
    "title": "Conservation Law Enforcement Advisor",
@@ -1086,10 +1086,10 @@
    "link": "https://reliefweb.int/job/4241955/project-manager-aiced",
    "deadline": "2026-12-23",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-27)",
    "found": "2026-12-10",
-   "status": "open",
-   "checked": "2026-12-18"
+   "status": "removed",
+   "checked": "2026-12-27"
   },
   {
    "title": "Project Manager, UZHF (Re-advertisement)",
@@ -2142,10 +2142,10 @@
    "link": "https://unjobs.org/vacancies/1795150888034",
    "deadline": "",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-27)",
    "found": "2026-11-21",
-   "status": "open",
-   "checked": "2026-12-17"
+   "status": "removed",
+   "checked": "2026-12-27"
   },
   {
    "title": "Regional Housing Ecosystem & Partnership Associate Director",
@@ -2695,7 +2695,7 @@
    "note": "",
    "found": "2026-11-10",
    "status": "open",
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   {
    "title": "Design Engineer, Yangon",
@@ -2827,7 +2827,7 @@
    "note": "",
    "found": "2026-11-09",
    "status": "open",
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   {
    "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg",
@@ -3193,37 +3193,15 @@
    "checked": "2026-11-17"
   },
   {
-   "title": "Civil Engineer (Project Management and Construction Supervision)",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/civil-engineer-project-management-and-construction-supervision-21273568",
-   "deadline": "2026-11-11",
-   "fit": "High",
-   "note": "",
-   "found": "2026-10-29",
-   "status": "open",
-   "checked": "2026-12-21"
-  },
-  {
-   "title": "Civil Engineer (Project Management and Construction Supervision), Kabul",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1793181721552",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-11)",
-   "found": "2026-10-29",
-   "status": "removed",
-   "checked": "2026-11-11"
-  },
-  {
    "title": "Linear Infrastructure Ecologist, United States",
    "info": "via UNjobs · infrastructure projects",
    "link": "https://unjobs.org/vacancies/1793163658534",
    "deadline": "",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-27)",
    "found": "2026-10-28",
-   "status": "open",
-   "checked": "2026-12-17"
+   "status": "removed",
+   "checked": "2026-12-27"
   },
   {
    "title": "Housing Economist",
@@ -3289,7 +3267,7 @@
    "note": "",
    "found": "2026-10-27",
    "status": "open",
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   {
    "title": "Engineering and Shelter Team Leader, Bidibidi, Uganda",
@@ -3311,7 +3289,7 @@
    "note": "",
    "found": "2026-10-27",
    "status": "open",
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   {
    "title": "Construction and Engineer, Program Design Specialist, United States, United States",
@@ -3347,17 +3325,6 @@
    "checked": "2026-11-14"
   },
   {
-   "title": "Assistant Architect Design (Architectural Modeling & 3D Visualization), E",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792771308767",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-11)",
-   "found": "2026-10-25",
-   "status": "removed",
-   "checked": "2026-11-11"
-  },
-  {
    "title": "Technical Program Manager, Facilities, South San Francisco, United States",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1792808720722",
@@ -3367,17 +3334,6 @@
    "found": "2026-10-24",
    "status": "removed",
    "checked": "2026-11-18"
-  },
-  {
-   "title": "Associate Sector Specialist - Environment and Infrastructure - based in Luxembourg",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792808743799",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-11)",
-   "found": "2026-10-24",
-   "status": "removed",
-   "checked": "2026-11-11"
   },
   {
    "title": "Director, Housing and Resilience Programs, Washington, United States",
@@ -3391,17 +3347,6 @@
    "checked": "2026-11-18"
   },
   {
-   "title": "Shelter & Wash Project Manager Chad Iriba (national only)",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792774853017",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-11)",
-   "found": "2026-10-24",
-   "status": "removed",
-   "checked": "2026-11-11"
-  },
-  {
    "title": "WASH & Rehabilitation Officer (Roster), Aleppo, Syria",
    "info": "via UNjobs · infrastructure projects",
    "link": "https://unjobs.org/vacancies/1789738262027",
@@ -3410,7 +3355,7 @@
    "note": "",
    "found": "2026-10-21",
    "status": "open",
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   {
    "title": "Technical Advisor I-Shelter & Settlements RAPID, United States",
@@ -3433,17 +3378,6 @@
    "found": "2026-10-19",
    "status": "open",
    "checked": "2026-12-22"
-  },
-  {
-   "title": "Consultant: Field Engineer (READY), Pohnpei",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1792368028760",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-11)",
-   "found": "2026-10-19",
-   "status": "removed",
-   "checked": "2026-11-11"
   },
   {
    "title": "Mobile Test Site Project Manager, Esparto, United States",
@@ -3520,7 +3454,7 @@
    "note": "Check deadline + work permit",
    "found": "2026-10-05",
    "status": "open",
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   {
    "title": "Head of Building & IT Infrastructure Department",
@@ -3531,7 +3465,7 @@
    "note": "French is an asset",
    "found": "2026-10-05",
    "status": "open",
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   {
    "title": "Program Director for Europe",
@@ -3565,50 +3499,6 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
-  },
-  {
-   "title": "Senior Programme Manager – National Housing Support Programme",
-   "info": "UNOPS for UN-Habitat · Damascus · IICA-3",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692",
-   "deadline": "2026-10-30",
-   "fit": "High",
-   "note": "Arabic desirable. Hardship E, non-family",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Contract Management Specialist",
-   "info": "UNOPS · Home-based",
-   "link": "https://careers.unops.org/",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Check it isn't local-hire only",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "ETC Construction Coordinator (5 positions)",
-   "info": "CTG · DR Congo",
-   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
-   "deadline": "2026-10-10",
-   "fit": "High",
-   "note": "Check French + nationality rules",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Senior Programme Officer, Human Settlements (P-5)",
-   "info": "UN-Habitat · Nairobi",
-   "link": "https://careers.un.org/jobSearchDescription/284607",
-   "deadline": "2026-11-07",
-   "fit": "Medium",
-   "note": "Urban planning/finance focus",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
   }
  ]
 }
