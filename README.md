@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**102 open jobs** (🟢 45 · 🟡 53 · ⚪ 4) · updated 2026-12-27 · checks every 5 minutes · sources working today: 4 of 15 · AI today: 0 of 130 requests
+**102 open jobs** (🟢 45 · 🟡 53 · ⚪ 4) · updated 2026-12-27 · checks every 5 minutes · sources working today: 7 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -113,7 +113,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Civil Engineer QA / QC / OSH Compliance Officer, Port au Prince, Haiti](https://unjobs.org/vacancies/1798002114441) | via UNjobs · construction | – | check | ⚪ Low |  |
 | [Manager Infrastructure Procurement and Logistics Delivery, Port Moresby](https://unjobs.org/vacancies/1797483680447) | via UNjobs · construction | – | check | ⚪ Low |  |
 
-<details><summary>Closed or removed (210)</summary>
+<details><summary>Closed or removed (214)</summary>
 
 | Job | Employer · place | Deadline | Left | Fit | Note |
 |---|---|---|---|---|---|
@@ -327,6 +327,10 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Civil Engineer (Water Resources Infrastructure Development and Management), Khartoum](https://unjobs.org/vacancies/1791262902457) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-12-08) |
 | [Infrastructure Construction & Design Manager](https://www.drjobpro.com/bosnia-and-herzegovina/jobs/infrastructure-construction-design-manager-sarajevo-huawei-serbiahungary-rep-office-MU4J2B2F82PHSNG) | Huawei · Sarajevo | 2026-12-14 | -13 days | 🟢 High | Requires state professional exam + civil engineering degree |
 | [Construction Project Manager – 12-month fixed term](https://jobs.lidl.ie/jobs/construction-project-manager-12-month-fixed-term-dublin-24-755402) | Lidl Ireland · Dublin | – | removed | 🟡 Medium | Posting removed (checked 2026-12-02) |
+| [Senior Programme Manager – National Housing Support Programme](https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692) | UNOPS for UN-Habitat · Damascus · IICA-3 | 2026-10-30 | -58 days | 🟢 High | Arabic desirable. Hardship E, non-family |
+| [Contract Management Specialist](https://careers.unops.org/) | UNOPS · Home-based | 2026-10-14 | -74 days | 🟡 Medium | Check it isn't local-hire only |
+| [ETC Construction Coordinator (5 positions)](https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167) | CTG · DR Congo | 2026-10-10 | -78 days | 🟢 High | Check French + nationality rules |
+| [Senior Programme Officer, Human Settlements (P-5)](https://careers.un.org/jobSearchDescription/284607) | UN-Habitat · Nairobi | 2026-11-07 | -50 days | 🟡 Medium | Urban planning/finance focus |
 
 </details>
 
@@ -337,15 +341,15 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | ReliefWeb · construction | 2026-12-25 |
 | ReliefWeb · infrastructure | 2026-12-27 |
 | ReliefWeb · shelter | 2026-12-26 |
-| ReliefWeb · architect | 2026-12-26 |
+| ReliefWeb · architect | 2026-12-27 |
 | ReliefWeb · housing | 2026-12-25 |
 | ReliefWeb · engineer | 2026-12-27 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-26 |
-| unvacancies · engineering | 2026-12-26 |
+| unvacancies · engineering | 2026-12-27 |
 | unvacancies · UNOPS | 2026-12-25 |
 | unvacancies · UN-Habitat | 2026-12-27 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-26 |
-| UNjobs · construction | 2026-12-26 |
+| UNjobs · construction | 2026-12-27 |
 | UNjobs · infrastructure projects | 2026-12-25 |
 | UNOPS careers | 2026-12-27 |
 | UNICEF · construction | 2026-11-17 |
