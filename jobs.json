@@ -6,8 +6,8 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-27",
-    "muted": "2026-12-27T3"
+    "last_ok": "2026-12-28",
+    "muted": ""
    },
    "ReliefWeb · shelter": {
     "last_ok": "2026-12-26",
@@ -22,8 +22,8 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-27",
-    "muted": "2026-12-27T3"
+    "last_ok": "2026-12-28",
+    "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
     "last_ok": "2026-12-26",
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-27",
+    "last_ok": "2026-12-28",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -54,7 +54,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-27",
+    "last_ok": "2026-12-28",
     "muted": ""
    },
    "UNICEF · construction": {
@@ -63,7 +63,7 @@
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-12-27",
+  "maint": "2026-12-28",
   "vcheck": "2026-12-22",
   "outdated": []
  },
@@ -528,7 +528,7 @@
    "note": "",
    "found": "2026-12-19",
    "status": "open",
-   "checked": "2026-12-19"
+   "checked": "2026-12-28"
   },
   {
    "title": "Shelter & Settlements and Infrastructure Advisor",
@@ -924,7 +924,7 @@
    "note": "",
    "found": "2026-12-12",
    "status": "open",
-   "checked": "2026-12-19"
+   "checked": "2026-12-28"
   },
   {
    "title": "Lead Architect, Home Based",
@@ -946,7 +946,7 @@
    "note": "",
    "found": "2026-12-12",
    "status": "open",
-   "checked": "2026-12-19"
+   "checked": "2026-12-28"
   },
   {
    "title": "Facilities Management Assistant",
@@ -1031,10 +1031,10 @@
    "link": "https://reliefweb.int/job/4242207/oficial-wash-shelter-infrastructure-maracaibo",
    "deadline": "2026-12-20",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-28)",
    "found": "2026-12-11",
-   "status": "open",
-   "checked": "2026-12-19"
+   "status": "removed",
+   "checked": "2026-12-28"
   },
   {
    "title": "Field Engineer - SNFI",
@@ -1097,10 +1097,10 @@
    "link": "https://reliefweb.int/job/4241950/project-manager-uzhf-re-advertisement",
    "deadline": "2026-12-21",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-28)",
    "found": "2026-12-10",
-   "status": "open",
-   "checked": "2026-12-18"
+   "status": "removed",
+   "checked": "2026-12-28"
   },
   {
    "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies, Luxembourg",
@@ -1452,7 +1452,7 @@
    "note": "",
    "found": "2026-12-02",
    "status": "open",
-   "checked": "2026-12-18"
+   "checked": "2026-12-28"
   },
   {
    "title": "Mechanical Site Engineer (Rehabilitation of Wastewater Pump Stations, Networks and Stormwater Basins)",
@@ -1969,7 +1969,7 @@
    "note": "",
    "found": "2026-11-23",
    "status": "open",
-   "checked": "2026-12-18"
+   "checked": "2026-12-28"
   },
   {
    "title": "Program Manager CRCSU",
@@ -2563,7 +2563,7 @@
    "note": "",
    "found": "2026-11-17",
    "status": "open",
-   "checked": "2026-12-18"
+   "checked": "2026-12-28"
   },
   {
    "title": "Call for Construction of Two Solar Safe Drinking Water Stations in Oddar Meanchey Province, Phnom Penh, Cambodia",
@@ -2802,10 +2802,10 @@
    "link": "https://unjobs.org/vacancies/1794027671576",
    "deadline": "",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-28)",
    "found": "2026-11-10",
-   "status": "open",
-   "checked": "2026-12-18"
+   "status": "removed",
+   "checked": "2026-12-28"
   },
   {
    "title": "National Individual Consultancy- to support IPA 2020 project rehabilitation activities, Sarajevo, Bosnia and Herzegovina, 8 months, Remote and Office based with local travels",
@@ -2951,17 +2951,6 @@
    "checked": "2026-11-18"
   },
   {
-   "title": "Salesforce Marketing Cloud Architect",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/salesforce-marketing-cloud-architect-OPS-5107",
-   "deadline": "2026-11-12",
-   "fit": "Low",
-   "note": "",
-   "found": "2026-11-06",
-   "status": "open",
-   "checked": "2026-12-25"
-  },
-  {
    "title": "Communication Associate – EU-funded Social Protection (EU4PEOPLE) and Roma Inclusion Programmes, Communication Section, Sarajevo",
    "info": "via UNjobs · Bosnia and Herzegovina",
    "link": "https://unjobs.org/vacancies/1793854878525",
@@ -2981,7 +2970,7 @@
    "note": "",
    "found": "2026-11-04",
    "status": "open",
-   "checked": "2026-12-18"
+   "checked": "2026-12-28"
   },
   {
    "title": "INTERNATIONAL only – Construction Engineer Consultant- Teraina and Tabuaeran, UNICEF Pacific Multi-Country Office – WASH, 7 months, Office based with trip",
@@ -3094,17 +3083,6 @@
    "checked": "2026-11-19"
   },
   {
-   "title": "Civil Engineer",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1793419279266",
-   "deadline": "2026-11-12",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-19)",
-   "found": "2026-10-31",
-   "status": "removed",
-   "checked": "2026-11-19"
-  },
-  {
    "title": "140 Assistant(e) Wash, Goma, Democratic Republic of Congo",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1793422887968",
@@ -3158,28 +3136,6 @@
    "found": "2026-10-31",
    "status": "removed",
    "checked": "2026-11-28"
-  },
-  {
-   "title": "WASH & Solar Construction Consultant, Majuro, Marshall Islands, 12 Months, OfficeBased with travel (Open for International Candidates Only) Req#596705",
-   "info": "via UNICEF · construction",
-   "link": "https://jobs.unicef.org/en-us/job/596705/wash-solar-construction-consultant-majuro-marshall-islands-12-months-officebased-with-travel-open-for-international-candidates-only-req596705",
-   "deadline": "2026-11-12",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-18)",
-   "found": "2026-10-30",
-   "status": "removed",
-   "checked": "2026-11-18"
-  },
-  {
-   "title": "Infrastructure Field Engineer (Consultant)",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/infrastructure-field-engineer-consultant-OM-23797",
-   "deadline": "2026-11-12",
-   "fit": "Medium",
-   "note": "",
-   "found": "2026-10-29",
-   "status": "open",
-   "checked": "2026-12-19"
   },
   {
    "title": "Infrastructure Field Engineer (Consultant), Mykolaiv",
@@ -3300,7 +3256,7 @@
    "note": "",
    "found": "2026-10-27",
    "status": "open",
-   "checked": "2026-12-18"
+   "checked": "2026-12-28"
   },
   {
    "title": "CfA 23-10/26 Field Engineer, Solidarity Fund, Sarajevo",
@@ -3476,7 +3432,7 @@
    "note": "Senior role",
    "found": "2026-10-05",
    "status": "open",
-   "checked": "2026-12-18"
+   "checked": "2026-12-28"
   },
   {
    "title": "Infrastructure Construction & Design Manager",
@@ -3499,50 +3455,6 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
-  },
-  {
-   "title": "Senior Programme Manager – National Housing Support Programme",
-   "info": "UNOPS for UN-Habitat · Damascus · IICA-3",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692",
-   "deadline": "2026-10-30",
-   "fit": "High",
-   "note": "Arabic desirable. Hardship E, non-family",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Contract Management Specialist",
-   "info": "UNOPS · Home-based",
-   "link": "https://careers.unops.org/",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Check it isn't local-hire only",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "ETC Construction Coordinator (5 positions)",
-   "info": "CTG · DR Congo",
-   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
-   "deadline": "2026-10-10",
-   "fit": "High",
-   "note": "Check French + nationality rules",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Senior Programme Officer, Human Settlements (P-5)",
-   "info": "UN-Habitat · Nairobi",
-   "link": "https://careers.un.org/jobSearchDescription/284607",
-   "deadline": "2026-11-07",
-   "fit": "Medium",
-   "note": "Urban planning/finance focus",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
   }
  ]
 }
