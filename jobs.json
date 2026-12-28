@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-27",
+    "last_ok": "2026-12-28",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · housing": {
-    "last_ok": "2026-12-27",
+    "last_ok": "2026-12-28",
     "muted": ""
    },
    "ReliefWeb · engineer": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-27",
+    "last_ok": "2026-12-28",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,7 +50,7 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-27",
+    "last_ok": "2026-12-28",
     "muted": ""
    },
    "UNOPS careers": {
@@ -68,6 +68,39 @@
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "Project Manager (Infrastructure), Kyiv",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1798473666288",
+   "deadline": "2027-01-02",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-28",
+   "status": "open",
+   "checked": "2026-12-28"
+  },
+  {
+   "title": "Infrastructure Project Manager, Australia",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1798434190589",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-28",
+   "status": "open",
+   "checked": "2026-12-28"
+  },
+  {
+   "title": "WASH Officer, Hamah, Syria",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1798434057051",
+   "deadline": "",
+   "fit": "Low",
+   "note": "",
+   "found": "2026-12-28",
+   "status": "open",
+   "checked": "2026-12-28"
+  },
   {
    "title": "Sr/Staff Project Manager",
    "info": "via UNjobs · construction",

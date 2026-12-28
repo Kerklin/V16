@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**99 open jobs** (🟢 43 · 🟡 52 · ⚪ 4) · updated 2026-12-28 · checks every 5 minutes · sources working today: 4 of 15 · AI today: 0 of 130 requests
+**102 open jobs** (🟢 43 · 🟡 54 · ⚪ 5) · updated 2026-12-28 · checks every 5 minutes · sources working today: 8 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -54,6 +54,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Construction and Engineer, Program Design Specialist, United States, United States](https://unjobs.org/vacancies/1793049615470) | via UNjobs · construction | – | check | 🟢 High |  |
 | [Architect / Civil Engineer – Building in Existing Buildings (Req 3412)](https://jobboerse.strabag.at/job-detail.php?ReqId=3412&language=AT_EN) | STRABAG · Austria | – | check | 🟢 High | Check deadline + work permit |
 | [Programme Manager - MEAL - Readvertisement](https://reliefweb.int/job/4243610/programme-manager-meal-readvertisement) | via ReliefWeb · housing | 2026-12-31 | 🔴 3 days | 🟡 Medium |  |
+| [Project Manager (Infrastructure), Kyiv](https://unjobs.org/vacancies/1798473666288) 🆕 | via UNjobs · infrastructure projects | 2027-01-02 | 🔴 5 days | 🟡 Medium |  |
 | [Project Manager, UNHCR - Livelihood (Alexandria)](https://reliefweb.int/job/4243741/project-manager-unhcr-livelihood-alexandria) | via ReliefWeb · shelter | 2027-01-04 | 🔴 7 days | 🟡 Medium |  |
 | [Senior Programme Assistant Engineer (Shelter and Infrastructure)](https://unvacancies.org/jobs/senior-programme-assistant-engineer-shelter-and-infrastructure-OM-24647) | via unvacancies · engineering | 2027-01-04 | 🔴 7 days | 🟡 Medium |  |
 | [Conservation Law Enforcement Advisor](https://reliefweb.int/job/4243269/conservation-law-enforcement-advisor) | via ReliefWeb · infrastructure | 2027-01-05 | 8 days | 🟡 Medium |  |
@@ -65,6 +66,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Casework Program Manager](https://reliefweb.int/job/4242367/casework-program-manager) | via ReliefWeb · shelter | 2027-01-11 | 14 days | 🟡 Medium |  |
 | [Rehabilitation Specialist - Ukraine](https://reliefweb.int/job/4243473/rehabilitation-specialist-ukraine) | via ReliefWeb · housing | 2027-01-17 | 20 days | 🟡 Medium |  |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) | via ReliefWeb · architect | 2027-02-28 | 62 days | 🟡 Medium |  |
+| [Infrastructure Project Manager, Australia](https://unjobs.org/vacancies/1798434190589) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium |  |
 | [Sr/Staff Project Manager](https://unjobs.org/vacancies/1798280561429) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Sr/Staff Project Engineer](https://unjobs.org/vacancies/1798280561185) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Sr./Staff Compliance Engineer](https://unjobs.org/vacancies/1798280560681) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
@@ -107,6 +109,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Program Director for Europe](https://habitat.wd12.myworkdayjobs.com/External/job/Bratislava-Slovakia/Program-Director-for-Europe_JR103615-1) | Habitat for Humanity · Bratislava | – | check | 🟡 Medium | Senior role |
 | [ICT Specialist – Systems Architect](https://unvacancies.org/jobs/ict-specialist-systems-architect-OPS-5316) | via unvacancies · UNOPS | 2027-01-07 | 10 days | ⚪ Low |  |
 | [Water Engineering Design and Contract Management Specialist](https://unvacancies.org/jobs/water-engineering-design-and-contract-management-specialist-t-291031) | via unvacancies · engineering | 2027-01-09 | 12 days | ⚪ Low |  |
+| [WASH Officer, Hamah, Syria](https://unjobs.org/vacancies/1798434057051) 🆕 | via UNjobs · infrastructure projects | – | check | ⚪ Low |  |
 | [Civil Engineer QA / QC / OSH Compliance Officer, Port au Prince, Haiti](https://unjobs.org/vacancies/1798002114441) | via UNjobs · construction | – | check | ⚪ Low |  |
 | [Manager Infrastructure Procurement and Logistics Delivery, Port Moresby](https://unjobs.org/vacancies/1797483680447) | via UNjobs · construction | – | check | ⚪ Low |  |
 
@@ -334,19 +337,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 
 | Source | Last worked |
 |---|---|
-| ReliefWeb · construction | 2026-12-27 |
+| ReliefWeb · construction | 2026-12-28 |
 | ReliefWeb · infrastructure | 2026-12-28 |
 | ReliefWeb · shelter | 2026-12-26 |
 | ReliefWeb · architect | 2026-12-27 |
-| ReliefWeb · housing | 2026-12-27 |
+| ReliefWeb · housing | 2026-12-28 |
 | ReliefWeb · engineer | 2026-12-28 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-26 |
 | unvacancies · engineering | 2026-12-27 |
-| unvacancies · UNOPS | 2026-12-27 |
+| unvacancies · UNOPS | 2026-12-28 |
 | unvacancies · UN-Habitat | 2026-12-28 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-26 |
 | UNjobs · construction | 2026-12-27 |
-| UNjobs · infrastructure projects | 2026-12-27 |
+| UNjobs · infrastructure projects | 2026-12-28 |
 | UNOPS careers | 2026-12-28 |
 | UNICEF · construction | 2026-11-17 |
 
