@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**102 open jobs** (🟢 43 · 🟡 53 · ⚪ 6) · updated 2026-12-29 · checks every 5 minutes · sources working today: 11 of 15 · AI today: 0 of 130 requests
+**105 open jobs** (🟢 44 · 🟡 55 · ⚪ 6) · updated 2026-12-29 · checks every 5 minutes · sources working today: 11 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -23,6 +23,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Manager, Health Infrastructure (Surkhet, Nepal)](https://reliefweb.int/job/4237408/project-manager-health-infrastructure-surkhet-nepal) | via ReliefWeb · construction | 2026-12-31 | 🔴 2 days | 🟢 High |  |
 | [Field Monitoring Engineer](https://reliefweb.int/job/4219684/field-monitoring-engineer) | via ReliefWeb · engineer | 2026-12-31 | 🔴 2 days | 🟢 High |  |
 | [Shelter & Settlements and Infrastructure Advisor](https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor) | via ReliefWeb · infrastructure | 2027-01-01 | 🔴 3 days | 🟢 High |  |
+| [Civil Engineer, Jacmel](https://unjobs.org/vacancies/1798581670253) 🆕 | via UNjobs · construction | 2027-01-03 | 🔴 5 days | 🟢 High |  |
 | [UNHCR Child Protection Project Manager (Cairo)](https://reliefweb.int/job/4243740/unhcr-child-protection-project-manager-cairo) | via ReliefWeb · housing | 2027-01-04 | 🔴 6 days | 🟢 High |  |
 | [Housing, Land and Property Technical Working Group Coordinator Syria Damascus](https://reliefweb.int/job/4242763/housing-land-and-property-technical-working-group-coordinator-syria-damascus) | via ReliefWeb · shelter | 2027-01-05 | 🔴 7 days | 🟢 High |  |
 | [ICLA Project Manager North West Syria](https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria) | via ReliefWeb · shelter | 2027-01-06 | 8 days | 🟢 High |  |
@@ -64,8 +65,10 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Project Manager (Infrastructure), Mogadishu](https://unjobs.org/vacancies/1797948071880) | via UNjobs · construction | 2027-01-10 | 12 days | 🟡 Medium |  |
 | [Demand planning and Stock Management Program Manager](https://reliefweb.int/job/4243184/demand-planning-and-stock-management-program-manager) | via ReliefWeb · shelter | 2027-01-10 | 12 days | 🟡 Medium |  |
 | [Casework Program Manager](https://reliefweb.int/job/4242367/casework-program-manager) | via ReliefWeb · shelter | 2027-01-11 | 13 days | 🟡 Medium |  |
+| [Social Infrastructure Engineer](https://unvacancies.org/jobs/social-infrastructure-engineer-IC-52824) 🆕 | via unvacancies · engineering | 2027-01-12 | 14 days | 🟡 Medium |  |
 | [Rehabilitation Specialist - Ukraine](https://reliefweb.int/job/4243473/rehabilitation-specialist-ukraine) | via ReliefWeb · housing | 2027-01-17 | 19 days | 🟡 Medium |  |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) | via ReliefWeb · architect | 2027-02-28 | 61 days | 🟡 Medium |  |
+| [Individual Consultant: Water Supply Engineering Consultant (Climate & Disaster Resilient Recovery), 3 months, Kathmandu, Nepal (Only for Nepalese Nationals)](https://unjobs.org/vacancies/1798563682209) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Consultant national WASH chargé de la coordination technique et du suivi de la mise en œuvre du projet "Water for Guinea, Phase 3" a Boffa, CSD, Conakry](https://unjobs.org/vacancies/1798477245376) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Infrastructure Project Manager, Australia](https://unjobs.org/vacancies/1798434190589) 🆕 | via UNjobs · infrastructure projects | – | check | 🟡 Medium |  |
 | [Sr/Staff Project Manager](https://unjobs.org/vacancies/1798280561429) | via UNjobs · construction | – | check | 🟡 Medium |  |
