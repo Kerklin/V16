@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-28",
+    "last_ok": "2026-12-29",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · housing": {
-    "last_ok": "2026-12-28",
+    "last_ok": "2026-12-29",
     "muted": ""
    },
    "ReliefWeb · engineer": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-28",
+    "last_ok": "2026-12-29",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,7 +50,7 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-28",
+    "last_ok": "2026-12-29",
     "muted": ""
    },
    "UNOPS careers": {
@@ -68,6 +68,28 @@
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "Rehabilitation Senior Technical Officer - Venezuela",
+   "info": "via ReliefWeb · housing",
+   "link": "https://reliefweb.int/job/4244641/rehabilitation-senior-technical-officer-venezuela",
+   "deadline": "2027-01-09",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-29",
+   "status": "open",
+   "checked": "2026-12-29"
+  },
+  {
+   "title": "Emergency Program Manager II -JWBG, Gaza",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1798520491505",
+   "deadline": "",
+   "fit": "High",
+   "note": "",
+   "found": "2026-12-29",
+   "status": "open",
+   "checked": "2026-12-29"
+  },
   {
    "title": "Local Schools Renovation Consultant (for Kashkadarya region)",
    "info": "via unvacancies · engineering",
