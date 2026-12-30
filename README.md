@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**103 open jobs** (🟢 44 · 🟡 53 · ⚪ 6) · updated 2026-12-30 · checks every 5 minutes · sources working today: 3 of 15 · AI today: 0 of 130 requests
+**104 open jobs** (🟢 45 · 🟡 53 · ⚪ 6) · updated 2026-12-30 · checks every 5 minutes · sources working today: 7 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -24,6 +24,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Field Monitoring Engineer](https://reliefweb.int/job/4219684/field-monitoring-engineer) | via ReliefWeb · engineer | 2026-12-31 | 🔴 1 days | 🟢 High |  |
 | [Shelter & Settlements and Infrastructure Advisor](https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor) | via ReliefWeb · infrastructure | 2027-01-01 | 🔴 2 days | 🟢 High |  |
 | [Civil Engineer, Jacmel](https://unjobs.org/vacancies/1798581670253) 🆕 | via UNjobs · construction | 2027-01-03 | 🔴 4 days | 🟢 High |  |
+| [Civil Site Engineer (Solid Waste Management Works and Facilities)](https://reliefweb.int/job/4244742/civil-site-engineer-solid-waste-management-works-and-facilities) 🆕 | via ReliefWeb · construction | 2027-01-04 | 🔴 5 days | 🟢 High |  |
 | [UNHCR Child Protection Project Manager (Cairo)](https://reliefweb.int/job/4243740/unhcr-child-protection-project-manager-cairo) | via ReliefWeb · housing | 2027-01-04 | 🔴 5 days | 🟢 High |  |
 | [Housing, Land and Property Technical Working Group Coordinator Syria Damascus](https://reliefweb.int/job/4242763/housing-land-and-property-technical-working-group-coordinator-syria-damascus) | via ReliefWeb · shelter | 2027-01-05 | 🔴 6 days | 🟢 High |  |
 | [ICLA Project Manager North West Syria](https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria) | via ReliefWeb · shelter | 2027-01-06 | 🔴 7 days | 🟢 High |  |
@@ -114,7 +115,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Civil Engineer QA / QC / OSH Compliance Officer, Port au Prince, Haiti](https://unjobs.org/vacancies/1798002114441) | via UNjobs · construction | – | check | ⚪ Low |  |
 | [Manager Infrastructure Procurement and Logistics Delivery, Port Moresby](https://unjobs.org/vacancies/1797483680447) | via UNjobs · construction | – | check | ⚪ Low |  |
 
-<details><summary>Closed or removed (205)</summary>
+<details><summary>Closed or removed (209)</summary>
 
 | Job | Employer · place | Deadline | Left | Fit | Note |
 |---|---|---|---|---|---|
@@ -323,6 +324,10 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Civil Engineer (Water Resources Infrastructure Development and Management), Khartoum](https://unjobs.org/vacancies/1791262902457) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-12-08) |
 | [Infrastructure Construction & Design Manager](https://www.drjobpro.com/bosnia-and-herzegovina/jobs/infrastructure-construction-design-manager-sarajevo-huawei-serbiahungary-rep-office-MU4J2B2F82PHSNG) | Huawei · Sarajevo | 2026-12-14 | -16 days | 🟢 High | Requires state professional exam + civil engineering degree |
 | [Construction Project Manager – 12-month fixed term](https://jobs.lidl.ie/jobs/construction-project-manager-12-month-fixed-term-dublin-24-755402) | Lidl Ireland · Dublin | – | removed | 🟡 Medium | Posting removed (checked 2026-12-02) |
+| [Senior Programme Manager – National Housing Support Programme](https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692) | UNOPS for UN-Habitat · Damascus · IICA-3 | 2026-10-30 | -61 days | 🟢 High | Arabic desirable. Hardship E, non-family |
+| [Contract Management Specialist](https://careers.unops.org/) | UNOPS · Home-based | 2026-10-14 | -77 days | 🟡 Medium | Check it isn't local-hire only |
+| [ETC Construction Coordinator (5 positions)](https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167) | CTG · DR Congo | 2026-10-10 | -81 days | 🟢 High | Check French + nationality rules |
+| [Senior Programme Officer, Human Settlements (P-5)](https://careers.un.org/jobSearchDescription/284607) | UN-Habitat · Nairobi | 2026-11-07 | -53 days | 🟡 Medium | Urban planning/finance focus |
 
 </details>
 
@@ -330,19 +335,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 
 | Source | Last worked |
 |---|---|
-| ReliefWeb · construction | 2026-12-29 |
+| ReliefWeb · construction | 2026-12-30 |
 | ReliefWeb · infrastructure | 2026-12-29 |
 | ReliefWeb · shelter | 2026-12-26 |
 | ReliefWeb · architect | 2026-12-30 |
-| ReliefWeb · housing | 2026-12-29 |
+| ReliefWeb · housing | 2026-12-30 |
 | ReliefWeb · engineer | 2026-12-29 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-26 |
 | unvacancies · engineering | 2026-12-30 |
-| unvacancies · UNOPS | 2026-12-29 |
+| unvacancies · UNOPS | 2026-12-30 |
 | unvacancies · UN-Habitat | 2026-12-29 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-26 |
 | UNjobs · construction | 2026-12-30 |
-| UNjobs · infrastructure projects | 2026-12-29 |
+| UNjobs · infrastructure projects | 2026-12-30 |
 | UNOPS careers | 2026-12-29 |
 | UNICEF · construction | 2026-11-17 |
 
