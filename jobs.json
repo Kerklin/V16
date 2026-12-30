@@ -14,7 +14,7 @@
     "muted": ""
    },
    "ReliefWeb · architect": {
-    "last_ok": "2026-12-29",
+    "last_ok": "2026-12-30",
     "muted": ""
    },
    "ReliefWeb · housing": {
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-29",
+    "last_ok": "2026-12-30",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-29",
+    "last_ok": "2026-12-30",
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
@@ -63,7 +63,7 @@
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-12-29",
+  "maint": "2026-12-30",
   "vcheck": "2026-12-29",
   "outdated": []
  },
@@ -1067,7 +1067,7 @@
    "note": "",
    "found": "2026-12-12",
    "status": "open",
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   {
    "title": "Civil / Construction Management Engineer",
@@ -1078,7 +1078,7 @@
    "note": "",
    "found": "2026-12-12",
    "status": "open",
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   {
    "title": "Consultancy services for Assessment of Psychosocial Support Pathways during and after Rehabilitation for Survivors of EO and EWIPA and Their Families",
@@ -1086,10 +1086,10 @@
    "link": "https://reliefweb.int/job/4242381/consultancy-services-assessment-psychosocial-support-pathways-during-and-after-rehabilitation-survivors-eo-and-ewipa-and-their-families",
    "deadline": "2026-12-28",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-30)",
    "found": "2026-12-12",
-   "status": "open",
-   "checked": "2026-12-20"
+   "status": "removed",
+   "checked": "2026-12-30"
   },
   {
    "title": "Casework Program Manager",
@@ -1100,7 +1100,7 @@
    "note": "",
    "found": "2026-12-12",
    "status": "open",
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   {
    "title": "Call for proposal, Enterprise Innovation Challenge for Conservation, Livelihood Improvement and Governance in Northern Kenya.",
@@ -1111,7 +1111,7 @@
    "note": "",
    "found": "2026-12-12",
    "status": "open",
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   {
    "title": "Field Project Manager - SNFI",
@@ -1130,10 +1130,10 @@
    "link": "https://unjobs.org/vacancies/1796904050498",
    "deadline": "",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-30)",
    "found": "2026-12-12",
-   "status": "open",
-   "checked": "2026-12-20"
+   "status": "removed",
+   "checked": "2026-12-30"
   },
   {
    "title": "Oficial WASH Shelter & Infrastructure - Maracaibo",
@@ -1474,7 +1474,7 @@
    "note": "",
    "found": "2026-12-04",
    "status": "open",
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   {
    "title": "COORDINATOR, PROGRAMME MANAGEMENT, P3",
@@ -1504,10 +1504,10 @@
    "link": "https://unjobs.org/vacancies/1796317236701",
    "deadline": "",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2026-12-30)",
    "found": "2026-12-04",
-   "status": "open",
-   "checked": "2026-12-20"
+   "status": "removed",
+   "checked": "2026-12-30"
   },
   {
    "title": "Project Manager (Infrastructure), Luanda",
@@ -1892,7 +1892,7 @@
    "note": "",
    "found": "2026-11-25",
    "status": "open",
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   {
    "title": "Project Manager",
@@ -2343,7 +2343,7 @@
    "note": "",
    "found": "2026-11-19",
    "status": "open",
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   {
    "title": "WASH Specialist",
@@ -3014,7 +3014,7 @@
    "note": "",
    "found": "2026-11-06",
    "status": "open",
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   {
    "title": "CRFM-Hydro-Engineering Expert for Climate-Resilient Flood Management",
@@ -3025,7 +3025,7 @@
    "note": "",
    "found": "2026-11-06",
    "status": "open",
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   {
    "title": "Civil Engineer (Project Management and Construction Supervision), Kabul",
@@ -3125,28 +3125,6 @@
    "found": "2026-11-03",
    "status": "removed",
    "checked": "2026-11-29"
-  },
-  {
-   "title": "Senior Project Manager (Infrastructure)",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1793534475645",
-   "deadline": "2026-11-14",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-20)",
-   "found": "2026-11-02",
-   "status": "removed",
-   "checked": "2026-11-20"
-  },
-  {
-   "title": "Senior Project Manager (Infrastructure)",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/senior-project-manager-infrastructure-OPS-4924",
-   "deadline": "2026-11-14",
-   "fit": "Medium",
-   "note": "",
-   "found": "2026-11-01",
-   "status": "open",
-   "checked": "2026-12-25"
   },
   {
    "title": "WASH Assistant - Electro-Mechanical Engineer, Gaza, State of Palestine",
@@ -3270,28 +3248,6 @@
    "checked": "2026-12-25"
   },
   {
-   "title": "Wash and Shelter Project Manager Ethiopia North Amhara",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1793120569990",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-14)",
-   "found": "2026-10-27",
-   "status": "removed",
-   "checked": "2026-11-14"
-  },
-  {
-   "title": "WASH and Shelter Manager Ethiopia Dollo Ado",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1793120569462",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-14)",
-   "found": "2026-10-27",
-   "status": "removed",
-   "checked": "2026-11-14"
-  },
-  {
    "title": "PALESTINE - WASH PROGRAM MANAGER (M/F) - GAZA, Palestine",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1793048987493",
@@ -3334,28 +3290,6 @@
    "found": "2026-10-27",
    "status": "open",
    "checked": "2026-12-28"
-  },
-  {
-   "title": "CfA 23-10/26 Field Engineer, Solidarity Fund, Sarajevo",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1793030445542",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-14)",
-   "found": "2026-10-26",
-   "status": "removed",
-   "checked": "2026-11-14"
-  },
-  {
-   "title": "CfA 22-10/26 Senior Engineer, Solidarity Fund, Sarajevo",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1793030444841",
-   "deadline": "",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-14)",
-   "found": "2026-10-26",
-   "status": "removed",
-   "checked": "2026-11-14"
   },
   {
    "title": "Technical Program Manager, Facilities, South San Francisco, United States",
@@ -3422,17 +3356,6 @@
    "found": "2026-10-17",
    "status": "open",
    "checked": "2026-12-25"
-  },
-  {
-   "title": "Senior Project Manager (Infrastructure) – GEDSI, Climate & DRR",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1792126888214",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-14)",
-   "found": "2026-10-17",
-   "status": "removed",
-   "checked": "2026-11-14"
   },
   {
    "title": "Senior Project Engineer – Solar & BESS, Brisbane, CA",
@@ -3532,50 +3455,6 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
-  },
-  {
-   "title": "Senior Programme Manager – National Housing Support Programme",
-   "info": "UNOPS for UN-Habitat · Damascus · IICA-3",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692",
-   "deadline": "2026-10-30",
-   "fit": "High",
-   "note": "Arabic desirable. Hardship E, non-family",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Contract Management Specialist",
-   "info": "UNOPS · Home-based",
-   "link": "https://careers.unops.org/",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Check it isn't local-hire only",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "ETC Construction Coordinator (5 positions)",
-   "info": "CTG · DR Congo",
-   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
-   "deadline": "2026-10-10",
-   "fit": "High",
-   "note": "Check French + nationality rules",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Senior Programme Officer, Human Settlements (P-5)",
-   "info": "UN-Habitat · Nairobi",
-   "link": "https://careers.un.org/jobSearchDescription/284607",
-   "deadline": "2026-11-07",
-   "fit": "Medium",
-   "note": "Urban planning/finance focus",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
   }
  ]
 }
