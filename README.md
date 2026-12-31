@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**106 open jobs** (🟢 47 · 🟡 53 · ⚪ 6) · updated 2026-12-31 · checks every 5 minutes · sources working today: 4 of 15 · AI today: 0 of 130 requests
+**110 open jobs** (🟢 51 · 🟡 53 · ⚪ 6) · updated 2026-12-31 · checks every 5 minutes · sources working today: 7 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -24,6 +24,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Field Monitoring Engineer](https://reliefweb.int/job/4219684/field-monitoring-engineer) | via ReliefWeb · engineer | 2026-12-31 | 🔴 0 days | 🟢 High |  |
 | [Shelter & Settlements and Infrastructure Advisor](https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor) | via ReliefWeb · infrastructure | 2027-01-01 | 🔴 1 days | 🟢 High |  |
 | [Civil Engineer, Jacmel](https://unjobs.org/vacancies/1798581670253) 🆕 | via UNjobs · construction | 2027-01-03 | 🔴 3 days | 🟢 High |  |
+| [Mechanical Engineer – Solid Waste Management](https://reliefweb.int/job/4244743/mechanical-engineer-solid-waste-management) 🆕 | via ReliefWeb · shelter | 2027-01-04 | 🔴 4 days | 🟢 High |  |
 | [Civil Site Engineer (Solid Waste Management Works and Facilities)](https://reliefweb.int/job/4244742/civil-site-engineer-solid-waste-management-works-and-facilities) 🆕 | via ReliefWeb · construction | 2027-01-04 | 🔴 4 days | 🟢 High |  |
 | [UNHCR Child Protection Project Manager (Cairo)](https://reliefweb.int/job/4243740/unhcr-child-protection-project-manager-cairo) | via ReliefWeb · housing | 2027-01-04 | 🔴 4 days | 🟢 High |  |
 | [Housing, Land and Property Technical Working Group Coordinator Syria Damascus](https://reliefweb.int/job/4242763/housing-land-and-property-technical-working-group-coordinator-syria-damascus) | via ReliefWeb · shelter | 2027-01-05 | 🔴 5 days | 🟢 High |  |
@@ -37,8 +38,11 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Rehabilitation Specialist - Afghanistan](https://reliefweb.int/job/4244188/rehabilitation-specialist-afghanistan) | via ReliefWeb · housing | 2027-01-15 | 15 days | 🟢 High |  |
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) | via ReliefWeb · infrastructure | 2027-01-15 | 15 days | 🟢 High |  |
 | [WASH Coordinator (Nationals Only)](https://reliefweb.int/job/4243062/wash-coordinator-nationals-only) | via ReliefWeb · shelter | 2027-01-16 | 16 days | 🟢 High |  |
+| [Shelter Technical Advisor](https://reliefweb.int/job/4244696/shelter-technical-advisor) 🆕 | via ReliefWeb · shelter | 2027-01-31 | 31 days | 🟢 High |  |
+| [Syria - Food Security & Livelihoods Program Manager (M/F) - Raqqa](https://reliefweb.int/job/4244610/syria-food-security-livelihoods-program-manager-mf-raqqa) 🆕 | via ReliefWeb · shelter | 2027-02-25 | 56 days | 🟢 High |  |
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · infrastructure | 2027-02-28 | 59 days | 🟢 High |  |
 | [Cybersecurity and Cloud Infrastructure Specialist](https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist) | via ReliefWeb · infrastructure | 2027-03-11 | 70 days | 🟢 High |  |
+| [AFGHANISTAN - Head of WASH Department (F/M) -KABUL](https://reliefweb.int/job/4244653/afghanistan-head-wash-department-fm-kabul) 🆕 | via ReliefWeb · shelter | 2027-03-18 | 77 days | 🟢 High |  |
 | [Project Manager / Team Leader](https://reliefweb.int/job/4244833/project-manager-team-leader) 🆕 | via ReliefWeb · construction | 2027-03-31 | 90 days | 🟢 High |  |
 | [Senior Wash Infrastructure Engineer](https://reliefweb.int/job/4244831/senior-wash-infrastructure-engineer) 🆕 | via ReliefWeb · construction | 2027-03-31 | 90 days | 🟢 High |  |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 151 days | 🟢 High |  |
@@ -117,7 +121,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Civil Engineer QA / QC / OSH Compliance Officer, Port au Prince, Haiti](https://unjobs.org/vacancies/1798002114441) | via UNjobs · construction | – | check | ⚪ Low |  |
 | [Manager Infrastructure Procurement and Logistics Delivery, Port Moresby](https://unjobs.org/vacancies/1797483680447) | via UNjobs · construction | – | check | ⚪ Low |  |
 
-<details><summary>Closed or removed (203)</summary>
+<details><summary>Closed or removed (207)</summary>
 
 | Job | Employer · place | Deadline | Left | Fit | Note |
 |---|---|---|---|---|---|
@@ -324,6 +328,10 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Civil Engineer (Water Resources Infrastructure Development and Management), Khartoum](https://unjobs.org/vacancies/1791262902457) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-12-08) |
 | [Infrastructure Construction & Design Manager](https://www.drjobpro.com/bosnia-and-herzegovina/jobs/infrastructure-construction-design-manager-sarajevo-huawei-serbiahungary-rep-office-MU4J2B2F82PHSNG) | Huawei · Sarajevo | 2026-12-14 | -17 days | 🟢 High | Requires state professional exam + civil engineering degree |
 | [Construction Project Manager – 12-month fixed term](https://jobs.lidl.ie/jobs/construction-project-manager-12-month-fixed-term-dublin-24-755402) | Lidl Ireland · Dublin | – | removed | 🟡 Medium | Posting removed (checked 2026-12-02) |
+| [Senior Programme Manager – National Housing Support Programme](https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692) | UNOPS for UN-Habitat · Damascus · IICA-3 | 2026-10-30 | -62 days | 🟢 High | Arabic desirable. Hardship E, non-family |
+| [Contract Management Specialist](https://careers.unops.org/) | UNOPS · Home-based | 2026-10-14 | -78 days | 🟡 Medium | Check it isn't local-hire only |
+| [ETC Construction Coordinator (5 positions)](https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167) | CTG · DR Congo | 2026-10-10 | -82 days | 🟢 High | Check French + nationality rules |
+| [Senior Programme Officer, Human Settlements (P-5)](https://careers.un.org/jobSearchDescription/284607) | UN-Habitat · Nairobi | 2026-11-07 | -54 days | 🟡 Medium | Urban planning/finance focus |
 
 </details>
 
@@ -333,15 +341,15 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 |---|---|
 | ReliefWeb · construction | 2026-12-31 |
 | ReliefWeb · infrastructure | 2026-12-29 |
-| ReliefWeb · shelter | 2026-12-26 |
+| ReliefWeb · shelter | 2026-12-31 |
 | ReliefWeb · architect | 2026-12-30 |
 | ReliefWeb · housing | 2026-12-31 |
 | ReliefWeb · engineer | 2026-12-29 |
-| ReliefWeb · Bosnia and Herzegovina | 2026-12-26 |
+| ReliefWeb · Bosnia and Herzegovina | 2026-12-31 |
 | unvacancies · engineering | 2026-12-30 |
 | unvacancies · UNOPS | 2026-12-31 |
 | unvacancies · UN-Habitat | 2026-12-29 |
-| UNjobs · Bosnia and Herzegovina | 2026-12-26 |
+| UNjobs · Bosnia and Herzegovina | 2026-12-31 |
 | UNjobs · construction | 2026-12-30 |
 | UNjobs · infrastructure projects | 2026-12-31 |
 | UNOPS careers | 2026-12-29 |
