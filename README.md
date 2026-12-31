@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**110 open jobs** (🟢 51 · 🟡 53 · ⚪ 6) · updated 2026-12-31 · checks every 5 minutes · sources working today: 7 of 15 · AI today: 0 of 130 requests
+**111 open jobs** (🟢 51 · 🟡 54 · ⚪ 6) · updated 2026-12-31 · checks every 5 minutes · sources working today: 11 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -74,6 +74,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Casework Program Manager](https://reliefweb.int/job/4242367/casework-program-manager) | via ReliefWeb · shelter | 2027-01-11 | 11 days | 🟡 Medium |  |
 | [Social Infrastructure Engineer](https://unvacancies.org/jobs/social-infrastructure-engineer-IC-52824) 🆕 | via unvacancies · engineering | 2027-01-12 | 12 days | 🟡 Medium |  |
 | [Rehabilitation Specialist - Ukraine](https://reliefweb.int/job/4243473/rehabilitation-specialist-ukraine) | via ReliefWeb · housing | 2027-01-17 | 17 days | 🟡 Medium |  |
+| [Director, Programme Management](https://unvacancies.org/jobs/director-programme-management-t-288039) 🆕 | via unvacancies · UN-Habitat | 2027-01-31 | 31 days | 🟡 Medium |  |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) | via ReliefWeb · architect | 2027-02-28 | 59 days | 🟡 Medium |  |
 | [Individual Consultant: Water Supply Engineering Consultant (Climate & Disaster Resilient Recovery), 3 months, Kathmandu, Nepal (Only for Nepalese Nationals)](https://unjobs.org/vacancies/1798563682209) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Consultant national WASH chargé de la coordination technique et du suivi de la mise en œuvre du projet "Water for Guinea, Phase 3" a Boffa, CSD, Conakry](https://unjobs.org/vacancies/1798477245376) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
@@ -340,19 +341,19 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | Source | Last worked |
 |---|---|
 | ReliefWeb · construction | 2026-12-31 |
-| ReliefWeb · infrastructure | 2026-12-29 |
+| ReliefWeb · infrastructure | 2026-12-31 |
 | ReliefWeb · shelter | 2026-12-31 |
 | ReliefWeb · architect | 2026-12-30 |
 | ReliefWeb · housing | 2026-12-31 |
-| ReliefWeb · engineer | 2026-12-29 |
+| ReliefWeb · engineer | 2026-12-31 |
 | ReliefWeb · Bosnia and Herzegovina | 2026-12-31 |
 | unvacancies · engineering | 2026-12-30 |
 | unvacancies · UNOPS | 2026-12-31 |
-| unvacancies · UN-Habitat | 2026-12-29 |
+| unvacancies · UN-Habitat | 2026-12-31 |
 | UNjobs · Bosnia and Herzegovina | 2026-12-31 |
 | UNjobs · construction | 2026-12-30 |
 | UNjobs · infrastructure projects | 2026-12-31 |
-| UNOPS careers | 2026-12-29 |
+| UNOPS careers | 2026-12-31 |
 | UNICEF · construction | 2026-11-17 |
 
 </details>

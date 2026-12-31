@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-29",
+    "last_ok": "2026-12-31",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -22,7 +22,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-29",
+    "last_ok": "2026-12-31",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-29",
+    "last_ok": "2026-12-31",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -54,7 +54,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-29",
+    "last_ok": "2026-12-31",
     "muted": ""
    },
    "UNICEF · construction": {
@@ -68,6 +68,17 @@
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "Director, Programme Management",
+   "info": "via unvacancies · UN-Habitat",
+   "link": "https://unvacancies.org/jobs/director-programme-management-t-288039",
+   "deadline": "2027-01-31",
+   "fit": "Medium",
+   "note": "",
+   "found": "2026-12-31",
+   "status": "open",
+   "checked": "2026-12-31"
+  },
   {
    "title": "Mechanical Engineer – Solid Waste Management",
    "info": "via ReliefWeb · shelter",
