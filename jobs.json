@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-31",
+    "last_ok": "2027-01-01",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · housing": {
-    "last_ok": "2026-12-31",
+    "last_ok": "2027-01-01",
     "muted": ""
    },
    "ReliefWeb · engineer": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-31",
+    "last_ok": "2027-01-01",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -50,7 +50,7 @@
     "muted": ""
    },
    "UNjobs · infrastructure projects": {
-    "last_ok": "2026-12-31",
+    "last_ok": "2027-01-01",
     "muted": ""
    },
    "UNOPS careers": {
@@ -63,11 +63,33 @@
    }
   },
   "since": "2026-10-06",
-  "maint": "2026-12-31",
+  "maint": "2027-01-01",
   "vcheck": "2026-12-29",
   "outdated": []
  },
  "jobs": [
+  {
+   "title": "Education Construction Consultant, Port Vila, Vanuatu",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1798693430652",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2027-01-01",
+   "status": "open",
+   "checked": "2027-01-01"
+  },
+  {
+   "title": "Project Engineering Specialist, Pakistan",
+   "info": "via UNjobs · infrastructure projects",
+   "link": "https://unjobs.org/vacancies/1798646441903",
+   "deadline": "",
+   "fit": "Medium",
+   "note": "",
+   "found": "2027-01-01",
+   "status": "open",
+   "checked": "2027-01-01"
+  },
   {
    "title": "Director, Programme Management",
    "info": "via unvacancies · UN-Habitat",
@@ -514,10 +536,10 @@
    "link": "https://reliefweb.int/job/4244022/civil-engineer-qa-qc-osh-compliance-officer",
    "deadline": "2026-12-31",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2027-01-01)",
    "found": "2026-12-22",
-   "status": "open",
-   "checked": "2026-12-22"
+   "status": "removed",
+   "checked": "2027-01-01"
   },
   {
    "title": "Senior IT Security Engineer (Cloud & Infrastructure)",
@@ -528,7 +550,7 @@
    "note": "",
    "found": "2026-12-22",
    "status": "open",
-   "checked": "2026-12-22"
+   "checked": "2027-01-01"
   },
   {
    "title": "Senior Programme Assistant Engineer (Shelter and Infrastructure)",
@@ -539,7 +561,7 @@
    "note": "",
    "found": "2026-12-22",
    "status": "open",
-   "checked": "2026-12-22"
+   "checked": "2027-01-01"
   },
   {
    "title": "Individual Consultant: Water Supply Engineering Consultant (Climate & Disaster Resilient Recovery), 3 months, Kathmandu, Nepal (Only for Nepalese Nationals)",
@@ -547,10 +569,10 @@
    "link": "https://unjobs.org/vacancies/1797915728291",
    "deadline": "",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2027-01-01)",
    "found": "2026-12-22",
-   "status": "open",
-   "checked": "2026-12-22"
+   "status": "removed",
+   "checked": "2027-01-01"
   },
   {
    "title": "Quality Assurance/Quality Control Engineer, Freetown",
@@ -558,10 +580,10 @@
    "link": "https://unjobs.org/vacancies/1797904861840",
    "deadline": "2026-12-27",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2027-01-01)",
    "found": "2026-12-22",
-   "status": "open",
-   "checked": "2026-12-22"
+   "status": "removed",
+   "checked": "2027-01-01"
   },
   {
    "title": "Senior Programme Assistant Engineer ( Shelter and Infrastructure), Nairobi",
@@ -572,7 +594,7 @@
    "note": "",
    "found": "2026-12-22",
    "status": "open",
-   "checked": "2026-12-22"
+   "checked": "2027-01-01"
   },
   {
    "title": "Water Sanitation and Hygiene (WASH) Technical Support Consultant",
@@ -1001,7 +1023,7 @@
    "note": "",
    "found": "2026-12-14",
    "status": "open",
-   "checked": "2026-12-22"
+   "checked": "2027-01-01"
   },
   {
    "title": "Project Manager - WASH, Uganda",
@@ -1012,7 +1034,7 @@
    "note": "",
    "found": "2026-12-14",
    "status": "open",
-   "checked": "2026-12-22"
+   "checked": "2027-01-01"
   },
   {
    "title": "Infrastructure Coordinator, Kisangani, Democratic Republic of the Congo",
@@ -1020,10 +1042,10 @@
    "link": "https://unjobs.org/vacancies/1797165707084",
    "deadline": "",
    "fit": "Medium",
-   "note": "",
+   "note": "Posting removed (checked 2027-01-01)",
    "found": "2026-12-14",
-   "status": "open",
-   "checked": "2026-12-22"
+   "status": "removed",
+   "checked": "2027-01-01"
   },
   {
    "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies - based in Luxembourg",
@@ -1438,10 +1460,10 @@
    "link": "https://unjobs.org/vacancies/1796551294154",
    "deadline": "",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2027-01-01)",
    "found": "2026-12-06",
-   "status": "open",
-   "checked": "2026-12-22"
+   "status": "removed",
+   "checked": "2027-01-01"
   },
   {
    "title": "Consultant Type A: WASH Field Engineer, Chuuk",
@@ -1845,10 +1867,10 @@
    "link": "https://unjobs.org/vacancies/1795730546809",
    "deadline": "",
    "fit": "High",
-   "note": "",
+   "note": "Posting removed (checked 2027-01-01)",
    "found": "2026-11-26",
-   "status": "open",
-   "checked": "2026-12-22"
+   "status": "removed",
+   "checked": "2027-01-01"
   },
   {
    "title": "WASH Technical Assistant Mozambique Mueda, Pemba",
@@ -2918,72 +2940,6 @@
    "checked": "2026-11-30"
   },
   {
-   "title": "Mechanical Engineer",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1794232891034",
-   "deadline": "2026-11-16",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-30)",
-   "found": "2026-11-10",
-   "status": "removed",
-   "checked": "2026-11-30"
-  },
-  {
-   "title": "Digital Infrastructure Engineer - AI Infrastructure and Strategic Technologies, Luxembourg",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1794225250834",
-   "deadline": "",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-16)",
-   "found": "2026-11-10",
-   "status": "removed",
-   "checked": "2026-11-16"
-  },
-  {
-   "title": "Biomedical Engineer, Tashkent, Uzbekistan",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1794225678460",
-   "deadline": "2026-11-16",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-30)",
-   "found": "2026-11-10",
-   "status": "removed",
-   "checked": "2026-11-30"
-  },
-  {
-   "title": "Construction Management Lead Engineer, Tashkent",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1794225678882",
-   "deadline": "2026-11-16",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-30)",
-   "found": "2026-11-10",
-   "status": "removed",
-   "checked": "2026-11-30"
-  },
-  {
-   "title": "Construction Management Senior Associate Engineer, Tashkent",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1794225679083",
-   "deadline": "2026-11-16",
-   "fit": "High",
-   "note": "Posting removed (checked 2026-11-30)",
-   "found": "2026-11-10",
-   "status": "removed",
-   "checked": "2026-11-30"
-  },
-  {
-   "title": "Quality Control Engineer, Tashkent",
-   "info": "via UNjobs · infrastructure projects",
-   "link": "https://unjobs.org/vacancies/1794225680751",
-   "deadline": "2026-11-16",
-   "fit": "Medium",
-   "note": "Posting removed (checked 2026-11-30)",
-   "found": "2026-11-10",
-   "status": "removed",
-   "checked": "2026-11-30"
-  },
-  {
    "title": "National Individual Consultancy- to support IPA 2020 project rehabilitation activities, Sarajevo, Bosnia and Herzegovina",
    "info": "via UNjobs · Bosnia and Herzegovina",
    "link": "https://unjobs.org/vacancies/1794157239920",
@@ -3004,17 +2960,6 @@
    "found": "2026-11-10",
    "status": "removed",
    "checked": "2026-12-28"
-  },
-  {
-   "title": "Construction Management Lead Engineer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/construction-management-lead-engineer-OPS-4948",
-   "deadline": "2026-11-16",
-   "fit": "Medium",
-   "note": "",
-   "found": "2026-11-09",
-   "status": "open",
-   "checked": "2026-12-27"
   },
   {
    "title": "Civil Engineer, Bishkek",
@@ -3402,17 +3347,6 @@
    "checked": "2026-11-30"
   },
   {
-   "title": "Team Leader IT Infrastructure – ICTP",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/team-leader-it-infrastructure-74940957",
-   "deadline": "2026-11-16",
-   "fit": "Medium",
-   "note": "",
-   "found": "2026-10-19",
-   "status": "open",
-   "checked": "2026-12-22"
-  },
-  {
    "title": "Mobile Test Site Project Manager, Esparto, United States",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1792191044913",
@@ -3521,50 +3455,6 @@
    "found": "2026-10-05",
    "status": "removed",
    "checked": "2026-12-02"
-  },
-  {
-   "title": "Senior Programme Manager – National Housing Support Programme",
-   "info": "UNOPS for UN-Habitat · Damascus · IICA-3",
-   "link": "https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692",
-   "deadline": "2026-10-30",
-   "fit": "High",
-   "note": "Arabic desirable. Hardship E, non-family",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Contract Management Specialist",
-   "info": "UNOPS · Home-based",
-   "link": "https://careers.unops.org/",
-   "deadline": "2026-10-14",
-   "fit": "Medium",
-   "note": "Check it isn't local-hire only",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "ETC Construction Coordinator (5 positions)",
-   "info": "CTG · DR Congo",
-   "link": "https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167",
-   "deadline": "2026-10-10",
-   "fit": "High",
-   "note": "Check French + nationality rules",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
-  },
-  {
-   "title": "Senior Programme Officer, Human Settlements (P-5)",
-   "info": "UN-Habitat · Nairobi",
-   "link": "https://careers.un.org/jobSearchDescription/284607",
-   "deadline": "2026-11-07",
-   "fit": "Medium",
-   "note": "Urban planning/finance focus",
-   "found": "2026-10-05",
-   "status": "open",
-   "checked": ""
   }
  ]
 }
