@@ -4,7 +4,7 @@
 
 > ⚠️ **Application packs not made: email is not working, so packs could not be delivered**
 
-**96 open jobs** (🟢 36 · 🟡 55 · ⚪ 5) · updated 2027-01-02 · checks every 5 minutes · sources working today: 3 of 15 · AI today: 0 of 130 requests
+**98 open jobs** (🟢 36 · 🟡 57 · ⚪ 5) · updated 2027-01-02 · checks every 5 minutes · sources working today: 6 of 15 · AI today: 0 of 130 requests
 
 Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Application packs are emailed privately and are not shown here.
 
@@ -61,6 +61,8 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Rehabilitation Specialist - Ukraine](https://reliefweb.int/job/4243473/rehabilitation-specialist-ukraine) | via ReliefWeb · housing | 2027-01-17 | 15 days | 🟡 Medium |  |
 | [Director, Programme Management](https://unvacancies.org/jobs/director-programme-management-t-288039) 🆕 | via unvacancies · UN-Habitat | 2027-01-31 | 29 days | 🟡 Medium |  |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) | via ReliefWeb · architect | 2027-02-28 | 57 days | 🟡 Medium |  |
+| [Water and Sanitation Engineer](https://unjobs.org/vacancies/1798884092972) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
+| [PROJECT MANAGER - WASH, Rhino Camp, Uganda](https://unjobs.org/vacancies/1798829509060) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Lead Project Engineer – Oxy-Combustion, Brisbane, CA, United States](https://unjobs.org/vacancies/1798779650440) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Lead Project Engineer – Microgrid, Brisbane, CA, United States](https://unjobs.org/vacancies/1798779650204) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
 | [Senior Wash Infrastructure Engineer, Juba](https://unjobs.org/vacancies/1798693321942) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |  |
@@ -107,7 +109,7 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [WASH Officer, Hamah, Syria](https://unjobs.org/vacancies/1798434057051) | via UNjobs · infrastructure projects | – | check | ⚪ Low |  |
 | [Manager Infrastructure Procurement and Logistics Delivery, Port Moresby](https://unjobs.org/vacancies/1797483680447) | via UNjobs · construction | – | check | ⚪ Low |  |
 
-<details><summary>Closed or removed (208)</summary>
+<details><summary>Closed or removed (212)</summary>
 
 | Job | Employer · place | Deadline | Left | Fit | Note |
 |---|---|---|---|---|---|
@@ -319,6 +321,10 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | [Civil Engineer (Water Resources Infrastructure Development and Management), Khartoum](https://unjobs.org/vacancies/1791262902457) | via UNjobs · construction | – | removed | 🟢 High | Posting removed (checked 2026-12-08) |
 | [Infrastructure Construction & Design Manager](https://www.drjobpro.com/bosnia-and-herzegovina/jobs/infrastructure-construction-design-manager-sarajevo-huawei-serbiahungary-rep-office-MU4J2B2F82PHSNG) | Huawei · Sarajevo | 2026-12-14 | -19 days | 🟢 High | Requires state professional exam + civil engineering degree |
 | [Construction Project Manager – 12-month fixed term](https://jobs.lidl.ie/jobs/construction-project-manager-12-month-fixed-term-dublin-24-755402) | Lidl Ireland · Dublin | – | removed | 🟡 Medium | Posting removed (checked 2026-12-02) |
+| [Senior Programme Manager – National Housing Support Programme](https://careers.unops.org/careersmarketplace/JobDetail/Senior-Programme-Manager/4692) | UNOPS for UN-Habitat · Damascus · IICA-3 | 2026-10-30 | -64 days | 🟢 High | Arabic desirable. Hardship E, non-family |
+| [Contract Management Specialist](https://careers.unops.org/) | UNOPS · Home-based | 2026-10-14 | -80 days | 🟡 Medium | Check it isn't local-hire only |
+| [ETC Construction Coordinator (5 positions)](https://app.tayohr.io/jobs/detail/vac-74481-etc-construction-coordinator-73167) | CTG · DR Congo | 2026-10-10 | -84 days | 🟢 High | Check French + nationality rules |
+| [Senior Programme Officer, Human Settlements (P-5)](https://careers.un.org/jobSearchDescription/284607) | UN-Habitat · Nairobi | 2026-11-07 | -56 days | 🟡 Medium | Urban planning/finance focus |
 
 </details>
 
@@ -329,15 +335,15 @@ Sorted by fit, then deadline · 🆕 = found in the last 2 days · 🔴 = 7 days
 | ReliefWeb · construction | 2027-01-01 |
 | ReliefWeb · infrastructure | 2026-12-31 |
 | ReliefWeb · shelter | 2027-01-02 |
-| ReliefWeb · architect | 2027-01-01 |
+| ReliefWeb · architect | 2027-01-02 |
 | ReliefWeb · housing | 2027-01-01 |
 | ReliefWeb · engineer | 2026-12-31 |
 | ReliefWeb · Bosnia and Herzegovina | 2027-01-02 |
-| unvacancies · engineering | 2027-01-01 |
+| unvacancies · engineering | 2027-01-02 |
 | unvacancies · UNOPS | 2027-01-01 |
 | unvacancies · UN-Habitat | 2026-12-31 |
 | UNjobs · Bosnia and Herzegovina | 2027-01-02 |
-| UNjobs · construction | 2027-01-01 |
+| UNjobs · construction | 2027-01-02 |
 | UNjobs · infrastructure projects | 2027-01-01 |
 | UNOPS careers | 2026-12-31 |
 | UNICEF · construction | 2026-11-17 |
